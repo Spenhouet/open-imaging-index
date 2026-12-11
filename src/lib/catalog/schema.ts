@@ -135,16 +135,36 @@ export const datasetSchema = z
       .string()
       .regex(/^10\.\d{4,9}\/\S+$/, 'write the bare DOI, e.g. 10.7937/K9/TCIA.2015.LO9QL9SX')
       .optional(),
-    year: z.number().int().min(1980).max(2100).describe('Year of the first public release'),
+    year: z
+      .number()
+      .int()
+      .min(1980)
+      .max(2100)
+      .describe('Year of the first public release. For an announced dataset, the year it was announced'),
     updated: z.number().int().min(1980).max(2100).optional().describe('Year of the latest release'),
     version: z.string().optional(),
-    status: z.enum(['active', 'superseded', 'retired']).default('active'),
+    status: z
+      .enum(['announced', 'active', 'superseded', 'retired'])
+      .default('active')
+      .describe('announced = planned and public, but no data released yet'),
+    planned_release: isoDate
+      .optional()
+      .describe('Announced datasets only: the target release date the provider states (YYYY-MM-DD)'),
+    call_for_data: z
+      .object({
+        url: url.describe('Where data contributors start, e.g. the call or its submission form'),
+        until: isoDate.optional().describe('Deadline for proposals or submissions, as the provider states it'),
+        note: z.string().optional().describe('Who may contribute and what is wanted, in a sentence or two')
+      })
+      .strict()
+      .optional()
+      .describe('The provider invites others to contribute data'),
     creators: z.array(z.object({ name: z.string(), url: url.optional() }).strict()).min(1),
     species: z.string().default('human'),
     modalities: z.array(z.string()).min(1),
     contrasts: z.array(z.string()).optional(),
     tracers: z.array(z.string()).optional(),
-    anatomy: z.array(z.string()).min(1),
+    anatomy: z.array(z.string()).optional().describe('Required unless the dataset is announced'),
     conditions: z.array(z.string()).optional(),
     tasks: z.array(z.string()).optional(),
     formats: z.array(z.string()).optional(),

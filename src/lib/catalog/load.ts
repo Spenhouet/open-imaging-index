@@ -158,7 +158,7 @@ export function loadCatalog(root = process.cwd()): LoadResult {
         problems.push({ file: `${rel}/stats.csv`, line: e.line, level: 'error', message: e.message });
       rows = parsed.rows;
       problems.push(...checkStats(rel, rows, meta, vocab));
-    } else {
+    } else if (meta.status !== 'announced') {
       problems.push({ file: rel, level: 'warning', message: 'no stats.csv. Even a single total row helps' });
     }
 

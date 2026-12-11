@@ -33,7 +33,7 @@
       "type": "integer",
       "minimum": 1980,
       "maximum": 2100,
-      "description": "Year of the first public release"
+      "description": "Year of the first public release. For an announced dataset, the year it was announced"
     },
     "updated": {
       "description": "Year of the latest release",
@@ -46,12 +46,45 @@
     },
     "status": {
       "default": "active",
+      "description": "announced = planned and public, but no data released yet",
       "type": "string",
       "enum": [
+        "announced",
         "active",
         "superseded",
         "retired"
       ]
+    },
+    "planned_release": {
+      "description": "Announced datasets only: the target release date the provider states (YYYY-MM-DD)",
+      "type": "string",
+      "format": "date",
+      "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$"
+    },
+    "call_for_data": {
+      "description": "The provider invites others to contribute data",
+      "type": "object",
+      "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "description": "Where data contributors start, e.g. the call or its submission form"
+        },
+        "until": {
+          "description": "Deadline for proposals or submissions, as the provider states it",
+          "type": "string",
+          "format": "date",
+          "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$"
+        },
+        "note": {
+          "description": "Who may contribute and what is wanted, in a sentence or two",
+          "type": "string"
+        }
+      },
+      "required": [
+        "url"
+      ],
+      "additionalProperties": false
     },
     "creators": {
       "minItems": 1,
@@ -97,7 +130,7 @@
       }
     },
     "anatomy": {
-      "minItems": 1,
+      "description": "Required unless the dataset is announced",
       "type": "array",
       "items": {
         "type": "string"
@@ -295,7 +328,6 @@
     "year",
     "creators",
     "modalities",
-    "anatomy",
     "access",
     "licenses",
     "sources",

@@ -25,3 +25,8 @@ terms:
       label: Not shared,
       description: 'The data are not available outside the institution or study that holds them'
     }
+  - {
+      id: not_released,
+      label: Not released yet,
+      description: 'The dataset is announced but no data can be accessed yet. The planned terms are in the description'
+    }

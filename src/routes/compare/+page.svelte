@@ -73,7 +73,11 @@
       label: 'Format',
       value: (d) => (d.meta.formats ?? []).map((t) => label(vocab, 'format', t)).join(', ')
     },
-    { group: 'Data', label: 'Released', value: (d) => String(d.meta.year) },
+    {
+      group: 'Data',
+      label: 'Released',
+      value: (d) => (d.meta.status === 'announced' ? 'Not yet' : String(d.meta.year))
+    },
     { group: 'Data', label: 'Size', value: (d) => (d.meta.size_gb ? `${d.meta.size_gb} GB` : '') },
     { group: 'Cohort', label: 'Subjects', value: (d) => num(d, 'subjects') },
     { group: 'Cohort', label: 'Studies', value: (d) => num(d, 'studies') },
