@@ -3,6 +3,7 @@
   import ArrowUpRight from '@lucide/svelte/icons/arrow-up-right';
   import Pencil from '@lucide/svelte/icons/pencil';
   import Flag from '@lucide/svelte/icons/flag';
+  import HandHeart from '@lucide/svelte/icons/hand-heart';
   import ChevronRight from '@lucide/svelte/icons/chevron-right';
   import AccessBadge from '#lib/components/app/AccessBadge.svelte';
   import Answer from '#lib/components/app/Answer.svelte';
@@ -27,6 +28,17 @@
 
   const d = $derived(data.dataset);
   const meta = $derived(d.meta);
+  const announced = $derived(meta.status === 'announced');
+  const longDate = (iso: string) =>
+    new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-US', {
+      year: 'numeric',
+      month: 'long',
+      day: 'numeric',
+      timeZone: 'UTC'
+    });
+  const callOpen = $derived(
+    !!meta.call_for_data && (!meta.call_for_data.until || meta.call_for_data.until >= new Date().toISOString().slice(0, 10))
+  );
   const rows = $derived(d.stats);
   const t = (m: string) => total(rows, m);
 
@@ -143,7 +155,7 @@
       ...(d.facets.condition ?? []).map((m) => label(vocab, 'condition', m)),
       ...(meta.keywords ?? [])
     ],
-    datePublished: String(meta.year),
+    datePublished: announced ? undefined : String(meta.year),
     dateModified: meta.verified.date,
     variableMeasured: counts.map((c) => ({ '@type': 'PropertyValue', name: c.label, value: c.r.value })),
     spatialCoverage: meta.countries?.map((c) => ({ '@type': 'Place', name: countryName(c) })),
@@ -299,7 +311,7 @@
       <a
         href={meta.homepage}
         class="inline-flex h-10 items-center gap-1.5 rounded-lg bg-primary px-4 text-sm font-medium text-primary-foreground shadow-sm transition-opacity hover:opacity-90"
-        >Go to dataset <ArrowUpRight class="size-4" /></a
+        >{announced ? 'Go to project' : 'Go to dataset'} <ArrowUpRight class="size-4" /></a
       >
       <a
         href={editUrl(`datasets/${d.id}/dataset.yaml`)}
@@ -316,6 +328,35 @@
       >
     </div>
   </header>
+
+  {#if announced || meta.call_for_data}
+    <aside class="mt-6 flex flex-col gap-4 surface p-5 sm:flex-row sm:items-center" aria-label="Data contributions">
+      <HandHeart class="size-6 shrink-0 text-primary" aria-hidden="true" />
+      <div class="min-w-0 flex-1 text-sm">
+        {#if announced}
+          <p class="font-semibold">
+            Announced, no data released yet{#if meta.planned_release}. Planned release: <span class="tabular"
+                >{longDate(meta.planned_release)}</span
+              >{/if}
+          </p>
+        {/if}
+        {#if meta.call_for_data}
+          <p class={announced ? 'mt-1 text-foreground/85' : 'font-semibold'}>
+            {#if callOpen}Data contributions are welcome{#if meta.call_for_data.until}{' '}until <span class="tabular">{longDate(meta.call_for_data.until)}</span>{/if}.{:else}The call for data
+              closed on <span class="tabular">{longDate(meta.call_for_data.until ?? '')}</span>.{/if}
+            {meta.call_for_data.note ?? ''}
+          </p>
+        {/if}
+      </div>
+      {#if meta.call_for_data && callOpen}
+        <a
+          href={meta.call_for_data.url}
+          class="inline-flex h-10 shrink-0 items-center gap-1.5 self-start rounded-lg bg-primary px-4 text-sm font-medium text-primary-foreground shadow-sm transition-opacity hover:opacity-90 sm:self-auto"
+          >Contribute data <ArrowUpRight class="size-4" /></a
+        >
+      {/if}
+    </aside>
+  {/if}
 
   <div class="mt-8 grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_20rem]">
     <div class="min-w-0">
@@ -599,7 +640,7 @@
               </div>
             {/if}
             <div class="flex justify-between gap-3">
-              <dt class="text-muted-foreground">Released</dt>
+              <dt class="text-muted-foreground">{announced ? 'Announced' : 'Released'}</dt>
               <dd class="tabular">
                 {meta.year}{meta.updated && meta.updated !== meta.year ? `, updated ${meta.updated}` : ''}
               </dd>

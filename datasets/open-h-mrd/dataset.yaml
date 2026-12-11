@@ -1,0 +1,57 @@
+# yaml-language-server: $schema=../../schema/dataset.schema.json
+id: open-h-mrd
+name: Open-H-MRD
+full_name: Open-H Magnetic Resonance Data
+summary: >-
+  Raw single- and multi-coil MRI k-space with calibration scans and optional clinical labels, pooled from many
+  contributors across anatomies, scanners and field strengths to train reconstruction and raw-data foundation models
+  under commercially usable terms. Announced, no data released yet.
+homepage: https://github.com/open-h/open-h-mrd
+year: 2026
+status: announced
+planned_release: '2027-05-13'
+call_for_data:
+  url: https://github.com/open-h/open-h-mrd
+  until: '2027-02-19'
+  note: >-
+    Academic groups, start-ups, companies and consortia from any country can propose anonymized raw k-space of any
+    anatomy, field strength or vendor. Accepted contributors become co-authors of the dataset paper.
+creators:
+  - name: Open-H
+    url: https://www.open-h.org/
+  - name: NVIDIA (sponsor and industry lead)
+  - name: NYU Grossman School of Medicine (academic leads)
+  - name: NHLBI/NIH (reconstruction lead)
+species: human
+modalities: [MR]
+tasks: [reconstruction]
+access:
+  type: not_released
+  url: https://github.com/open-h/open-h-mrd
+  note: >-
+    The call for proposals promises an open release with search tools. How downloads will work is not stated yet.
+licenses:
+  - license: LicenseRef-OpenMDW-1.1
+    url: https://github.com/open-h/open-h-mrd/blob/main/LICENSE
+    note: >-
+      Planned default. The call for proposals releases datasets under OpenMDW 1.1 unless agreed otherwise, and
+      considers custom licenses case by case, so single contributions may carry other terms.
+sources:
+  openh-mrd-readme:
+    title: Open-H-MRD repository README (scope, data requirements, timeline), read 2026-12-11
+    url: https://github.com/open-h/open-h-mrd
+    kind: website
+  openh-mrd-rfp:
+    title: 'Open-H-MRD: Request for Proposals (PDF), read 2026-12-11'
+    url: https://github.com/open-h/open-h-mrd/blob/main/assets/static/Open-H-MRD-request-for-proposals.pdf
+    kind: website
+  open-h-org:
+    title: Open-H initiative website, list of initiatives
+    url: https://www.open-h.org/
+    kind: website
+related: [fastmri, ahead-raw-mp2rageme]
+keywords:
+  [k-space, raw data, ISMRMRD, MRD, multicoil, call for data, request for proposals, foundation model, NVIDIA, OpenMDW]
+verified:
+  date: '2026-12-11'
+  by: Spenhouet-agent

@@ -225,6 +225,12 @@ export function checkDataset(
   if (ds.licenses.length > 1 && ds.licenses.some((l) => !l.applies_to))
     err('with several licenses, every one needs applies_to');
   for (const r of ds.related ?? []) if (!datasetIds.has(r)) err(`related: no dataset "${r}"`);
+  if (ds.planned_release && ds.status !== 'announced')
+    err('planned_release is only for announced datasets. Once released, set year and drop it');
+  if (ds.status !== 'announced' && !ds.anatomy?.length) err('anatomy: list at least one body part');
+  if ((ds.status === 'announced') !== (ds.access.type === 'not_released'))
+    err('access.type not_released goes with status announced, and only with it');
+  if (ds.status === 'announced' && ds.updated) err('an announced dataset has no release to update');
   const urls = new Map<string, string>();
   for (const [key, s] of Object.entries(ds.sources)) {
     if (GENERIC_SOURCE_KEYS.has(key))
