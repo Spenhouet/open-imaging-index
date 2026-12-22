@@ -1,0 +1,67 @@
+# yaml-language-server: $schema=../../schema/dataset.schema.json
+id: yale-brain-mets-longitudinal
+name: Yale-Brain-Mets-Longitudinal
+full_name: Yale longitudinal dataset of brain metastases on MRI with associated clinical data
+summary: >-
+  Routine brain MRI of patients with confirmed brain metastases, followed over time before and after radiosurgery,
+  whole-brain radiotherapy or resection, collected to train AI tools for long-term tracking of metastatic disease.
+  Skull-stripped T1w, contrast T1w, T2w and FLAIR over nearly 20 years.
+homepage: https://www.cancerimagingarchive.net/collection/yale-brain-mets-longitudinal/
+doi: 10.7937/3YAT-E768
+year: 2025
+version: '1'
+status: active
+creators:
+  - name: Department of Radiology and Biomedical Imaging, Yale School of Medicine (Chadha, Weiss, Aboian et al.)
+  - name: The Cancer Imaging Archive (TCIA)
+    url: https://www.cancerimagingarchive.net/
+species: human
+modalities: [MR]
+contrasts: [T1w, T1w_ce, T2w, FLAIR]
+anatomy: [brain]
+conditions: [brain_metastasis]
+tasks: [longitudinal]
+formats: [NIfTI]
+countries: [US]
+vendors: [siemens, ge, philips, canon, hitachi]
+field_strengths: [1.5, 3]
+size_gb: 43
+access:
+  type: open
+  url: https://www.cancerimagingarchive.net/collection/yale-brain-mets-longitudinal/
+  note: >-
+    Images download without an account through IBM Aspera (the Aspera Connect plugin is needed). The clinical and
+    acquisition spreadsheet is a direct download from the same page.
+licenses:
+  - license: CC-BY-4.0
+    url: https://www.cancerimagingarchive.net/collection/yale-brain-mets-longitudinal/
+citation:
+  text: >-
+    Chadha S, Weiss D, Janas A, Ramakrishnan D, Hager T, Osenberg K, Willms K, Zhu J, Chiang V, Bakas S, Maleki N,
+    Sritharan DV, Schoenherr S, Westerhoff M, Zawalich M, Davis M, Malhotra A, Bousabarah K, Deusch C, Lin M, Aneja S,
+    Aboian MS. (2025). Yale longitudinal dataset of brain metastases on MRI with associated clinical data
+    (Yale-Brain-Mets-Longitudinal) (Version 1) [Data set]. The Cancer Imaging Archive.
+    https://doi.org/10.7937/3YAT-E768
+sources:
+  tcia-yale-brain-mets:
+    title: TCIA Yale-Brain-Mets-Longitudinal collection page (version 1, updated 2025/05/30), read 2026-12-22
+    url: https://www.cancerimagingarchive.net/collection/yale-brain-mets-longitudinal/
+    kind: website
+  chadha2025:
+    title: >-
+      Chadha et al. 2025, An 11,000-Study Open-Access Dataset of Longitudinal Magnetic Resonance Images of Brain
+      Metastases, arXiv:2506.14021v1
+    url: https://arxiv.org/abs/2506.14021
+    kind: paper
+  yale-mets-clinical-xlsx:
+    title: >-
+      Yale-Brain-Mets-Longitudinal_ClinicalData_20250605.xlsx (CC BY 4.0, open download), sheets Acquisition_data and
+      image_acquisition_parameters, counted per unique patient_id
+    url: https://www.cancerimagingarchive.net/wp-content/uploads/Yale-Brain-Mets-Longitudinal_ClinicalData_20250605.xlsx
+    kind: computed
+related: [fomo260k]
+keywords:
+  [brain metastases, longitudinal, follow-up, stereotactic radiosurgery, whole-brain radiotherapy, treatment response, skull-stripped, HD-BET, Yale New Haven Hospital]
+verified:
+  date: '2026-12-22'
+  by: Spenhouet-agent

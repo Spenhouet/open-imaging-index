@@ -1,0 +1,48 @@
+measure,by,value,source,where,note
+subjects,,1430,tcia-yale-brain-mets,Collection Snapshot,
+studies,,11892,tcia-yale-brain-mets,Abstract,"chadha2025 Table 1 also gives 11,892, its abstract and Methods give 11,884, and the spreadsheet lists 11,884 studies"
+scans,,33811,tcia-yale-brain-mets,Data Access table,"listed under Images, each one NIfTI volume; the spreadsheet lists 33,812 files"
+subjects,sex=female,819,chadha2025,Table 1,"the spreadsheet gives different sex values across studies for 506 patients, so sex was not counted from it"
+subjects,sex=male,611,chadha2025,Table 1,
+age_median,,64,chadha2025,Table 1,"age at earliest study, interquartile range 56 to 71"
+subjects,contrast=T1w,1333,yale-mets-clinical-xlsx,"image_acquisition_parameters: patient_id, sequence_class",sequence class PRE
+subjects,contrast=T1w_ce,1362,yale-mets-clinical-xlsx,"image_acquisition_parameters: patient_id, sequence_class",sequence class POST
+subjects,contrast=T2w,1271,yale-mets-clinical-xlsx,"image_acquisition_parameters: patient_id, sequence_class",
+subjects,contrast=FLAIR,1358,yale-mets-clinical-xlsx,"image_acquisition_parameters: patient_id, sequence_class",
+subjects,contrast_set=FLAIR+T1w+T1w_ce+T2w,1153,yale-mets-clinical-xlsx,"image_acquisition_parameters: patient_id, sequence_class",contrasts pooled over all studies of a patient
+subjects,contrast_set=FLAIR+T1w+T1w_ce,102,yale-mets-clinical-xlsx,"image_acquisition_parameters: patient_id, sequence_class",
+subjects,contrast_set=FLAIR+T1w+T2w,39,yale-mets-clinical-xlsx,"image_acquisition_parameters: patient_id, sequence_class",
+subjects,contrast_set=FLAIR+T1w_ce+T2w,28,yale-mets-clinical-xlsx,"image_acquisition_parameters: patient_id, sequence_class",
+subjects,contrast_set=T1w_ce,27,yale-mets-clinical-xlsx,"image_acquisition_parameters: patient_id, sequence_class",
+subjects,contrast_set=T1w+T1w_ce+T2w,24,yale-mets-clinical-xlsx,"image_acquisition_parameters: patient_id, sequence_class",
+subjects,contrast_set=FLAIR+T1w_ce,15,yale-mets-clinical-xlsx,"image_acquisition_parameters: patient_id, sequence_class",
+subjects,contrast_set=FLAIR+T2w,14,yale-mets-clinical-xlsx,"image_acquisition_parameters: patient_id, sequence_class",
+subjects,contrast_set=T1w_ce+T2w,7,yale-mets-clinical-xlsx,"image_acquisition_parameters: patient_id, sequence_class",
+subjects,contrast_set=T1w+T1w_ce,6,yale-mets-clinical-xlsx,"image_acquisition_parameters: patient_id, sequence_class",
+subjects,contrast_set=FLAIR+T1w,4,yale-mets-clinical-xlsx,"image_acquisition_parameters: patient_id, sequence_class",
+subjects,contrast_set=FLAIR,3,yale-mets-clinical-xlsx,"image_acquisition_parameters: patient_id, sequence_class",
+subjects,contrast_set=T1w+T2w,3,yale-mets-clinical-xlsx,"image_acquisition_parameters: patient_id, sequence_class",
+subjects,contrast_set=T2w,3,yale-mets-clinical-xlsx,"image_acquisition_parameters: patient_id, sequence_class",
+subjects,contrast_set=T1w,2,yale-mets-clinical-xlsx,"image_acquisition_parameters: patient_id, sequence_class",
+scans,contrast=FLAIR,9084,yale-mets-clinical-xlsx,"image_acquisition_parameters: file_name, sequence_class",
+scans,contrast=T1w_ce,8996,yale-mets-clinical-xlsx,"image_acquisition_parameters: file_name, sequence_class",
+scans,contrast=T1w,8384,yale-mets-clinical-xlsx,"image_acquisition_parameters: file_name, sequence_class",
+scans,contrast=T2w,7348,yale-mets-clinical-xlsx,"image_acquisition_parameters: file_name, sequence_class",
+studies,contrast=T1w,8392,chadha2025,Table 3,
+studies,contrast=T1w_ce,9003,chadha2025,Table 3,
+studies,contrast=T2w,7354,chadha2025,Table 3,
+studies,contrast=FLAIR,9090,chadha2025,Table 3,
+subjects,vendor=siemens,1407,yale-mets-clinical-xlsx,"Acquisition_data: patient_id, vendor",patients with at least one study on this vendor
+subjects,vendor=ge,425,yale-mets-clinical-xlsx,"Acquisition_data: patient_id, vendor",
+subjects,vendor=philips,32,yale-mets-clinical-xlsx,"Acquisition_data: patient_id, vendor",
+subjects,vendor=hitachi,13,yale-mets-clinical-xlsx,"Acquisition_data: patient_id, vendor",
+subjects,vendor=canon,10,yale-mets-clinical-xlsx,"Acquisition_data: patient_id, vendor","Toshiba and Canon; 14 studies name no known vendor (Visage PR, FUJI FILM or empty)"
+studies,vendor=siemens,10246,yale-mets-clinical-xlsx,"Acquisition_data: vendor",
+studies,vendor=ge,1482,yale-mets-clinical-xlsx,"Acquisition_data: vendor",
+studies,vendor=philips,62,yale-mets-clinical-xlsx,"Acquisition_data: vendor",
+studies,vendor=canon,52,yale-mets-clinical-xlsx,"Acquisition_data: vendor",
+studies,vendor=hitachi,28,yale-mets-clinical-xlsx,"Acquisition_data: vendor",
+subjects,field_strength=1.5,1315,yale-mets-clinical-xlsx,"Acquisition_data: patient_id, field_strength (T)",patients with at least one study at this field strength
+subjects,field_strength=3,1147,yale-mets-clinical-xlsx,"Acquisition_data: patient_id, field_strength (T)",
+studies,field_strength=1.5,6839,chadha2025,Table 2,"the spreadsheet lists 6,832; it also has values such as 15000, 1.16, 0.7 and 0.3 T for 66 studies"
+studies,field_strength=3,4931,chadha2025,Table 2,"the spreadsheet lists 4,930"
