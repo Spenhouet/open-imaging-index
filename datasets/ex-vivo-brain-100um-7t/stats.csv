@@ -1,0 +1,9 @@
+measure,by,value,source,where,note
+subjects,,1,edlow2019,Methods: Specimen acquisition and processing,one whole brain after death
+subjects,sex=female,1,edlow2019,Methods: Specimen acquisition and processing,
+subjects,age=50-59,1,edlow2019,Methods: Specimen acquisition and processing,age 58 at death
+subjects,contrast=VFA,1,ds002179-file-tree,*_FLASH.nii.gz,
+subjects,vendor=siemens,1,edlow2019,Methods: 7 Tesla MRI data acquisition,
+subjects,field_strength=7,1,edlow2019,Methods: 7 Tesla MRI data acquisition,
+scans,,4,ds002179-file-tree,sub-EXC004/anat/*_FLASH.nii.gz,"one per flip angle: 15, 20, 25 and 30 degrees"
+scans,contrast=VFA,4,ds002179-file-tree,sub-EXC004/anat/*_FLASH.nii.gz,

@@ -1,0 +1,68 @@
+# yaml-language-server: $schema=../../schema/dataset.schema.json
+id: ex-vivo-brain-100um-7t
+name: "Ex vivo brain at 100 µm, 7T (ds002179)"
+full_name: >-
+  7 Tesla MRI of the ex vivo human brain at 100 micron resolution
+summary: >-
+  Post-mortem MRI of one whole human brain without neurological disease, collected as a reference for small structures
+  that scans of living people cannot resolve. Four 25-hour gradient echo scans at 7 T and 0.1 mm, also shared in
+  standard MNI space.
+homepage: https://openneuro.org/datasets/ds002179
+doi: 10.18112/openneuro.ds002179.v1.1.0
+year: 2019
+version: 1.1.0
+status: active
+creators:
+  - name: >-
+      Massachusetts General Hospital (Edlow BL, Mareyam A, Horn A, Polimeni JR, Witzel T, Tisdall MD, Augustinack
+      J, Stockmann JP, Diamond BR, Stevens A, Tirrell LS, Folkerth RD, Wald LL, Fischl B, van der Kouwe A)
+    url: https://openneuro.org/datasets/ds002179
+species: human
+modalities: [MR]
+contrasts: [VFA]
+anatomy: [brain]
+formats: [BIDS, NIfTI]
+countries: [US]
+vendors: [siemens]
+field_strengths: [7]
+specimen: [ex_vivo]
+voxel_sizes:
+  - contrast: VFA
+    acquired: [0.1, 0.1, 0.1]
+    file: [0.1, 0.1, 0.1]
+    source: edlow2019
+    where: "Methods: 7 Tesla MRI data acquisition (acquired); NIfTI headers of all 4 FLASH files (file)"
+size_gb: 54.5
+access:
+  type: open
+  url: https://openneuro.org/datasets/ds002179
+licenses:
+  - license: CC0-1.0
+    url: https://openneuro.org/datasets/ds002179/versions/1.1.0
+    note: >-
+      dataset_description.json of version 1.1.0 states "License": "CC0".
+citation:
+  text: >-
+    Edlow BL, Mareyam A, Horn A, et al. 7 Tesla MRI of the ex vivo human brain at 100 micron resolution. Scientific
+    Data 6:244 (2019). doi:10.1038/s41597-019-0254-8. Dataset: doi:10.18112/openneuro.ds002179.v1.1.0
+sources:
+  edlow2019:
+    title: >-
+      Edlow et al. 2019, 7 Tesla MRI of the ex vivo human brain at 100 micron resolution, Scientific Data 6, 244
+    url: https://doi.org/10.1038/s41597-019-0254-8
+    kind: paper
+  openneuro-ds002179:
+    title: >-
+      OpenNeuro ds002179, version 1.1.0 (README, dataset_description.json and JSON sidecars)
+    url: https://openneuro.org/datasets/ds002179/versions/1.1.0
+    kind: data
+  ds002179-file-tree:
+    title: >-
+      File tree and NIfTI headers of ds002179 version 1.1.0 (CC0), files counted per subject and BIDS suffix
+    url: https://github.com/OpenNeuroDatasets/ds002179/tree/1.1.0
+    kind: computed
+related: [extremely-brilliant-brain, bigbrain]
+keywords: [7 Tesla, post-mortem, whole brain, 100 micron, FLASH, brainstem, MNI space, Lead-DBS]
+verified:
+  date: '2026-12-22'
+  by: Spenhouet-agent
