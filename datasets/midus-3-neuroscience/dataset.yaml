@@ -24,6 +24,18 @@ formats: [BIDS]
 countries: [US]
 vendors: [ge]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: FLAIR
+    file: [0.488, 0.488, 0.8]
+    source: midus-m3-p5-restricted
+    where: 'Cube T2 FLAIR structural MRI'
+    note: 'Reconstructed in-plane'
+  - contrast: T2w
+    file: [0.5, 0.5, 0.5]
+    source: midus-m3-p5-restricted
+    where: 'Cube T2 structural MRI'
+    note: 'Reconstructed in-plane'
 access:
   type: application
   url: https://midus.wisc.edu/midus-neuroscience-repository/

@@ -27,6 +27,43 @@ formats: [NIfTI]
 countries: [US]
 vendors: [ge]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    file: [1, 1, 1]
+    source: tcia-ucsf-pdgm
+    where: 'Image Pre-Processing'
+    note: 'Resampled to the T2/FLAIR image'
+  - contrast: T1w_ce
+    file: [1, 1, 1]
+    source: tcia-ucsf-pdgm
+    where: 'Image Pre-Processing'
+    note: 'Resampled to the T2/FLAIR image'
+  - contrast: T2w
+    file: [1, 1, 1]
+    source: tcia-ucsf-pdgm
+    where: 'Image Pre-Processing'
+    note: 'Resampled to the T2/FLAIR image'
+  - contrast: FLAIR
+    file: [1, 1, 1]
+    source: tcia-ucsf-pdgm
+    where: 'Image Pre-Processing'
+    note: 'Resampled to the T2/FLAIR image'
+  - contrast: swi
+    file: [1, 1, 1]
+    source: tcia-ucsf-pdgm
+    where: 'Image Pre-Processing'
+    note: 'Resampled to the T2/FLAIR image'
+  - contrast: dwi
+    file: [1, 1, 1]
+    source: tcia-ucsf-pdgm
+    where: 'Image Pre-Processing'
+    note: 'Resampled to the T2/FLAIR image'
+  - contrast: asl
+    file: [1, 1, 1]
+    source: tcia-ucsf-pdgm
+    where: 'Image Pre-Processing'
+    note: 'Resampled to the T2/FLAIR image'
 size_gb: 142
 access:
   type: open

@@ -24,6 +24,21 @@ formats: [DICOM]
 countries: [US]
 vendors: [siemens, ge]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [0.625, 0.625, 1.5]
+    source: gollub2013
+    where: 'Structural Scans'
+  - contrast: dwi
+    acquired: [2, 2, 2]
+    source: gollub2013
+    where: 'DWI Scans'
+  - contrast: bold
+    acquired: [3.4, 3.4, 4]
+    source: gollub2013
+    where: 'Acquisition parameters for fMRI data'
+    note: '1 mm gap between slices'
 access:
   type: signed_agreement
   url: https://coins.trendscenter.org/

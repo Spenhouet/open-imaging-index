@@ -20,6 +20,7 @@ contrasts: [he]
 anatomy: [bladder, ovary, brain]
 conditions: [bladder_urothelial_carcinoma, ovarian_cancer, glioblastoma, dlbcl, mesothelioma]
 vendors: [aperio]
+specimen: [ex_vivo]
 access:
   type: application
   url: https://ega-archive.org/studies/EGAS50000000689

@@ -18,6 +18,7 @@ anatomy: [brain]
 countries: [NL]
 vendors: [philips]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: on_request
   url: https://doi.org/10.34894/CPARII

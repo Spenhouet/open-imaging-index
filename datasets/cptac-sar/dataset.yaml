@@ -23,6 +23,7 @@ anatomy: [abdomen, chest, head, neck, kidney, stomach, upper_limb, lower_limb]
 conditions: [sarcoma]
 formats: [DICOM, SVS]
 vendors: [ge, siemens, philips]
+specimen: [in_vivo, ex_vivo]
 size_gb: 87.2
 access:
   type: open

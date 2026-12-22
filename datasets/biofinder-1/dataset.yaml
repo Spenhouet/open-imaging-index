@@ -37,6 +37,7 @@ tasks: [classification, longitudinal, regression]
 countries: [SE]
 vendors: [siemens, philips]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: on_request
   url: https://doi.org/10.1093/brain/awaa327

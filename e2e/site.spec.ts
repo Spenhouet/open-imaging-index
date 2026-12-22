@@ -108,3 +108,25 @@ test('datasets and explore share one selection, also after visiting a dataset pa
   await expect(page).toHaveURL(/\?q=glioma&contrasts=FLAIR/);
   await expect(search).toHaveValue('glioma');
 });
+
+test('catalog filters by specimen and voxel size, and the dataset page lists the sizes', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.locator('[aria-live=polite]')).not.toContainText('Loading');
+  const total = page.locator('[aria-live=polite] .tabular');
+  const all = Number(await total.innerText());
+
+  await page.getByRole('button', { name: 'In vivo or ex vivo' }).click();
+  await page.getByRole('checkbox', { name: /^Ex vivo/ }).click();
+  await expect(page).toHaveURL(/specimen=ex_vivo/);
+  await expect.poll(async () => Number(await total.innerText())).toBeLessThan(all);
+
+  await page.getByLabel('Largest voxel size in mm').fill('0.1');
+  await page.getByLabel('Largest voxel size in mm').press('Enter');
+  await expect(page).toHaveURL(/voxel=0-0\.1/);
+  const names = page.locator('article h3');
+  await expect(names.filter({ hasText: 'BigBrain' })).toBeVisible();
+  await expect(names.filter({ hasText: 'Extremely Brilliant Brain' })).toBeVisible();
+
+  await page.goto('/datasets/bigbrain/');
+  await expect(page.getByRole('table').filter({ hasText: '20 µm isotropic' }).first()).toBeVisible();
+});

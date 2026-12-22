@@ -24,6 +24,7 @@ anatomy: [brain]
 tasks: [synthesis, segmentation]
 formats: [NIfTI]
 countries: [US]
+specimen: [in_vivo]
 access:
   type: signed_agreement
   url: https://zenodo.org/records/18701184

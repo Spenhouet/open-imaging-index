@@ -21,6 +21,7 @@ tasks: [classification]
 countries: [US]
 vendors: [philips]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: not_shared
   url: https://osf.io/r8bw9/

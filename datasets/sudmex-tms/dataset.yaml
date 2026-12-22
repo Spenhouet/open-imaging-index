@@ -29,6 +29,26 @@ formats: [BIDS, NIfTI]
 countries: [MX]
 vendors: [philips]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    file: [1, 1, 1]
+    source: openneuro-ds003037-v210
+    where: 'NIfTI headers of 40 of 155 T1w files'
+  - contrast: dwi
+    file: [2.396, 2.396, 2.5]
+    source: openneuro-ds003037-v210
+    where: 'NIfTI headers of 40 of 151 dwi files'
+    note: '34 of 40 headers.'
+  - contrast: dwi
+    file: [2, 2, 2.3]
+    source: openneuro-ds003037-v210
+    where: 'NIfTI headers of 40 of 151 dwi files'
+    note: '6 of 40 headers.'
+  - contrast: bold
+    file: [3, 3, 3.33]
+    source: openneuro-ds003037-v210
+    where: 'NIfTI headers of 40 of 154 bold files'
 size_gb: 16.2
 access:
   type: open

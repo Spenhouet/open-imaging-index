@@ -28,6 +28,23 @@ formats: [BIDS, NIfTI]
 countries: [DE]
 vendors: [siemens]
 field_strengths: [9.4]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [0.6, 0.6, 0.6]
+    source: mahler2024
+    where: 'Table 2'
+    note: '13 MP-RAGE and 37 MP2RAGE images'
+  - contrast: T1w
+    acquired: [0.7, 0.7, 0.7]
+    source: mahler2024
+    where: 'Table 2'
+    note: '5 MP-RAGE images'
+  - contrast: T1w
+    acquired: [0.8, 0.8, 0.8]
+    source: mahler2024
+    where: 'Table 2'
+    note: '31 MP2RAGE images'
 size_gb: 4.62
 access:
   type: open

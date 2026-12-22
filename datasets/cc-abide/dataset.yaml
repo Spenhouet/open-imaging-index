@@ -19,6 +19,7 @@ anatomy: [brain, corpus_callosum]
 conditions: [autism, healthy]
 tasks: [segmentation]
 formats: [NIfTI]
+specimen: [in_vivo]
 size_gb: 0.2
 access:
   type: open

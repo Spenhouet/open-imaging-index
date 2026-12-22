@@ -26,6 +26,28 @@ tasks: [regression, classification, longitudinal]
 countries: [US]
 vendors: [siemens, philips, ge]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: lu2021
+    where: 'ME-MPRAGE'
+  - contrast: FLAIR
+    acquired: [1, 1, 1]
+    source: lu2021
+    where: 'FLAIR'
+  - contrast: dwi
+    acquired: [2, 2, 2]
+    source: lu2021
+    where: '3.1 MRI Protocol, diffusion'
+  - contrast: T2starw
+    acquired: [1.2, 1.2, 1.2]
+    source: lu2021
+    where: '3D-GRE'
+  - contrast: T2w
+    acquired: [1, 1, 1]
+    source: lu2021
+    where: 'T2-weighted'
 access:
   type: application
   url: https://markvcid.partners.org/search_data_form

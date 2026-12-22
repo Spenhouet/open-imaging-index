@@ -23,6 +23,12 @@ tasks: [normative]
 countries: [US]
 vendors: [ge, siemens]
 field_strengths: [3, 7]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1.07, 1.07, 1.2]
+    source: nda-collection-2936
+    where: 'Collection description'
 access:
   type: application
   url: https://nda.nih.gov/edit_collection.html?id=2936

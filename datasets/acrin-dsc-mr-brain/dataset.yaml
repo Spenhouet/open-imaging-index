@@ -22,6 +22,7 @@ anatomy: [brain]
 conditions: [glioblastoma]
 tasks: [survival, longitudinal]
 formats: [DICOM]
+specimen: [in_vivo]
 size_gb: 86.89
 access:
   type: application

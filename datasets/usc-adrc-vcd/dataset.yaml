@@ -23,6 +23,7 @@ conditions: [healthy, mci]
 tasks: [longitudinal, regression]
 countries: [US]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: application
   url: https://adrc.usc.edu/resources/raw-data-access-ida/

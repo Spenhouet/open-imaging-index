@@ -18,6 +18,7 @@ modalities: [MR]
 contrasts: [bold]
 anatomy: [brain]
 # figshare API metadata of the record: 37366090266 bytes.
+specimen: [in_vivo]
 size_gb: 37.4
 access:
   type: not_shared

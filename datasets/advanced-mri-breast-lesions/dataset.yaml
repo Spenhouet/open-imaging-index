@@ -25,6 +25,7 @@ tasks: [segmentation, classification]
 formats: [DICOM, NIfTI]
 vendors: [ge]
 field_strengths: [1.5]
+specimen: [in_vivo]
 size_gb: 645.62
 access:
   type: open

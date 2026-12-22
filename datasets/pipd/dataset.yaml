@@ -21,6 +21,12 @@ conditions: [parkinsons, healthy]
 countries: [CN]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: MP2RAGE
+    acquired: [1, 1, 1]
+    source: ren2026
+    where: 'MRI acquisition'
 access:
   type: on_request
   url: https://www.scidb.cn/detail?dataSetId=33adb8f5043a4ec6b0cdbb243be8d6bb

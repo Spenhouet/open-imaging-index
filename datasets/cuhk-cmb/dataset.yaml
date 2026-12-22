@@ -24,6 +24,7 @@ formats: [NIfTI]
 countries: [HK]
 vendors: [philips]
 field_strengths: [3]
+specimen: [in_vivo]
 size_gb: 0.64
 access:
   type: open

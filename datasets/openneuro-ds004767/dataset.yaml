@@ -27,6 +27,13 @@ tasks: [segmentation]
 formats: [BIDS, NIfTI]
 countries: [US, ES]
 field_strengths: [9.4]
+specimen: [ex_vivo]
+voxel_sizes:
+  - contrast: T2w
+    file: [0.2, 0.2, 0.2]
+    source: openneuro-ds004767-v1-0-0
+    where: 'NIfTI headers of 40 of 55 T2w files'
+    note: '38 of 40 headers.'
 size_gb: 3.55
 access:
   type: open

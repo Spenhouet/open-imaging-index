@@ -31,6 +31,7 @@ formats: [NIfTI, BIDS]
 countries: [US, CA, JP, AU]
 vendors: [siemens, ge, philips]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: application
   url: https://www.a4studydata.org/

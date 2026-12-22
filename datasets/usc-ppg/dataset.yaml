@@ -29,6 +29,16 @@ tasks: [regression, classification, longitudinal]
 countries: [US]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: dce
+    acquired: [0.55, 0.55, 5]
+    source: montagne2020
+    where: 'Magnetic Resonance Imaging and Analysis'
+  - contrast: T1w
+    acquired: [1.1, 1.1, 1.2]
+    source: contreras2024
+    where: 'MRI data acquisition, preprocessing and analysis'
 access:
   type: on_request
   url: https://ida.loni.usc.edu/login.jsp?project=PPG

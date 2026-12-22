@@ -22,6 +22,7 @@ conditions: [copd, coronary_artery_disease]
 countries: [GB]
 vendors: [philips]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: not_shared
   url: https://doi.org/10.24376/rd.sgul.14510190

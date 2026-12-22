@@ -21,6 +21,12 @@ tasks: [normative, registration]
 countries: [KR]
 vendors: [ge]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: lee2016
+    where: 'Image acquisition and preparation'
 access:
   type: not_shared
   url: https://doi.org/10.4306/pi.2016.13.1.135

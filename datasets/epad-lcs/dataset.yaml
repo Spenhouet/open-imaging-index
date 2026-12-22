@@ -25,6 +25,7 @@ conditions: [alzheimers]
 tasks: [classification, regression, longitudinal, segmentation]
 formats: [NIfTI]
 vendors: [siemens, philips, ge]
+specimen: [in_vivo]
 access:
   type: application
   url: https://portal.addi.ad-datainitiative.org/

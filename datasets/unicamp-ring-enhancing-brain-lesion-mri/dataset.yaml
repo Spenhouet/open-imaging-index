@@ -25,6 +25,7 @@ formats: [DICOM]
 countries: [BR]
 vendors: [philips]
 field_strengths: [1.5]
+specimen: [in_vivo]
 access:
   type: not_shared
   url: https://doi.org/10.1590/1678-9199-jvatitd-2020-0011

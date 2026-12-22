@@ -24,6 +24,20 @@ formats: [NIfTI]
 countries: [DE]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T2w
+    acquired: [0.47, 0.47, 3]
+    source: adams2022-dib
+    where: 'How the data were acquired'
+  - contrast: dwi
+    acquired: [1.4, 1.4, 3]
+    source: adams2022-dib
+    where: 'How the data were acquired'
+  - contrast: ADC
+    acquired: [1.4, 1.4, 3]
+    source: adams2022-dib
+    where: 'How the data were acquired'
 size_gb: 2.98
 access:
   type: open

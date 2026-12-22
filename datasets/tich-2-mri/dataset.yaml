@@ -18,6 +18,7 @@ contrasts: [dwi, FLAIR, T2starw, swi, T1w, T2w]
 anatomy: [brain]
 conditions: [intracerebral_hemorrhage, cerebral_microbleeds]
 tasks: [segmentation, detection]
+specimen: [in_vivo]
 access:
   type: application
   url: https://doi.org/10.3389/fninf.2023.1204186

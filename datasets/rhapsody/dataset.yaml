@@ -23,6 +23,7 @@ conditions: [ischemic_stroke, intracranial_hemorrhage, cerebral_microbleeds]
 tasks: [longitudinal]
 # Countries with sites in the ClinicalTrials.gov location list.
 countries: [US]
+specimen: [in_vivo]
 access:
   type: on_request
   url: https://ida.loni.usc.edu/collaboration/access/appApply.jsp?project=RHAPSODY

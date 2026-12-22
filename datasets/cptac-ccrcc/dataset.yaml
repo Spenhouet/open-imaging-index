@@ -22,6 +22,7 @@ modalities: [CT, MR, SM]
 anatomy: [kidney]
 conditions: [ccrcc]
 formats: [DICOM, SVS]
+specimen: [in_vivo, ex_vivo]
 size_gb: 280.22
 access:
   type: open

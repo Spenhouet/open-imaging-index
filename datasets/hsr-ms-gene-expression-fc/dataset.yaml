@@ -23,6 +23,7 @@ conditions: [multiple_sclerosis, healthy]
 countries: [IT]
 vendors: [philips]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: not_shared
   url: https://doi.org/10.1038/s41398-026-03921-x

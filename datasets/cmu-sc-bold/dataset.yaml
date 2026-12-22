@@ -22,6 +22,20 @@ formats: [MAT]
 countries: [US]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: ashourvan2019
+    where: 'MRI acquisition'
+  - contrast: dwi
+    acquired: [2.4, 2.4, 2.4]
+    source: ashourvan2019
+    where: 'MRI acquisition'
+  - contrast: bold
+    acquired: [3.5, 3.5, 3.5]
+    source: ashourvan2019
+    where: 'MRI acquisition'
 access:
   type: not_shared
   url: https://figshare.com/articles/dataset/CMU_SC_and_BOLD_fMRI/7965065

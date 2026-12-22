@@ -24,6 +24,7 @@ tasks: [segmentation, normative]
 formats: [BIDS, NIfTI]
 vendors: [siemens, philips, ge]
 field_strengths: [3]
+specimen: [in_vivo]
 size_gb: 26
 access:
   type: open

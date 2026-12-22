@@ -20,6 +20,7 @@ anatomy: [brain]
 conditions: [healthy]
 countries: [CN]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: signed_agreement
   url: https://www.scidb.cn/en/detail?dataSetId=0e7b88d993ad4e189c52d4ec5c930aff

@@ -25,6 +25,26 @@ formats: [BIDS, NIfTI]
 countries: [US]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    file: [0.43, 0.43, 3.5]
+    source: ds003823-file-tree
+    where: 'NIfTI headers of 40 of 656 T1w files'
+    note: '24 of 40 headers.'
+  - contrast: T1w
+    file: [1, 1, 1]
+    source: ds003823-file-tree
+    where: 'NIfTI headers of 40 of 656 T1w files'
+    note: '16 of 40 headers.'
+  - contrast: bold
+    file: [3, 3, 3.99]
+    source: ds003823-file-tree
+    where: 'NIfTI headers of 40 of 2736 bold files'
+  - contrast: asl
+    file: [2.5, 2.5, 3]
+    source: ds003823-file-tree
+    where: 'NIfTI headers of 40 of 456 asl files'
 size_gb: 91.5
 access:
   type: open

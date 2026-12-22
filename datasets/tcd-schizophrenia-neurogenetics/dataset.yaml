@@ -22,6 +22,7 @@ conditions: [schizophrenia, schizoaffective_disorder, healthy]
 countries: [IE]
 vendors: [philips]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: not_shared
   url: https://doi.org/10.1002/hbm.24863

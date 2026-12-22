@@ -21,6 +21,12 @@ anatomy: [brain]
 countries: [DE]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: bold
+    acquired: [3, 3, 3]
+    source: krikova2024
+    where: '2.6 Magnetic resonance imaging'
 access:
   type: on_request
   url: https://doi.org/10.1002/hbm.26711

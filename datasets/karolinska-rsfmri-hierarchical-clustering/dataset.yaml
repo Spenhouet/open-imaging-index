@@ -19,6 +19,7 @@ tasks: [normative]
 countries: [SE]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: not_shared
   url: https://doi.org/10.1371/journal.pone.0076315

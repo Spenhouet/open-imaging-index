@@ -19,6 +19,7 @@ contrasts: [T2starw, swi]
 anatomy: [brain]
 conditions: [superficial_siderosis]
 tasks: [segmentation]
+specimen: [in_vivo]
 access:
   type: on_request
   url: https://arxiv.org/abs/2610.01542

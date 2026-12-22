@@ -23,6 +23,7 @@ countries: [IT]
 vendors: [siemens]
 field_strengths: [3]
 # "The size of the dataset is ~30GB" (Fiscone et al. 2024, Data Records).
+specimen: [in_vivo]
 size_gb: 30
 access:
   type: signed_agreement

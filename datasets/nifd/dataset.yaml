@@ -29,6 +29,7 @@ countries: [US]
 # Rochester on GE, all 3T); that sample also includes participants from a second UCSF study.
 vendors: [siemens, ge]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: application
   url: https://ida.loni.usc.edu/collaboration/access/appApply.jsp?project=NIFD

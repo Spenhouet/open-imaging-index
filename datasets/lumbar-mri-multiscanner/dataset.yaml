@@ -21,6 +21,18 @@ tasks: [segmentation, longitudinal]
 formats: [NIfTI]
 countries: [DE]
 vendors: [philips, siemens, ge]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [0.8, 1, 3]
+    source: alkhalil2022
+    where: 'Magnetic resonance imaging'
+    note: 'Reference protocol on the Philips scanner'
+  - contrast: T2w
+    acquired: [0.7, 0.98, 3]
+    source: alkhalil2022
+    where: 'Magnetic resonance imaging'
+    note: 'Reference protocol on the Philips scanner'
 access:
   type: open
   url: https://osf.io/qx5rt/

@@ -20,6 +20,16 @@ contrasts: [T1w, bold]
 anatomy: [brain]
 formats: [BIDS, NIfTI]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    file: [1, 1, 1]
+    source: openneuro-ds007026-v1
+    where: 'NIfTI headers of 40 of 52 T1w files'
+  - contrast: bold
+    file: [2.5, 2.5, 3]
+    source: openneuro-ds007026-v1
+    where: 'NIfTI headers of 40 of 630 bold files'
 size_gb: 64.6
 access:
   type: open

@@ -12,6 +12,7 @@
   import Seo from '#lib/components/app/Seo.svelte';
   import type { DatasetSummary } from '#lib/catalog/types.js';
   import { countryName, formatNumber, label } from '#lib/catalog/vocab.js';
+  import { formatVoxel, voxelEdges } from '#lib/catalog/voxel.js';
   import { SITE_URL, link } from '#lib/site.js';
 
   // Datasets side by side. The list lives in the URL (?ids=a,b,c), so a comparison can be shared.
@@ -58,10 +59,18 @@
       .join(', ');
   }
 
+  // One line per contrast. "In files" marks sizes that may be interpolated.
+  const voxels = (d: DatasetSummary) =>
+    (d.meta.voxel_sizes ?? [])
+      .map((v) => `${v.contrast ?? v.modality} ${formatVoxel(voxelEdges(v))}${v.acquired ? '' : ' (in files)'}`)
+      .join(', ');
+
   const rows: { group: string; label: string; value: (d: DatasetSummary) => string }[] = [
     { group: 'Data', label: 'Modality', value: (d) => list(d, 'modality') },
     { group: 'Data', label: 'Anatomy', value: (d) => list(d, 'anatomy') },
     { group: 'Data', label: 'Contrasts', value: (d) => (d.facets.contrast ?? []).join(', ') },
+    { group: 'Data', label: 'Voxel size', value: voxels },
+    { group: 'Data', label: 'In vivo or ex vivo', value: (d) => list(d, 'specimen') },
     { group: 'Data', label: 'Conditions', value: (d) => list(d, 'condition') },
     {
       group: 'Data',

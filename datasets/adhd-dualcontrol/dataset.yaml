@@ -21,6 +21,7 @@ formats: [BIDS, NIfTI]
 countries: [US]
 vendors: [ge]
 field_strengths: [3]
+specimen: [in_vivo]
 size_gb: 42.76
 access:
   type: open

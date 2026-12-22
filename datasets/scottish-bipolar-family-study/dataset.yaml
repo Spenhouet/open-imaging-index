@@ -21,6 +21,7 @@ tasks: [longitudinal]
 countries: [GB]
 vendors: [ge]
 field_strengths: [1.5]
+specimen: [in_vivo]
 access:
   type: not_shared
   url: https://doi.org/10.1371/journal.pone.0057357

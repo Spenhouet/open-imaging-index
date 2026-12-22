@@ -22,6 +22,24 @@ conditions: [healthy, scd, mci, alzheimers]
 countries: [FR]
 vendors: [philips, ge]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: garniercrussard2025
+    where: 'MRI acquisition and processing'
+  - contrast: T2w
+    acquired: [1, 1, 2]
+    source: garniercrussard2025
+    where: 'MRI acquisition and processing'
+  - contrast: FLAIR
+    acquired: [0.78, 0.78, 2]
+    source: garniercrussard2025
+    where: 'MRI acquisition and processing'
+  - modality: PT
+    file: [1.95, 1.95, 3.27]
+    source: garniercrussard2025
+    where: '18F-Florbetapir PET (AV45) and 18F-Fluorodeoxyglucose PET (FDG)'
 access:
   type: on_request
   url: https://doi.org/10.3389/fnagi.2022.899158

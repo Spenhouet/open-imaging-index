@@ -20,6 +20,7 @@ tasks: [segmentation]
 formats: [NIfTI]
 countries: [US, GB, NL, DE, CA, IL, FR, CH, HU, IT, IN]
 vendors: [philips]
+specimen: [in_vivo]
 access:
   type: open
   url: http://medicaldecathlon.com/

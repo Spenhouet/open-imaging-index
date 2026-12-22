@@ -30,6 +30,7 @@ modalities: [MR, CT, PT]
 contrasts: [dwi, bold]
 anatomy: [brain]
 conditions: [traumatic_brain_injury]
+specimen: [in_vivo]
 access:
   type: application
   url: https://fitbir.nih.gov/content/access-data

@@ -23,6 +23,7 @@ conditions: [breast_cancer]
 tasks: [classification, detection, segmentation]
 formats: [DICOM]
 countries: [US]
+specimen: [in_vivo]
 size_gb: 163.51
 access:
   type: open

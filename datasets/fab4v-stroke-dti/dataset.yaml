@@ -20,6 +20,7 @@ conditions: [ischemic_stroke, visual_field_defect]
 tasks: [segmentation]
 countries: [NL]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: not_shared
   url: https://data.mendeley.com/datasets/ggzr68kmrt

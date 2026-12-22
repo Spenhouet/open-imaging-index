@@ -18,6 +18,7 @@ contrasts: [bold, dwi]
 anatomy: [brain]
 conditions: [healthy]
 countries: [CA]
+specimen: [in_vivo]
 size_gb: 0.25
 access:
   type: not_shared

@@ -25,6 +25,20 @@ countries: [IT]
 vendors: [philips]
 field_strengths: [3]
 # 28,799,075,393 bytes raw archive plus 61,619,169,280 bytes derivatives archive (figshare API).
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: bold
+    acquired: [3, 3, 3]
+    source: setti2025
+    where: 'MR Acquisition'
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: setti2025
+    where: 'MR Acquisition'
+  - contrast: T2w
+    acquired: [1, 1, 1]
+    source: setti2025
+    where: 'MR Acquisition'
 size_gb: 90.4
 access:
   type: open

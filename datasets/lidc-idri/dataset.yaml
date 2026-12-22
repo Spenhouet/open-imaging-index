@@ -23,6 +23,7 @@ conditions: [pulmonary_nodule, lung_cancer]
 tasks: [detection, segmentation, classification]
 formats: [DICOM]
 countries: [US]
+specimen: [in_vivo]
 size_gb: 133.16
 access:
   type: open

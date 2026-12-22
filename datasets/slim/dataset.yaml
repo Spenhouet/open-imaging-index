@@ -25,6 +25,21 @@ formats: [NIfTI]
 countries: [CN]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: liu2017
+    where: '3D structural MRI'
+  - contrast: bold
+    acquired: [3.4, 3.4, 3]
+    source: liu2017
+    where: 'Resting-state fMRI'
+    note: '1 mm gap between slices'
+  - contrast: dwi
+    acquired: [2, 2, 2]
+    source: liu2017
+    where: 'Diffusion weighted imaging (DWI)'
 size_gb: 124.4
 access:
   type: open

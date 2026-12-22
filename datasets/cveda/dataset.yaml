@@ -23,6 +23,7 @@ tasks: [longitudinal, regression]
 countries: [IN]
 vendors: [siemens, philips]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: application
   url: https://cveda-project.org/dataset.html

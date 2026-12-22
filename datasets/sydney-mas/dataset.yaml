@@ -22,6 +22,16 @@ tasks: [longitudinal, detection]
 countries: [AU]
 vendors: [philips]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: alqarni2023
+    where: 'MRI acquisition'
+  - contrast: FLAIR
+    acquired: [0.488, 0.488, 3.5]
+    source: alqarni2023
+    where: 'MRI acquisition'
 access:
   type: application
   url: https://www.unsw.edu.au/cheba/dpau/data-access-application

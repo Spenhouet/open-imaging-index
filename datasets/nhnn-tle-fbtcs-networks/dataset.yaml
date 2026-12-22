@@ -26,6 +26,12 @@ formats: [MAT]
 countries: [GB]
 vendors: [ge]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: dwi
+    file: [1.875, 1.875, 2.4]
+    source: sinha2021
+    where: 'Methods, diffusion-weighted MRI'
 access:
   type: not_shared
   url: https://zenodo.org/records/4432083

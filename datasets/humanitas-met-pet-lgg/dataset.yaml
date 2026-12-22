@@ -24,6 +24,7 @@ tasks: [classification, survival]
 countries: [IT]
 vendors: [ge, siemens]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: on_request
   url: https://zenodo.org/records/5642568

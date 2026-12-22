@@ -25,6 +25,7 @@ formats: [NIfTI]
 countries: [US, NL, CH, FR, BE, IE]
 vendors: [siemens, philips, ge]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
 access:
   type: registration
   url: https://fcon_1000.projects.nitrc.org/indi/req_access.html

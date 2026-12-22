@@ -25,6 +25,7 @@ tasks: [longitudinal]
 # Countries with sites in the ClinicalTrials.gov location list. The paper reports 8 countries; the registry lists
 # Puerto Rico separately from the United States.
 countries: [US, AU, CA, CZ, JP, NL, PL, PR, GB]
+specimen: [in_vivo]
 access:
   type: not_shared
   url: https://vivli.org/ourmember/lilly/

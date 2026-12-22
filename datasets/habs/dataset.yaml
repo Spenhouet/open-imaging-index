@@ -27,6 +27,12 @@ formats: [NIfTI]
 countries: [US]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: bold
+    acquired: [3, 3, 3]
+    source: habs-release-2-notes
+    where: 'p. 3'
 access:
   type: application
   url: https://www.synapse.org/habs

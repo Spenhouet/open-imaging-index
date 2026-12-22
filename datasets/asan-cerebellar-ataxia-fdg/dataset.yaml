@@ -27,6 +27,7 @@ conditions:
   ]
 countries: [KR]
 vendors: [siemens, ge]
+specimen: [in_vivo]
 access:
   type: on_request
   url: https://doi.org/10.1371/journal.pone.0173275

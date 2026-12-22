@@ -21,6 +21,7 @@ conditions: [ckd, mci]
 countries: [BR]
 vendors: [siemens]
 field_strengths: [1.5]
+specimen: [in_vivo]
 access:
   type: not_shared
   url: https://doi.org/10.1590/2175-8239-jbn-2021-0194

@@ -23,6 +23,7 @@ anatomy: [brain]
 conditions: [glioblastoma]
 tasks: [survival]
 countries: [IT]
+specimen: [in_vivo]
 access:
   type: on_request
   url: https://zenodo.org/records/5993214

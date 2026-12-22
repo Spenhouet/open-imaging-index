@@ -29,6 +29,23 @@ formats: [NIfTI]
 countries: [DE]
 vendors: [siemens]
 field_strengths: [7]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: MP2RAGE
+    acquired: [0.7, 0.7, 0.7]
+    source: forstmann2014
+    where: 'Table 2'
+    note: 'Whole brain'
+  - contrast: MP2RAGE
+    acquired: [0.6, 0.6, 0.6]
+    source: forstmann2014
+    where: 'Table 3'
+    note: 'Slab'
+  - contrast: MEGRE
+    acquired: [0.5, 0.5, 0.5]
+    source: forstmann2014
+    where: 'Table 4'
+    note: 'Slab'
 size_gb: 17.9
 access:
   type: registration

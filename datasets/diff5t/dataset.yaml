@@ -24,6 +24,7 @@ formats: [NIfTI, MAT]
 countries: [CN]
 vendors: [united_imaging]
 field_strengths: [5]
+specimen: [in_vivo]
 size_gb: 23204
 access:
   type: application

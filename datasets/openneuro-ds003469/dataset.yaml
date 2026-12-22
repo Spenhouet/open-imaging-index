@@ -23,6 +23,16 @@ tasks: [normative]
 formats: [BIDS, NIfTI]
 vendors: [philips]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    file: [0.977, 0.977, 1]
+    source: openneuro-ds003469-v100
+    where: 'NIfTI headers of 40 of 81 T1w files'
+  - contrast: bold
+    file: [3.125, 3.125, 3.41]
+    source: openneuro-ds003469-v100
+    where: 'NIfTI headers of 40 of 81 bold files'
 size_gb: 5.9
 access:
   type: open

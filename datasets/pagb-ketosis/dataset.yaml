@@ -27,6 +27,17 @@ formats: [BIDS, NIfTI]
 # Participants were recruited in the Boston metropolitan area under the Massachusetts General Hospital IRB (antal2025, Methods).
 countries: [US]
 field_strengths: [7]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    file: [1, 1, 1]
+    source: openneuro-ds005405-v1-0-3
+    where: 'NIfTI headers of 40 of 404 T1w files'
+  - contrast: bold
+    file: [2, 2, 1.5]
+    source: openneuro-ds005405-v1-0-3
+    where: 'NIfTI headers of 40 of 404 bold files'
+    note: '38 of 40 headers.'
 size_gb: 491.3
 access:
   type: open

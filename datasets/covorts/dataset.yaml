@@ -22,6 +22,7 @@ conditions: [covid19, olfactory_dysfunction, parosmia]
 countries: [NL]
 vendors: [philips]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: not_shared
   url: https://doi.org/10.17026/LS/YZHHK7

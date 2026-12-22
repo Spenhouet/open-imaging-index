@@ -36,6 +36,16 @@ formats: [BIDS, NIfTI]
 countries: [US]
 vendors: [ge]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    file: [1, 1, 1]
+    source: openneuro-ds005754-v1-1-1
+    where: 'NIfTI headers of 40 of 124 T1w files'
+  - contrast: bold
+    file: [3.75, 3.75, 3.8]
+    source: openneuro-ds005754-v1-1-1
+    where: 'NIfTI headers of 40 of 372 bold files'
 size_gb: 17.6
 access:
   type: open

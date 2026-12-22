@@ -26,6 +26,7 @@ tasks: [segmentation, classification, survival]
 formats: [DICOM]
 countries: [CA]
 vendors: [ge, philips, siemens]
+specimen: [in_vivo]
 size_gb: 9.87
 access:
   type: open

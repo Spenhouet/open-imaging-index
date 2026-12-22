@@ -26,6 +26,7 @@ formats: [MHA, NIfTI]
 countries: [NL]
 vendors: [siemens, philips]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
 size_gb: 26.9
 access:
   type: open

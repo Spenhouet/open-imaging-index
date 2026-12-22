@@ -23,6 +23,7 @@ tasks: [normative]
 countries: [FR]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: application
   url: https://research.i-share.fr/complete-process-procedures/

@@ -25,6 +25,16 @@ tasks: [longitudinal, regression, segmentation]
 countries: [GB]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: bold
+    acquired: [3, 3, 4]
+    source: lane2017
+    where: 'Resting state fMRI (rs-fMRI)'
+  - contrast: dwi
+    acquired: [2.5, 2.5, 2.5]
+    source: lane2017
+    where: 'Diffusion-weighted MRI'
 access:
   type: application
   url: https://skylark.ucl.ac.uk/NSHD/forms/data-access-request-form/

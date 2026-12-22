@@ -27,6 +27,7 @@ countries: [DE, CH]
 vendors: [philips, siemens]
 field_strengths: [1.5, 3]
 # ISLES-2022.zip on Zenodo record 7960856 (version 2.3.1): 1,692,717,470 bytes.
+specimen: [in_vivo]
 size_gb: 1.7
 access:
   type: open

@@ -23,6 +23,28 @@ conditions: [glioma]
 tasks: [segmentation, classification]
 formats: [NIfTI, DICOM]
 countries: [US, DE, CH, CA, HU, IN]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    file: [1, 1, 1]
+    source: baid2021
+    where: '2.1.1 Imaging Data Description'
+    note: 'Resampled to the SRI24 atlas'
+  - contrast: T1w_ce
+    file: [1, 1, 1]
+    source: baid2021
+    where: '2.1.1 Imaging Data Description'
+    note: 'Resampled to the SRI24 atlas'
+  - contrast: T2w
+    file: [1, 1, 1]
+    source: baid2021
+    where: '2.1.1 Imaging Data Description'
+    note: 'Resampled to the SRI24 atlas'
+  - contrast: FLAIR
+    file: [1, 1, 1]
+    source: baid2021
+    where: '2.1.1 Imaging Data Description'
+    note: 'Resampled to the SRI24 atlas'
 size_gb: 142
 access:
   type: open

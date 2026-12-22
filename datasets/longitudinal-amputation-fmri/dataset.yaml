@@ -30,6 +30,16 @@ countries: [GB]
 vendors: [siemens]
 field_strengths: [3]
 # 236,358,511,469 bytes for snapshot 1.0.5 (OpenNeuro GraphQL summary).
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    file: [1, 1, 1]
+    source: openneuro-ds008022-v1-0-5
+    where: 'NIfTI headers of 40 of 143 T1w files'
+  - contrast: bold
+    file: [2, 2, 2]
+    source: openneuro-ds008022-v1-0-5
+    where: 'NIfTI headers of 40 of 591 bold files'
 size_gb: 236.4
 access:
   type: open

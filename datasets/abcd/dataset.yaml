@@ -24,6 +24,7 @@ formats: [DICOM, NIfTI, BIDS]
 countries: [US]
 vendors: [siemens, ge, philips]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: application
   url: https://www.nbdc-datahub.org/data-access-process

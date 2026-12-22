@@ -25,6 +25,20 @@ formats: [BIDS, NIfTI]
 countries: [DE]
 vendors: [philips]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    file: [0.984, 0.984, 1]
+    source: openneuro-ds004873-v2
+    where: 'NIfTI headers of all 38 T1w files'
+  - contrast: MESE
+    file: [2, 2, 3.3]
+    source: openneuro-ds004873-v2
+    where: 'NIfTI headers of 40 of 312 MESE files'
+  - contrast: bold
+    file: [3, 3, 3.2]
+    source: openneuro-ds004873-v2
+    where: 'NIfTI headers of all 39 bold files'
 access:
   type: open
   url: https://openneuro.org/datasets/ds004873/versions/2.0.7

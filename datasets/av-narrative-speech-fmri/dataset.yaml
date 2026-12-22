@@ -26,6 +26,7 @@ formats: [ANALYZE, NIfTI]
 countries: [US]
 vendors: [philips]
 field_strengths: [3]
+specimen: [in_vivo]
 size_gb: 16.66
 access:
   type: open

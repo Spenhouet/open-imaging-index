@@ -21,6 +21,7 @@ anatomy: [brain]
 conditions: [borderline_personality_disorder, cluster_c_personality_disorder, healthy]
 countries: [NL, DE]
 field_strengths: [3]
+specimen: [in_vivo]
 size_gb: 0.59
 access:
   type: not_shared

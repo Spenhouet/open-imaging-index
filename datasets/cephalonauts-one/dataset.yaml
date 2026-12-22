@@ -21,6 +21,12 @@ formats: [NIfTI]
 countries: [FR]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: bold
+    acquired: [3, 3, 3]
+    source: collas2026
+    where: '3.2 Brain activity recordings, p. 5'
 access:
   type: signed_agreement
   url: https://huggingface.co/datasets/karavela/cephalonauts_one

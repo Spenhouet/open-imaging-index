@@ -26,6 +26,71 @@ formats: [BIDS, NIfTI]
 countries: [US]
 vendors: [siemens, philips]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: FLAIR
+    file: [1.2, 1, 1]
+    source: openneuro-ds007522-v2-0-1
+    where: 'NIfTI headers of 40 of 1229 FLAIR files'
+  - contrast: T1w
+    file: [1, 1, 1]
+    source: openneuro-ds007522-v2-0-1
+    where: 'NIfTI headers of 40 of 1262 T1w files'
+  - contrast: dwi
+    file: [2, 2, 2]
+    source: openneuro-ds007522-v2-0-1
+    where: 'NIfTI headers of 40 of 1240 dwi files'
+    note: '33 of 40 headers.'
+  - contrast: dwi
+    file: [1.812, 1.812, 2]
+    source: openneuro-ds007522-v2-0-1
+    where: 'NIfTI headers of 40 of 1240 dwi files'
+    note: '7 of 40 headers.'
+  - contrast: bold
+    file: [2.5, 2.5, 2.5]
+    source: openneuro-ds007522-v2-0-1
+    where: 'NIfTI headers of 40 of 1240 bold files'
+    note: '36 of 40 headers.'
+  - contrast: bold
+    file: [1.964, 1.964, 2.5]
+    source: openneuro-ds007522-v2-0-1
+    where: 'NIfTI headers of 40 of 1240 bold files'
+    note: '4 of 40 headers.'
+  - contrast: asl
+    file: [1.875, 1.875, 4.5]
+    source: openneuro-ds007522-v2-0-1
+    where: 'NIfTI headers of 40 of 1853 asl files'
+    note: '28 of 40 headers.'
+  - contrast: asl
+    file: [1.797, 1.797, 4.5]
+    source: openneuro-ds007522-v2-0-1
+    where: 'NIfTI headers of 40 of 1853 asl files'
+    note: '12 of 40 headers.'
+  - contrast: T2w
+    file: [0.391, 0.391, 2]
+    source: openneuro-ds007522-v2-0-1
+    where: 'NIfTI headers of 40 of 847 T2w files'
+    note: '22 of 40 headers.'
+  - contrast: T2w
+    file: [0.365, 0.365, 2]
+    source: openneuro-ds007522-v2-0-1
+    where: 'NIfTI headers of 40 of 847 T2w files'
+    note: '12 of 40 headers.'
+  - contrast: T2w
+    file: [1, 1, 1]
+    source: openneuro-ds007522-v2-0-1
+    where: 'NIfTI headers of 40 of 847 T2w files'
+    note: '6 of 40 headers.'
+  - contrast: T2starw
+    file: [0.521, 0.521, 1.8]
+    source: openneuro-ds007522-v2-0-1
+    where: 'NIfTI headers of 40 of 11020 T2starw files'
+    note: '31 of 40 headers.'
+  - contrast: T2starw
+    file: [0.5, 0.5, 1.8]
+    source: openneuro-ds007522-v2-0-1
+    where: 'NIfTI headers of 40 of 11020 T2starw files'
+    note: '9 of 40 headers.'
 size_gb: 526.5
 access:
   type: open

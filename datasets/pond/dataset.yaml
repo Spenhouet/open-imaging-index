@@ -26,6 +26,18 @@ formats: [NIfTI]
 countries: [CA]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: seguin2022
+    where: '4 MAGNETIC RESONANCE IMAGING'
+    note: 'Tim Trio scanner'
+  - contrast: T1w
+    acquired: [0.8, 0.8, 0.8]
+    source: seguin2022
+    where: '4 MAGNETIC RESONANCE IMAGING'
+    note: 'Prisma scanner'
 size_gb: 303
 access:
   type: application

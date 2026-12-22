@@ -24,6 +24,7 @@ tasks: [segmentation]
 countries: [IT]
 vendors: [ge]
 field_strengths: [1.5]
+specimen: [in_vivo]
 access:
   type: on_request
   url: https://zenodo.org/records/7395773

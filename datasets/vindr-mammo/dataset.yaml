@@ -22,6 +22,7 @@ tasks: [classification, detection]
 formats: [DICOM]
 countries: [VN]
 vendors: [siemens, other]
+specimen: [in_vivo]
 access:
   type: signed_agreement
   url: https://physionet.org/content/vindr-mammo/1.0.0/

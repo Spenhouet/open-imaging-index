@@ -24,6 +24,20 @@ anatomy: [brain]
 countries: [US]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: austin2022
+    where: 'Brain MRI Acquisition and Processing'
+  - contrast: T2w
+    acquired: [1, 1, 1]
+    source: austin2022
+    where: 'Brain MRI Acquisition and Processing'
+  - contrast: FLAIR
+    acquired: [1, 1, 1]
+    source: austin2022
+    where: 'Brain MRI Acquisition and Processing'
 access:
   type: application
   url: https://mesa-nhlbi.org/researchers/publications

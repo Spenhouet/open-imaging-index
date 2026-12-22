@@ -26,6 +26,7 @@ anatomy: [brain]
 conditions: [mci, dementia]
 tasks: [classification]
 countries: [US]
+specimen: [in_vivo]
 access:
   type: application
   url: https://ida.loni.usc.edu/collaboration/access/appApply.jsp?project=NEW_IDEAS

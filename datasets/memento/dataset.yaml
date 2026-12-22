@@ -25,6 +25,7 @@ conditions: [mci]
 tasks: [longitudinal]
 countries: [FR]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
 access:
   type: application
   url: https://host.credim.u-bordeaux.fr/dnn-memento/Espacechercheurs/Proposerunprojet.aspx

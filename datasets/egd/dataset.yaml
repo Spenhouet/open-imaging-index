@@ -24,6 +24,28 @@ formats: [NIfTI]
 countries: [NL]
 vendors: [siemens, philips, ge, canon]
 field_strengths: [0.5, 1, 1.5, 3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    file: [1, 1, 1]
+    source: vandervoort2021
+    where: '2.1 Imaging'
+    note: 'Registered to the MNI152 atlas'
+  - contrast: T1w_ce
+    file: [1, 1, 1]
+    source: vandervoort2021
+    where: '2.1 Imaging'
+    note: 'Registered to the MNI152 atlas'
+  - contrast: T2w
+    file: [1, 1, 1]
+    source: vandervoort2021
+    where: '2.1 Imaging'
+    note: 'Registered to the MNI152 atlas'
+  - contrast: FLAIR
+    file: [1, 1, 1]
+    source: vandervoort2021
+    where: '2.1 Imaging'
+    note: 'Registered to the MNI152 atlas'
 access:
   type: signed_agreement
   url: https://xnat.bmia.nl/data/archive/projects/egd

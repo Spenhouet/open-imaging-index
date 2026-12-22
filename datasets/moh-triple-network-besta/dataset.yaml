@@ -23,6 +23,17 @@ conditions: [migraine, healthy]
 countries: [IT]
 vendors: [philips]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: demichelis2025
+    where: 'MRI assessment'
+  - contrast: bold
+    acquired: [3, 3, 3.2]
+    source: demichelis2025
+    where: 'MRI assessment'
+    note: '0.4 mm gap between slices'
 access:
   type: on_request
   url: https://zenodo.org/records/20543967

@@ -24,6 +24,7 @@ tasks: [segmentation, classification, registration, detection]
 formats: [DICOM]
 countries: [US]
 vendors: [siemens, ge, philips, eigen, hitachi]
+specimen: [in_vivo]
 size_gb: 80.21
 access:
   type: open

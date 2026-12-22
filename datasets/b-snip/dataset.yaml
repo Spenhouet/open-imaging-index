@@ -22,6 +22,7 @@ tasks: [classification]
 countries: [US]
 vendors: [ge, philips, siemens]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: application
   url: https://nda.nih.gov/edit_collection.html?id=2274

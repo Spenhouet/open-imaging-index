@@ -18,6 +18,7 @@ modalities: [MR]
 anatomy: [brain]
 field_strengths: [5]
 # DataCite metadata of the ScienceDB record: 1948028529 bytes in 1 file.
+specimen: [in_vivo]
 size_gb: 1.95
 access:
   type: application

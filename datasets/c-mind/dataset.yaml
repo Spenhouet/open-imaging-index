@@ -22,6 +22,7 @@ tasks: [normative, longitudinal]
 countries: [US]
 vendors: [philips]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: application
   url: https://nda.nih.gov/edit_collection.html?id=2329

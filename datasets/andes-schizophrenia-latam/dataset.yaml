@@ -20,6 +20,7 @@ conditions: [schizophrenia, healthy]
 countries: [AR, BR, CL, CO, MX]
 vendors: [ge, philips, siemens]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
 access:
   type: on_request
   url: https://doi.org/10.1192/bjp.2020.143

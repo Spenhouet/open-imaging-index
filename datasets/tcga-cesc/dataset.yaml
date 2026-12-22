@@ -22,6 +22,7 @@ conditions: [cervical_squamous_cell_carcinoma, endocervical_adenocarcinoma]
 formats: [DICOM]
 countries: [BR]
 vendors: [ge, philips, siemens]
+specimen: [in_vivo]
 size_gb: 9.5
 access:
   type: open

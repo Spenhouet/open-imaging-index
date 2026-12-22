@@ -23,6 +23,20 @@ tasks: [longitudinal, classification]
 countries: [US]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: hazlett2012
+    where: 'MRI acquisition'
+  - contrast: T2w
+    acquired: [1, 1, 1]
+    source: hazlett2012
+    where: 'MRI acquisition'
+  - contrast: dwi
+    acquired: [2, 2, 2]
+    source: wolff2012
+    where: 'Image Acquisition'
 access:
   type: application
   url: https://nda.nih.gov/edit_collection.html?id=19

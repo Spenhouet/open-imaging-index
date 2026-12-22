@@ -23,6 +23,7 @@ tasks: [longitudinal]
 countries: [AU]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: application
   url: https://ams.aspree.org/public/request-data/access-aspree-data/

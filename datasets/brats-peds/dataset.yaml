@@ -28,6 +28,7 @@ tasks: [segmentation, survival]
 formats: [NIfTI]
 vendors: [siemens, ge, philips, hitachi, canon]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
 size_gb: 32.7
 access:
   type: open

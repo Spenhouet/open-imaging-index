@@ -118,6 +118,11 @@
         text: `At least ${browse.filters.minSubjects} subjects`,
         remove: () => (browse.filters.minSubjects = 0)
       });
+    if (browse.filters.voxel) {
+      const [a, b] = browse.filters.voxel;
+      const range = !Number.isFinite(b) ? `from ${a}` : a ? `${a} to ${b}` : `up to ${b}`;
+      out.push({ key: 'voxel', text: `Voxels ${range} mm`, remove: () => (browse.filters.voxel = null) });
+    }
     return out;
   });
 

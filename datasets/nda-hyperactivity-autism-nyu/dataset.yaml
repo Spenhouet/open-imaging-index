@@ -17,6 +17,7 @@ contrasts: [T1w, bold]
 anatomy: [brain]
 conditions: [autism]
 countries: [US]
+specimen: [in_vivo]
 access:
   type: application
   url: https://nda.nih.gov/edit_collection.html?id=1551

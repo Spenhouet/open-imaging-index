@@ -22,6 +22,21 @@ conditions: [neurofibromatosis_type_1]
 countries: [GB]
 vendors: [philips]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [0.94, 0.94, 1]
+    source: garg2022
+    where: 'Structural and MRS data acquisition and analysis'
+  - contrast: T2w
+    acquired: [0.45, 0.45, 3]
+    source: garg2022
+    where: 'Structural and MRS data acquisition and analysis'
+    note: '1 mm gap between slices'
+  - contrast: bold
+    acquired: [2.5, 2.5, 3.5]
+    source: garg2022
+    where: 'fMRI data acquisition and analyses'
 access:
   type: application
   url: https://www.synapse.org/#!Synapse:syn52293671

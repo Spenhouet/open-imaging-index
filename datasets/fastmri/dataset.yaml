@@ -24,6 +24,13 @@ formats: [HDF5, DICOM]
 countries: [US]
 vendors: [siemens]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: PDw
+    acquired: [0.5, 0.5, 3]
+    source: zbontar2018
+    where: '4.2 Knee k-space Data'
+    note: 'Knee scans'
 access:
   type: signed_agreement
   url: https://fastmri.med.nyu.edu/

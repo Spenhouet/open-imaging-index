@@ -23,6 +23,7 @@ tasks: [classification]
 formats: [NIfTI]
 countries: [US, BE, DE, IE]
 vendors: [siemens, philips, ge]
+specimen: [in_vivo]
 access:
   type: registration
   url: https://fcon_1000.projects.nitrc.org/indi/abide/abide_I.html

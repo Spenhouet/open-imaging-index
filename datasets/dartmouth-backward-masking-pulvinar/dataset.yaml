@@ -24,6 +24,12 @@ countries: [US]
 vendors: [philips]
 field_strengths: [3]
 formats: [NIfTI]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [0.94, 0.94, 1]
+    source: kim2017
+    where: '2.3. Image acquisition'
 access:
   type: not_shared
   url: https://neurovault.org/collections/3063/

@@ -24,6 +24,12 @@ countries: [DE]
 vendors: [siemens]
 field_strengths: [7]
 # Image package (Dryad, Zenodo). The separate raw data package is about 1.4 TB, see access.note.
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [0.25, 0.25, 0.25]
+    source: luesebrink2017
+    where: 'Abstract'
 size_gb: 20.7
 access:
   type: open

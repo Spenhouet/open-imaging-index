@@ -25,6 +25,13 @@ formats: [BIDS, NIfTI]
 # The ethics approval in dataset_description.json is from a French committee (CPP sud Mediterranee 2).
 countries: [FR]
 field_strengths: [7]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1map
+    file: [0.597, 0.597, 0.6]
+    source: openneuro-ds003967-v1-0-0
+    where: 'NIfTI headers of 40 of 60 T1map files'
+    note: '39 of 40 headers.'
 size_gb: 1.17
 access:
   type: open

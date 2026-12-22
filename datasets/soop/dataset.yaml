@@ -25,6 +25,48 @@ formats: [BIDS, NIfTI]
 countries: [US]
 vendors: [philips, ge, siemens]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: FLAIR
+    file: [0.9, 0.489, 0.489]
+    source: openneuro-ds004889-v112
+    where: 'NIfTI headers of 40 of 1715 FLAIR files'
+    note: '14 of 40 headers.'
+  - contrast: FLAIR
+    file: [0.9, 0.781, 0.781]
+    source: openneuro-ds004889-v112
+    where: 'NIfTI headers of 40 of 1715 FLAIR files'
+    note: '4 of 40 headers.'
+  - contrast: T1w
+    file: [0.5, 0.475, 0.475]
+    source: openneuro-ds004889-v112
+    where: 'NIfTI headers of 40 of 1715 T1w files'
+    note: '14 of 40 headers.'
+  - contrast: T1w
+    file: [1, 0.868, 0.868]
+    source: openneuro-ds004889-v112
+    where: 'NIfTI headers of 40 of 1715 T1w files'
+    note: '4 of 40 headers.'
+  - contrast: dwi
+    file: [1.106, 1.106, 6]
+    source: openneuro-ds004889-v112
+    where: 'NIfTI headers of 40 of 3430 dwi files'
+    note: '10 of 40 headers.'
+  - contrast: dwi
+    file: [0.898, 0.898, 6]
+    source: openneuro-ds004889-v112
+    where: 'NIfTI headers of 40 of 3430 dwi files'
+    note: '7 of 40 headers.'
+  - contrast: dwi
+    file: [1.042, 1.042, 6]
+    source: openneuro-ds004889-v112
+    where: 'NIfTI headers of 40 of 3430 dwi files'
+    note: '5 of 40 headers.'
+  - contrast: dwi
+    file: [0.933, 0.933, 6]
+    source: openneuro-ds004889-v112
+    where: 'NIfTI headers of 40 of 3430 dwi files'
+    note: '4 of 40 headers.'
 size_gb: 71.9
 access:
   type: open

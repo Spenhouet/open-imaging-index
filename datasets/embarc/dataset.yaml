@@ -20,6 +20,12 @@ conditions: [depression, healthy]
 tasks: [classification, longitudinal]
 countries: [US]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: asl
+    acquired: [3.44, 3.44, 5]
+    source: cherry2019
+    where: '2.3 Data Acquisition and Imaging Parameters'
 access:
   type: application
   url: https://nda.nih.gov/edit_collection.html?id=2199

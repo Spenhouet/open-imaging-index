@@ -20,6 +20,7 @@ contrasts: [bold]
 anatomy: [brain]
 conditions: [depression, healthy]
 # DataCite metadata of the ScienceDB record: 1188337193 bytes in 1 file.
+specimen: [in_vivo]
 size_gb: 1.19
 access:
   type: application

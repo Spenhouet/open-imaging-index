@@ -24,6 +24,7 @@ formats: [BIDS]
 countries: [US]
 vendors: [ge]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: application
   url: https://midus.wisc.edu/midus-neuroscience-repository/

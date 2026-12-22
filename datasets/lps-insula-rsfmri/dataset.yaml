@@ -18,6 +18,7 @@ contrasts: [bold]
 anatomy: [brain]
 conditions: [healthy]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: not_shared
   url: https://neurovault.org/collections/807/

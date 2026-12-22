@@ -22,6 +22,7 @@ conditions: [dementia]
 tasks: [classification]
 formats: [NIfTI, BIDS]
 countries: [US]
+specimen: [in_vivo]
 access:
   type: application
   url: https://sites.wustl.edu/oasisbrains/home/access/

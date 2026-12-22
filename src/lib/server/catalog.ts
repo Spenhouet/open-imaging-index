@@ -36,6 +36,12 @@ function pickMeta(m: DatasetEntry['meta']): DatasetEntry['meta'] {
     size_gb: m.size_gb,
     formats: m.formats,
     tasks: m.tasks,
+    voxel_sizes: m.voxel_sizes?.map(({ contrast, modality, acquired, file }) => ({
+      contrast,
+      modality,
+      acquired,
+      file
+    })),
     citation: m.citation
   };
   return keep as DatasetEntry['meta'];

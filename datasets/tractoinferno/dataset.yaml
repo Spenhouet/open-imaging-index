@@ -25,6 +25,12 @@ formats: [BIDS, NIfTI]
 countries: [FR, GB, US, SE, CA]
 vendors: [siemens, philips, ge]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    file: [1, 1, 1]
+    source: openneuro-ds003900-v111
+    where: 'NIfTI header of the one T1w file'
 access:
   type: open
   url: https://openneuro.org/datasets/ds003900/versions/1.1.1

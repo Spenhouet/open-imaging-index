@@ -25,6 +25,24 @@ formats: [NIfTI]
 countries: [US]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [0.8, 0.8, 0.8]
+    source: harms2018
+    where: '3.1. T1w and T2w structural imaging'
+  - contrast: T2w
+    acquired: [0.8, 0.8, 0.8]
+    source: harms2018
+    where: '3.1. T1w and T2w structural imaging'
+  - contrast: bold
+    acquired: [2, 2, 2]
+    source: harms2018
+    where: '3.2. BOLD imaging'
+  - contrast: dwi
+    acquired: [1.5, 1.5, 1.5]
+    source: harms2018
+    where: '3.3. Diffusion imaging'
 access:
   type: application
   url: https://nda.nih.gov/general-query.html?q=query=featured-datasets:HCP%20Aging%20and%20Development

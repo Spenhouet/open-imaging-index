@@ -19,6 +19,13 @@ conditions: [functional_neurological_disorder, healthy]
 countries: [CZ]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: bold
+    acquired: [3, 3, 3]
+    source: mueller2022
+    where: '2.2 Image acquisition'
+    note: '0.45 mm gap between slices'
 access:
   type: on_request
   url: https://doi.org/10.1016/j.nicl.2022.102981

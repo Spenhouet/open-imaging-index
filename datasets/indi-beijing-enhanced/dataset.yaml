@@ -22,6 +22,7 @@ conditions: [healthy]
 tasks: [normative]
 formats: [NIfTI]
 countries: [CN]
+specimen: [in_vivo]
 access:
   type: registration
   url: https://www.nitrc.org/project/request.php?group_id=296

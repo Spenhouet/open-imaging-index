@@ -25,6 +25,16 @@ formats: [BIDS, NIfTI, HDF5]
 vendors: [united_imaging]
 field_strengths: [5]
 # Science Data Bank record API (V1): 832201629621 bytes in 4909 files.
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [0.7, 0.7, 0.7]
+    source: shen2026
+    where: 'B.3 MRI data acquisition'
+  - contrast: bold
+    acquired: [2, 2, 2]
+    source: shen2026
+    where: 'B.3 MRI data acquisition'
 size_gb: 832.2
 access:
   type: open

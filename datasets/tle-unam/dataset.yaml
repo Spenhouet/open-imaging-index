@@ -28,6 +28,17 @@ countries: [MX]
 vendors: [philips]
 field_strengths: [3]
 # Snapshot 1.2.0 size reported by the OpenNeuro API: 7,697,557,389 bytes.
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    file: [1, 1, 1]
+    source: openneuro-ds004469-v120
+    where: 'NIfTI headers of 40 of 66 T1w files'
+  - contrast: bold
+    file: [1.867, 1.867, 3]
+    source: openneuro-ds004469-v120
+    where: 'NIfTI headers of 40 of 128 bold files'
+    note: '36 of 40 headers.'
 size_gb: 7.7
 access:
   type: open

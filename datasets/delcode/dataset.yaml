@@ -24,6 +24,12 @@ tasks: [classification, longitudinal, regression]
 countries: [DE]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: FLAIR
+    acquired: [1, 1, 1]
+    source: doerner2024
+    where: '2.3. Brain MRI Acquisition and Processing'
 access:
   type: application
   url: https://www.dzne.de/en/research/research-areas/clinical-research/for-researchers/

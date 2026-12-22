@@ -25,6 +25,20 @@ tasks: [longitudinal]
 countries: [NL]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: johansson2025
+    where: 'Scanning parameters'
+  - contrast: dwi
+    acquired: [2, 2, 2]
+    source: johansson2025
+    where: 'Scanning parameters'
+  - contrast: bold
+    acquired: [2, 2, 2]
+    source: johansson2025
+    where: 'Scanning parameters'
 access:
   type: application
   url: https://www.personalizedparkinsonproject.com/data-sharing/requesting-data

@@ -16,6 +16,7 @@ anatomy: [brain]
 conditions: [healthy]
 tasks: [normative]
 countries: [JP]
+specimen: [in_vivo]
 access:
   type: on_request
   url: https://doi.org/10.1016/j.neunet.2003.06.004

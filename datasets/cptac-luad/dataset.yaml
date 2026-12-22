@@ -23,6 +23,7 @@ anatomy: [lung]
 conditions: [nsclc]
 formats: [DICOM, SVS]
 vendors: [siemens, ge, philips, hitachi]
+specimen: [in_vivo, ex_vivo]
 size_gb: 476.82
 access:
   type: open

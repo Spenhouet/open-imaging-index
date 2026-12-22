@@ -25,6 +25,27 @@ formats: [BIDS, NIfTI]
 countries: [US]
 vendors: [ge]
 # OpenNeuro snapshot 1.0.3: 9115829895 bytes in 1678 files.
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    file: [1.016, 1.016, 1.2]
+    source: openneuro-ds005027-v1-0-3
+    where: 'NIfTI headers of 40 of 175 T1w files'
+    note: '28 of 40 headers.'
+  - contrast: T1w
+    file: [0.94, 0.94, 2.5]
+    source: openneuro-ds005027-v1-0-3
+    where: 'NIfTI headers of 40 of 175 T1w files'
+    note: '5 of 40 headers.'
+  - contrast: T1w
+    file: [1, 1, 1.4]
+    source: openneuro-ds005027-v1-0-3
+    where: 'NIfTI headers of 40 of 175 T1w files'
+    note: '4 of 40 headers.'
+  - contrast: bold
+    file: [3.125, 3.125, 4]
+    source: openneuro-ds005027-v1-0-3
+    where: 'NIfTI headers of 40 of 324 bold files'
 size_gb: 9.1
 access:
   type: open

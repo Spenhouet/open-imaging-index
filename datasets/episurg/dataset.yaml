@@ -24,6 +24,7 @@ conditions: [epilepsy]
 tasks: [segmentation]
 formats: [NIfTI]
 countries: [GB]
+specimen: [in_vivo]
 size_gb: 5.8
 access:
   type: open

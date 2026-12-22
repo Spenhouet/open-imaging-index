@@ -23,6 +23,7 @@ tasks: [segmentation]
 formats: [MAT]
 countries: [CA]
 vendors: [ge]
+specimen: [in_vivo]
 size_gb: 0.44
 access:
   type: open

@@ -24,6 +24,7 @@ formats: [NIfTI]
 vendors: [siemens]
 field_strengths: [3]
 # DataCite metadata of the record: 127230257 bytes in 126 files.
+specimen: [in_vivo]
 size_gb: 0.13
 access:
   type: not_shared

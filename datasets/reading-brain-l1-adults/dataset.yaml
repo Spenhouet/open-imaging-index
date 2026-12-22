@@ -28,6 +28,20 @@ countries: [US]
 vendors: [siemens]
 field_strengths: [3]
 # OpenNeuro snapshot 3.0.0 size: 50,111,848,091 bytes.
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    file: [1, 1, 1]
+    source: openneuro-ds003974-v300
+    where: 'NIfTI headers of 40 of 52 T1w files'
+  - contrast: dwi
+    file: [1.875, 1.875, 2]
+    source: openneuro-ds003974-v300
+    where: 'NIfTI headers of 40 of 103 dwi files'
+  - contrast: bold
+    file: [3, 3, 4]
+    source: openneuro-ds003974-v300
+    where: 'NIfTI headers of 40 of 312 bold files'
 size_gb: 50.1
 access:
   type: open

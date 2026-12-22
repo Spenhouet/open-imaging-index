@@ -22,6 +22,7 @@ contrasts: [dwi, ADC]
 anatomy: [brain]
 conditions: [radiation_necrosis, nasopharyngeal_carcinoma]
 countries: [CN]
+specimen: [in_vivo]
 access:
   type: not_shared
   url: https://www.scidb.cn/en/detail?dataSetId=OA_d4a63ec75d184ca3b3c34f9c79f27ad5

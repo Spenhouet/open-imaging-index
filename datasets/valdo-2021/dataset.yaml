@@ -27,6 +27,7 @@ countries: [GB, NL, ES]
 vendors: [philips, ge]
 field_strengths: [1.5, 3]
 # Sum of the four files of Zenodo record 4687995 (v0.2): Task1_v2, Task2_v2, Task3_v2 and README.md.
+specimen: [in_vivo]
 size_gb: 6.3
 access:
   type: open

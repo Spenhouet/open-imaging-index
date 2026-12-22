@@ -25,6 +25,7 @@ anatomy: [brain]
 conditions: [down_syndrome, healthy, mci, dementia, alzheimers]
 tasks: [longitudinal, regression, classification]
 countries: [US, GB]
+specimen: [in_vivo]
 access:
   type: application
   url: https://pitt.co1.qualtrics.com/jfe/form/SV_cu0pNCZZlrdSxUN

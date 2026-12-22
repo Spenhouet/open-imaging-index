@@ -208,7 +208,8 @@ export function checkDataset(
     ['conditions', 'condition'],
     ['tasks', 'task'],
     ['formats', 'format'],
-    ['vendors', 'vendor']
+    ['vendors', 'vendor'],
+    ['specimen', 'specimen']
   ];
   for (const [field, vocabId] of lists) {
     const known = new Set((vocab.terms[vocabId] ?? []).map((t) => t.id));
@@ -216,6 +217,19 @@ export function checkDataset(
       if (!known.has(v)) err(`${field}: "${v}" is not in vocab/${vocabId}.yaml${suggest(v, vocab.terms[vocabId])}`);
     }
   }
+  const sizes = new Set<string>();
+  for (const v of ds.voxel_sizes ?? []) {
+    const kind = v.contrast ? 'contrast' : 'modality';
+    const id = (v.contrast ?? v.modality)!;
+    if (!(vocab.terms[kind] ?? []).some((t) => t.id === id))
+      err(`voxel_sizes: "${id}" is not in vocab/${kind}.yaml${suggest(id, vocab.terms[kind])}`);
+    if (!ds.sources[v.source]) err(`voxel_sizes: source "${v.source}" is not listed under sources`);
+    const key = JSON.stringify([id, v.acquired, v.file]);
+    if (sizes.has(key)) err(`voxel_sizes: ${id} lists the same size twice`);
+    sizes.add(key);
+  }
+  if (ds.status !== 'announced' && !ds.specimen)
+    problems.push({ file, level: 'warning', message: 'specimen: say whether the images are in_vivo or ex_vivo' });
   for (const c of ds.countries ?? []) if (!isCountry(c)) err(`countries: "${c}" is not an ISO 3166-1 alpha-2 code`);
   if (!(vocab.terms.access ?? []).some((t) => t.id === ds.access.type))
     err(`access.type "${ds.access.type}" is not in vocab/access.yaml`);

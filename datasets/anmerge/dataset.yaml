@@ -26,6 +26,7 @@ tasks: [longitudinal, classification, regression]
 formats: [NIfTI]
 countries: [FI, GR, GB, PL, IT, FR]
 field_strengths: [1.5]
+specimen: [in_vivo]
 access:
   type: application
   url: https://www.synapse.org/Synapse:syn22252881

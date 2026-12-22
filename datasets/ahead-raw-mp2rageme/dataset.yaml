@@ -22,6 +22,16 @@ formats: [HDF5]
 countries: [NL]
 vendors: [philips]
 field_strengths: [7]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: MP2RAGE
+    acquired: [0.7, 0.7, 0.7]
+    source: ahead-file-listing
+    where: 'Dataset description'
+  - contrast: MEGRE
+    acquired: [0.7, 0.7, 0.7]
+    source: ahead-file-listing
+    where: 'Dataset description'
 size_gb: 2149.6
 access:
   type: open

@@ -18,6 +18,7 @@ anatomy: [brain]
 conditions: [epilepsy, temporal_lobe_epilepsy]
 countries: [BR]
 vendors: [siemens]
+specimen: [in_vivo]
 access:
   type: not_shared
   url: https://doi.org/10.1590/0100-3984.2021.0141

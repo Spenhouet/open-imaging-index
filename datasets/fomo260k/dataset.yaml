@@ -22,6 +22,7 @@ conditions: [healthy, brain_tumor, stroke, dementia]
 formats: [NIfTI]
 vendors: [siemens, philips]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
 access:
   type: open
   url: https://huggingface.co/datasets/FOMO-MRI/FOMO260K

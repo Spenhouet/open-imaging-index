@@ -26,6 +26,16 @@ tasks: [classification, regression, longitudinal]
 countries: [US, CA]
 # 3T Siemens Prisma at four ALLFTD sites (corriveaulecavalier2024, Section 2.4); other sites' scanners not verified.
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: corriveaulecavalier2024
+    where: '2.4. Image acquisition and processing'
+  - contrast: dwi
+    acquired: [2, 2, 2]
+    source: corriveaulecavalier2024
+    where: '2.4. Image acquisition and processing'
 access:
   type: application
   url: https://ida.loni.usc.edu/collaboration/access/appApply.jsp?project=FTLD

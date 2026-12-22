@@ -24,6 +24,7 @@ anatomy: [brain]
 conditions: [alzheimers]
 tasks: [longitudinal, classification, regression]
 countries: [US, GB, CA, JP, ES, DE, FR, IL, KR, IT, PT, AU, CN, CH, MX, ZA, TW, AR, BE, CL, FI, NL, IS, PR, SG]
+specimen: [in_vivo]
 access:
   type: application
   url: https://ida.loni.usc.edu/collaboration/access/appApply.jsp?project=GS2

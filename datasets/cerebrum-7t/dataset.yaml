@@ -23,6 +23,16 @@ formats: [NIfTI, BIDS]
 countries: [GB]
 vendors: [siemens]
 field_strengths: [7]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [0.63, 0.63, 0.63]
+    source: svanera2021
+    where: '2.3.1 Glasgow data'
+  - contrast: MP2RAGE
+    acquired: [0.63, 0.63, 0.63]
+    source: svanera2021
+    where: '2.3.1 Glasgow data'
 access:
   type: signed_agreement
   url: https://search.kg.ebrains.eu/instances/2b24466d-f1cd-4b66-afa8-d70a6755ebea

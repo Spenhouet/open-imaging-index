@@ -24,6 +24,7 @@ tasks: [longitudinal, classification, regression]
 formats: [DICOM]
 countries: [US]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: registration
   url: https://nda.nih.gov/oai/query-download

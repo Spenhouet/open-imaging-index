@@ -25,6 +25,7 @@ tasks: [longitudinal]
 # Union of the site countries in the two ClinicalTrials.gov location lists (20, matching the paper).
 countries: [US, AT, AU, BE, CA, CH, DE, DK, ES, FI, FR, GB, IT, JP, KR, NL, PL, PT, SE, TW]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
 access:
   type: not_shared
   url: https://vivli.org/ourmember/biogen/

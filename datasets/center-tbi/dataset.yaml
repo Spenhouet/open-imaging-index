@@ -21,6 +21,7 @@ anatomy: [brain]
 conditions: [traumatic_brain_injury]
 tasks: [classification, regression]
 vendors: [ge, philips, siemens]
+specimen: [in_vivo]
 access:
   type: application
   url: https://www.center-tbi.eu/data

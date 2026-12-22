@@ -23,6 +23,7 @@ conditions: [schizophrenia, healthy]
 tasks: [classification]
 countries: [AU]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: application
   url: https://melbourne.figshare.com/articles/dataset/Treatment-Resistant_Schizophrenia_Biobank/5605951

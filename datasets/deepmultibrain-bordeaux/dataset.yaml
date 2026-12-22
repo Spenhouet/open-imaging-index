@@ -19,6 +19,20 @@ tasks: [synthesis]
 countries: [FR]
 vendors: [canon]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [0.6, 0.6, 0.6]
+    source: manjon2026
+    where: 'Dataset description'
+  - contrast: T2w
+    acquired: [0.6, 0.6, 0.6]
+    source: manjon2026
+    where: 'Dataset description'
+  - contrast: WMn
+    acquired: [0.4, 0.4, 0.4]
+    source: manjon2026
+    where: 'Dataset description'
 access:
   type: not_shared
   url: https://doi.org/10.1038/s41598-026-40186-2

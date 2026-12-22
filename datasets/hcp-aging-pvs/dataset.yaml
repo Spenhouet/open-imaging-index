@@ -24,6 +24,12 @@ formats: [NIfTI]
 countries: [US]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T2w
+    file: [0.8, 0.8, 0.8]
+    source: ds005595-file-tree
+    where: 'NIfTI headers of 40 of 200 T2w files'
 size_gb: 4.04
 access:
   type: open

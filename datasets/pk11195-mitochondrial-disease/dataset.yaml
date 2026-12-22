@@ -21,6 +21,7 @@ conditions: [mitochondrial_disease, healthy]
 countries: [GB]
 vendors: [ge]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: on_request
   url: https://doi.org/10.1212/WNL.0000000000012033

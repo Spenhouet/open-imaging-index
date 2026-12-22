@@ -18,6 +18,7 @@ anatomy: [brain]
 conditions: [brain_metastasis, lung_cancer, melanoma]
 tasks: [classification, segmentation]
 formats: [NIfTI]
+specimen: [in_vivo]
 access:
   type: signed_agreement
   url: https://www.synapse.org/#!Synapse:syn4112414/wiki/234738

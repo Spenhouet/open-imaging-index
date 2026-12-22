@@ -28,6 +28,18 @@ countries: [JP]
 vendors: [siemens, ge]
 field_strengths: [3]
 # Archive size of the restricted release (SRPBS_1600.tar.gz); the unrestricted SRPBS_OPEN.tar.gz is 75.4 GB.
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: bold
+    acquired: [3.3, 3.3, 3.2]
+    source: tanaka2021
+    where: 'MRI protocol'
+    note: 'Recommended protocol, sites differ. 0.8 mm gap between slices'
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: tanaka2021
+    where: 'MRI protocol'
+    note: 'Recommended protocol, sites differ'
 size_gb: 89.8
 access:
   type: registration

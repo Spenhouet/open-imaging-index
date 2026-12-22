@@ -26,6 +26,16 @@ countries: [CN]
 vendors: [siemens]
 field_strengths: [3]
 # Snapshot 1.0.8 size reported by OpenNeuro: 145,917,673,243 bytes, including derivatives.
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: bold
+    file: [2, 2, 2]
+    source: openneuro-ds005226-v1-0-8
+    where: 'NIfTI headers of 40 of 260 bold files'
+  - contrast: T1w
+    file: [1, 1, 1]
+    source: openneuro-ds005226-v1-0-8
+    where: 'NIfTI headers of 40 of 65 T1w files'
 size_gb: 145.92
 access:
   type: open

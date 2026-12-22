@@ -23,6 +23,7 @@ conditions: [breast_cancer]
 tasks: [segmentation, classification, longitudinal]
 formats: [DICOM]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
 size_gb: 1746
 access:
   type: open

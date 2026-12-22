@@ -21,6 +21,7 @@ species: human
 modalities: [DX]
 anatomy: [chest]
 tasks: [report_generation]
+specimen: [in_vivo]
 size_gb: 0.51
 access:
   type: registration

@@ -35,6 +35,7 @@ conditions:
   ]
 countries: [CH, DE, FR, US]
 vendors: [aperio]
+specimen: [ex_vivo]
 access:
   type: paid
   url: https://www.owkin.com/k-os/k-pro

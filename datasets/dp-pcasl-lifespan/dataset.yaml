@@ -24,6 +24,23 @@ formats: [NIfTI, MAT]
 countries: [US]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    file: [1, 1, 1]
+    source: openneuro-ds005529-v101
+    where: 'NIfTI headers of 40 of 186 T1w files'
+    note: '26 of 40 headers.'
+  - contrast: T1w
+    file: [0.8, 0.8, 0.8]
+    source: openneuro-ds005529-v101
+    where: 'NIfTI headers of 40 of 186 T1w files'
+    note: '9 of 40 headers.'
+  - contrast: T1w
+    file: [1.2, 1.055, 1.055]
+    source: openneuro-ds005529-v101
+    where: 'NIfTI headers of 40 of 186 T1w files'
+    note: '4 of 40 headers.'
 size_gb: 0.87
 access:
   type: open

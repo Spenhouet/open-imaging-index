@@ -25,6 +25,20 @@ formats: [DICOM]
 countries: [US]
 vendors: [ge]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1.2]
+    source: schwarz2024
+    where: 'Method'
+  - contrast: FLAIR
+    acquired: [0.85, 0.85, 3.6]
+    source: schwarz2024
+    where: 'Method'
+  - contrast: dwi
+    acquired: [2.7, 2.7, 2.7]
+    source: schwarz2024
+    where: 'Method'
 access:
   type: application
   url: https://ida.loni.usc.edu/collaboration/access/appApply.jsp?project=MCSA
