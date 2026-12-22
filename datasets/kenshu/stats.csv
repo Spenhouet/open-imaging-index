@@ -1,0 +1,15 @@
+measure,by,value,source,where,note
+subjects,,3,ds003216-file-tree,sub-*,3 subject folders. The paper reports nine participants in the whole study.
+subjects,condition=healthy,1,koiso2023,Methods: Participants,"main participant, sub-02"
+subjects,contrast=T1w,2,ds003216-file-tree,*_T1w.nii*,sub-01 and sub-02
+subjects,contrast=bold,1,ds003216-file-tree,*_bold.nii*,sub-01
+subjects,contrast=cbv,2,ds003216-file-tree,*_cbv.nii*,sub-02 and sub-03
+subjects,vendor=siemens,3,koiso2023,Methods,Magnetom 7T and Prisma 3T
+subjects,field_strength=7,3,koiso2023,Methods,functional scans
+subjects,field_strength=3,1,koiso2023,Methods,structural scans of the main participant
+subjects,country=NL,3,koiso2023,Methods,"Scannexus, Maastricht"
+studies,,19,ds003216-file-tree,sub-*/ses-*,"5 sessions of sub-01, 13 of sub-02 and 1 of sub-03"
+scans,,107,ds003216-file-tree,sub-*/ses-*/*/*.nii*,"macOS ""._"" companion files not counted"
+scans,contrast=T1w,22,ds003216-file-tree,*_T1w.nii*,
+scans,contrast=bold,21,ds003216-file-tree,*_bold.nii*,
+scans,contrast=cbv,64,ds003216-file-tree,*_cbv.nii*,

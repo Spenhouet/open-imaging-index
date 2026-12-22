@@ -1,0 +1,91 @@
+# yaml-language-server: $schema=../../schema/dataset.schema.json
+id: kenshu
+name: "Kenshu dataset (ds003216)"
+full_name: >-
+  Acquisition and processing methods of whole-brain layer-fMRI VASO and BOLD: The Kenshu dataset
+summary: >-
+  Repeated whole-brain functional MRI of one healthy man watching movies, collected to develop layer-level blood
+  volume and oxygenation imaging that covers the entire brain. 13 sessions at 7 T with voxels below 0.9 mm, plus pilot
+  scans of two more people.
+homepage: https://openneuro.org/datasets/ds003216
+doi: 10.18112/openneuro.ds003216.v3.0.11
+year: 2020
+updated: 2023
+version: 3.0.11
+status: active
+creators:
+  - name: >-
+      Maastricht University (Koiso K, Dresbach S, Wiggins CJ, Gulban OF, Mueller AK, Heynckes M, Chai Y, Miyawaki
+      Y, Poser BA, Huber R)
+    url: https://openneuro.org/datasets/ds003216
+species: human
+modalities: [MR]
+contrasts: [T1w, bold, cbv]
+anatomy: [brain]
+tasks: [segmentation]
+formats: [BIDS, NIfTI]
+countries: [NL]
+vendors: [siemens]
+field_strengths: [3, 7]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [0.8, 0.8, 0.8]
+    file: [0.8, 0.8, 0.8]
+    source: koiso2023
+    where: "Methods (acquired); NIfTI headers of the 20 T1w files of sub-02 (file)"
+    note: >-
+      3 T MPRAGE scans of sub-02.
+  - contrast: T1w
+    file: [0.65, 0.65, 0.65]
+    source: ds003216-file-tree
+    where: "NIfTI headers of the 2 T1w files of sub-01"
+  - contrast: bold
+    file: [0.802, 0.802, 0.8]
+    source: ds003216-file-tree
+    where: "NIfTI headers of all 21 bold files"
+    note: >-
+      Pilot runs of sub-01.
+  - contrast: cbv
+    acquired: [0.84, 0.84, 0.84]
+    file: [0.816, 0.816, 0.87]
+    source: koiso2023
+    where: "Methods (acquired); NIfTI headers of all 64 cbv files (file)"
+    note: >-
+      One of the 64 files has 0.8 x 0.8 x 0.87 mm.
+size_gb: 86.3
+access:
+  type: open
+  url: https://openneuro.org/datasets/ds003216
+licenses:
+  - license: CC0-1.0
+    url: https://openneuro.org/datasets/ds003216/versions/3.0.11
+    note: >-
+      dataset_description.json of version 3.0.11 states "License": "CC0".
+citation:
+  text: >-
+    Koiso K, Müller AK, Akamatsu K, et al. Acquisition and processing methods of whole-brain layer-fMRI VASO and
+    BOLD: The Kenshu dataset. Aperture Neuro 3 (2023). doi:10.52294/001c.87961. Dataset:
+    doi:10.18112/openneuro.ds003216.v3.0.11
+sources:
+  koiso2023:
+    title: >-
+      Koiso et al. 2023, Acquisition and processing methods of whole-brain layer-fMRI VASO and BOLD: The Kenshu
+      dataset, Aperture Neuro 3
+    url: https://doi.org/10.52294/001c.87961
+    kind: paper
+  openneuro-ds003216:
+    title: >-
+      OpenNeuro ds003216, version 3.0.11 (README, dataset_description.json and JSON sidecars)
+    url: https://openneuro.org/datasets/ds003216/versions/3.0.11
+    kind: data
+  ds003216-file-tree:
+    title: >-
+      File tree and NIfTI headers of ds003216 version 3.0.11 (CC0), files counted per subject and BIDS suffix
+    url: https://github.com/OpenNeuroDatasets/ds003216/tree/3.0.11
+    kind: computed
+related: []
+keywords: [7 Tesla, VASO, cerebral blood volume, layer fMRI, whole brain, movie watching, single-subject, precision imaging]
+verified:
+  date: '2026-12-22'
+  by: Spenhouet-agent
