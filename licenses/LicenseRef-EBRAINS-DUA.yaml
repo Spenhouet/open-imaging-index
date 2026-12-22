@@ -1,0 +1,92 @@
+# yaml-language-server: $schema=../schema/license.schema.json
+id: LicenseRef-EBRAINS-DUA
+name: EBRAINS Data Use Agreement
+short_name: EBRAINS DUA
+url: https://ebrains.eu/sites/default/files/2025-10/EBRAINS_Data_Use_Agreement_90858e7836_ef3ee29d50.pdf
+version: '1.0 (2020-06-11), read December 2026'
+summary: >-
+  Covers pseudonymised human data on EBRAINS, for a project of the user. The user becomes data controller under the
+  GDPR, must not try to re-identify anyone, must not pass the data outside their institution, and must destroy the data
+  once the project no longer needs them. Commercial use and machine learning are not mentioned.
+purpose: unspecified
+rules:
+  commercial_use:
+    value: unspecified
+    note: >-
+      The agreement does not mention commercial use. The EBRAINS Access Policy lists commercial organizations among
+      legitimate users and excludes military research. The EBRAINS General Terms of Use limit extracts of site material
+      to "personal and non-commercial use except where specified by the licences attached to the resource", and do not
+      say whether that covers datasets under this agreement.
+  product_validation:
+    value: unspecified
+    note: Testing or validating a product is not addressed.
+  model_training:
+    value: unspecified
+  derivatives:
+    value: unspecified
+  publication:
+    value: conditional
+    quote: >-
+      You will protect the privacy of Research Participants in any research papers or publications that they prepare by
+      taking all reasonable care to limit the possibility of identification.
+    note: Publishing is allowed as long as participants cannot reasonably be identified from the publication.
+  redistribute_original:
+    value: 'no'
+    quote: You will not attempt to transfer these Data, in whole or part, to anyone beyond your institution.
+  redistribute_derivatives:
+    value: unspecified
+    note: >-
+      The ban on transfers covers "these Data", and the agreement defines data broadly, including data derived by
+      technical work. It does not say whether results the user derives fall under it.
+  share_model_weights:
+    value: unspecified
+  attribution:
+    value: 'yes'
+    quote: >-
+      Cite the dataset/model as defined in the citation instructions (“Cite dataset / model”) provided alongside the
+      dataset/model, and, if available, also cite the primary publication listed alongside the dataset/model.
+    source: https://ebrains.eu/sites/default/files/2025-10/EBRAINS_General_Terms_of_use_e457353c1a_d2122f84c2.pdf
+    note: Required by the EBRAINS General Terms of Use (Section 4.2). The Data Use Agreement itself has no citation rule.
+  share_alike:
+    value: 'no'
+  signed_agreement:
+    value: 'yes'
+    quote: The User agrees to be bound by these terms of use.
+  ethics_approval:
+    value: conditional
+    quote: >-
+      The Data User is required to accept the EBRAINS Terms of Use to confirm that the User will comply with all
+      applicable laws, regulations, rules, ethics and approvals in the use and sharing of the Data available via the
+      EBRAINS Services
+    source: https://ebrains.eu/sites/default/files/2025-10/EBRAINS_AISBL_Access_Policy_04_2022_85c8e61216.pdf
+    note: >-
+      From Section 5.1 of the EBRAINS Access Policy. Approval is needed where the rules that apply to the user ask for
+      it. The agreement itself has no such clause.
+  publication_review:
+    value: 'no'
+  code_release:
+    value: 'no'
+  return_results:
+    value: conditional
+    quote: You will liaise with the Data Provider with regard to any incidental findings.
+    note: Only incidental findings have to be raised with the data provider.
+  delete_after_use:
+    value: 'yes'
+    quote: >-
+      You will destroy/discard the Data held, once it is no longer used for the Project, unless obliged to retain the
+      data for archival purposes in conformity with audit or legal requirements.
+  no_reidentification:
+    value: 'yes'
+    quote: You will not attempt to re-identify the Research Participants.
+  geographic_restriction:
+    value: conditional
+    quote: >-
+      EBRAINS may apply restrictions or prohibitions to certain Candidate Users based on the country where the User is
+      based, the country where the Institution is based or other mandatory rules under trade control or sanction rules
+    source: https://ebrains.eu/sites/default/files/2025-10/EBRAINS_AISBL_Access_Policy_04_2022_85c8e61216.pdf
+    note: >-
+      From Section 4 of the EBRAINS Access Policy (version 1.3). The agreement names no countries, but users everywhere
+      must follow the GDPR.
+verified:
+  date: '2026-12-22'
+  by: Spenhouet-agent

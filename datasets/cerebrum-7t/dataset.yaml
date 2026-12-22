@@ -1,0 +1,78 @@
+# yaml-language-server: $schema=../../schema/dataset.schema.json
+id: cerebrum-7t
+name: CEREBRUM-7T
+full_name: 'CEREBRUM-7T: fast and fully-volumetric brain segmentation of 7 Tesla MR volumes (Glasgow 7T cohort)'
+summary: >-
+  Whole-brain anatomical MRI of adults with automatic segmentations into six tissue and structure classes, released to
+  train and test brain segmentation at ultra-high field. 142 MP2RAGE scans of 76 people at 7 T; three of them are an
+  open sample with manually labeled regions.
+homepage: https://search.kg.ebrains.eu/instances/2b24466d-f1cd-4b66-afa8-d70a6755ebea
+doi: 10.25493/RF12-09N
+year: 2020
+version: v1
+status: active
+creators:
+  - name: University of Glasgow and University of Brescia (Svanera M, Benini S, Bontempi D, Muckli L)
+    url: https://rocknroll87q.github.io/cerebrum7t/
+species: human
+modalities: [MR]
+contrasts: [T1w, MP2RAGE]
+anatomy: [brain]
+tasks: [segmentation]
+formats: [NIfTI, BIDS]
+countries: [GB]
+vendors: [siemens]
+field_strengths: [7]
+access:
+  type: signed_agreement
+  url: https://search.kg.ebrains.eu/instances/2b24466d-f1cd-4b66-afa8-d70a6755ebea
+licenses:
+  - license: LicenseRef-EBRAINS-DUA
+    applies_to: Full cohort of 142 scans on EBRAINS
+    url: https://search.kg.ebrains.eu/instances/2b24466d-f1cd-4b66-afa8-d70a6755ebea
+    note: >-
+      Access is requested with an EBRAINS account. The dataset page requires citing the dataset DOI and following the
+      Data Use Agreement.
+  - license: CC0-1.0
+    applies_to: Open sample of three subjects with manual annotations on OpenNeuro (ds003642)
+    url: https://openneuro.org/datasets/ds003642
+    note: Can be downloaded without an account.
+citation:
+  text: >-
+    Svanera M, Benini S, Bontempi D, Muckli L. CEREBRUM-7T: Fast and Fully Volumetric Brain Segmentation of 7 Tesla MR
+    Volumes. Human Brain Mapping 42(17):5563-5580 (2021). doi:10.1002/hbm.25636. Dataset: doi:10.25493/RF12-09N
+sources:
+  svanera2021:
+    title: Svanera et al. 2021, CEREBRUM-7T, Human Brain Mapping 42(17), 5563-5580 (CC BY-NC)
+    url: https://doi.org/10.1002/hbm.25636
+    kind: paper
+  ebrains-rf12-09n:
+    title: EBRAINS dataset record 10.25493/RF12-09N (v1)
+    url: https://search.kg.ebrains.eu/instances/2b24466d-f1cd-4b66-afa8-d70a6755ebea
+    kind: website
+  ebrains-descriptor-cerebrum-7t:
+    title: EBRAINS data descriptor for CEREBRUM-7T (PDF)
+    url: https://data-proxy.ebrains.eu/api/v1/buckets/pe3381-DataDescriptors_for_embargoed_data/EBRAINS-DataDescriptor_CEREBRUM-7T.pdf
+    kind: website
+  openneuro-ds003642:
+    title: OpenNeuro ds003642, version 1.1.0 (README, file list and JSON sidecars)
+    url: https://openneuro.org/datasets/ds003642
+    kind: data
+related: [ahead]
+keywords:
+  [
+    7 Tesla,
+    ultra-high field,
+    MP2RAGE,
+    brain segmentation,
+    gray matter,
+    white matter,
+    cerebellum,
+    basal ganglia,
+    weak labels,
+    Glasgow,
+    EBRAINS
+  ]
+verified:
+  date: '2026-12-22'
+  by: Spenhouet-agent
