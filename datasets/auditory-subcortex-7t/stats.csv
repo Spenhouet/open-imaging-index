@@ -1,0 +1,16 @@
+measure,by,value,source,where,note
+subjects,,6,ds004835-participants,participant_id,
+subjects,sex=female,5,ds004835-participants,sex,
+subjects,sex=male,1,ds004835-participants,sex,
+subjects,age=20-29,6,ds004835-participants,age,ages 23 to 27
+subjects,contrast=T1w,6,ds004835-file-tree,sub-*/anat/*_T1w.nii.gz,
+subjects,contrast=PDw,6,ds004835-file-tree,sub-*/anat/*_PDw.nii.gz,
+subjects,contrast=bold,6,ds004835-file-tree,sub-*/func/*_bold.nii.gz,
+subjects,vendor=siemens,6,openneuro-ds004835,JSON sidecars: Manufacturer,
+subjects,field_strength=7,6,openneuro-ds004835,JSON sidecars: MagneticFieldStrength,6.98 T
+subjects,country=NL,6,openneuro-ds004835,JSON sidecars: InstitutionAddress,"Brains Unlimited, Maastricht"
+studies,,6,ds004835-file-tree,sub-*,one session per person
+scans,,67,ds004835-file-tree,sub-*/*/*.nii.gz,"8 T1w, 6 PDw, 48 bold and 5 fieldmap (epi) files"
+scans,contrast=T1w,8,ds004835-file-tree,*_T1w.nii.gz,two people have a second scan with a short inversion time
+scans,contrast=PDw,6,ds004835-file-tree,*_PDw.nii.gz,
+scans,contrast=bold,48,ds004835-file-tree,*_bold.nii.gz,8 runs per person

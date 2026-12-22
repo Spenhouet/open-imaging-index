@@ -1,0 +1,84 @@
+# yaml-language-server: $schema=../../schema/dataset.schema.json
+id: auditory-subcortex-7t
+name: "Subcortical auditory 7T fMRI (ds004835)"
+full_name: >-
+  Processing of frequency and location in human subcortical auditory structures
+summary: >-
+  Functional brain MRI of healthy adults listening to natural sounds, collected to map how the auditory midbrain and
+  thalamus encode sound frequency and location. Six people with eight 7 T runs each at 1.1 mm and anatomical scans at
+  0.6 mm.
+homepage: https://openneuro.org/datasets/ds004835
+doi: 10.18112/openneuro.ds004835.v1.0.0
+year: 2023
+version: 1.0.0
+status: active
+creators:
+  - name: >-
+      Maastricht University and University of Minnesota (Moerel M, De Martino F, Ugurbil K, Yacoub E, Formisano E)
+    url: https://openneuro.org/datasets/ds004835
+species: human
+modalities: [MR]
+contrasts: [T1w, PDw, bold]
+anatomy: [brain]
+formats: [BIDS, NIfTI]
+countries: [NL]
+vendors: [siemens]
+field_strengths: [7]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [0.6, 0.6, 0.6]
+    file: [0.6, 0.599, 0.599]
+    source: moerel2015
+    where: "Methods (acquired); NIfTI headers (file)"
+  - contrast: PDw
+    acquired: [0.6, 0.6, 0.6]
+    file: [0.6, 0.599, 0.599]
+    source: moerel2015
+    where: "Methods (acquired); NIfTI headers (file)"
+  - contrast: bold
+    acquired: [1.1, 1.1, 1.1]
+    file: [1.1, 1.1, 1.1]
+    source: moerel2015
+    where: "Methods (acquired); NIfTI headers of all 48 bold files (file)"
+size_gb: 6.9
+access:
+  type: open
+  url: https://openneuro.org/datasets/ds004835
+licenses:
+  - license: CC0-1.0
+    url: https://openneuro.org/datasets/ds004835/versions/1.0.0
+    note: >-
+      dataset_description.json of version 1.0.0 states "License": "CC0".
+citation:
+  text: >-
+    Moerel M, De Martino F, Ugurbil K, Yacoub E, Formisano E. Processing of frequency and location in human
+    subcortical auditory structures. Scientific Reports 5:17048 (2015). doi:10.1038/srep17048. Dataset:
+    doi:10.18112/openneuro.ds004835.v1.0.0
+sources:
+  moerel2015:
+    title: >-
+      Moerel et al. 2015, Processing of frequency and location in human subcortical auditory structures,
+      Scientific Reports 5, 17048
+    url: https://doi.org/10.1038/srep17048
+    kind: paper
+  openneuro-ds004835:
+    title: >-
+      OpenNeuro ds004835, version 1.0.0 (README, dataset_description.json and JSON sidecars)
+    url: https://openneuro.org/datasets/ds004835/versions/1.0.0
+    kind: data
+  ds004835-participants:
+    title: >-
+      participants.tsv of ds004835 version 1.0.0 (CC0), counted per row
+    url: https://github.com/OpenNeuroDatasets/ds004835/blob/1.0.0/participants.tsv
+    kind: computed
+  ds004835-file-tree:
+    title: >-
+      File tree and NIfTI headers of ds004835 version 1.0.0 (CC0), files counted per subject and BIDS suffix
+    url: https://github.com/OpenNeuroDatasets/ds004835/tree/1.0.0
+    kind: computed
+related: []
+keywords: [7 Tesla, auditory, inferior colliculus, medial geniculate body, sound localization, tonotopy, natural sounds, fMRI]
+verified:
+  date: '2026-12-22'
+  by: Spenhouet-agent
