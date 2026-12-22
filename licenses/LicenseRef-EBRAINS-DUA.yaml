@@ -13,8 +13,10 @@ rules:
   commercial_use:
     value: unspecified
     note: >-
-      The agreement does not mention commercial use. The EBRAINS General Terms of Use refer to the conditions attached to
-      each dataset, and the EBRAINS Access Policy lists commercial organizations among legitimate users.
+      The agreement does not mention commercial use. The EBRAINS Access Policy lists commercial organizations among
+      legitimate users and excludes military research. The EBRAINS General Terms of Use limit extracts of site material
+      to "personal and non-commercial use except where specified by the licences attached to the resource", and do not
+      say whether that covers datasets under this agreement.
   product_validation:
     value: unspecified
     note: Testing or validating a product is not addressed.
@@ -51,7 +53,15 @@ rules:
     value: 'yes'
     quote: The User agrees to be bound by these terms of use.
   ethics_approval:
-    value: 'no'
+    value: conditional
+    quote: >-
+      The Data User is required to accept the EBRAINS Terms of Use to confirm that the User will comply with all
+      applicable laws, regulations, rules, ethics and approvals in the use and sharing of the Data available via the
+      EBRAINS Services
+    source: https://ebrains.eu/sites/default/files/2025-10/EBRAINS_AISBL_Access_Policy_04_2022_85c8e61216.pdf
+    note: >-
+      From Section 5.1 of the EBRAINS Access Policy. Approval is needed where the rules that apply to the user ask for
+      it. The agreement itself has no such clause.
   publication_review:
     value: 'no'
   code_release:
