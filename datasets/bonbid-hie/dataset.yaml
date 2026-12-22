@@ -24,6 +24,13 @@ formats: [MHA]
 countries: [US]
 vendors: [ge, siemens]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: ADC
+    acquired: [2, 2, 2]
+    source: bao2023
+    where: 'Retrospective Data Collection'
+    note: 'Siemens scanner'
 size_gb: 0.085
 access:
   type: open

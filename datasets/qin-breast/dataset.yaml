@@ -29,6 +29,7 @@ formats: [DICOM]
 countries: [US]
 vendors: [ge, philips]
 field_strengths: [3]
+specimen: [in_vivo]
 size_gb: 11.41
 access:
   type: open

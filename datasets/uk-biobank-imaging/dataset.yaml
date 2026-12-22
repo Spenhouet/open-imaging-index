@@ -23,6 +23,12 @@ formats: [DICOM, NIfTI]
 countries: [GB]
 vendors: [siemens, ge]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: swi
+    acquired: [0.8, 0.8, 3]
+    source: sundaresan2023
+    where: '3. Datasets used'
 access:
   type: paid
   url: https://community.ukbiobank.ac.uk/hc/en-gb/articles/15453619166749-How-to-Complete-an-access-application

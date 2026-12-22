@@ -25,6 +25,7 @@ countries: [CN]
 vendors: [ge]
 field_strengths: [3]
 # Croissant metadata on the Science Data Bank page (V3): 66576568337 bytes.
+specimen: [in_vivo]
 size_gb: 66.6
 access:
   type: open

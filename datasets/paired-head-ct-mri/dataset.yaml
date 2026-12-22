@@ -21,6 +21,7 @@ tasks: [synthesis]
 formats: [NIfTI]
 countries: [CN]
 vendors: [siemens, canon, philips, ge]
+specimen: [in_vivo]
 size_gb: 40.06
 access:
   type: open

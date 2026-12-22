@@ -28,6 +28,7 @@ vendors: [siemens, philips]
 field_strengths: [3]
 # The LONI HDNI application page is not open to new applicants (it answers "Not Authorized"). CHDI distributes the
 # curated TRACK-HD and TrackOn-HD imaging after a signed data use agreement (Pustina et al. 2024).
+specimen: [in_vivo]
 access:
   type: signed_agreement
   url: https://www.enroll-hd.org/for-researchers/datasets/

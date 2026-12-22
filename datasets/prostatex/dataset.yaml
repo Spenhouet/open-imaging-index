@@ -27,6 +27,22 @@ formats: [DICOM, MHA]
 countries: [NL]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T2w
+    acquired: [0.5, 0.5, 3.6]
+    source: tcia-prostatex
+    where: 'Image Acquisition Details'
+    note: 'The source gives the in-plane size as approximate'
+  - contrast: dce
+    acquired: [1.5, 1.5, 4]
+    source: tcia-prostatex
+    where: 'Image Acquisition Details'
+    note: 'The source gives the in-plane size as approximate'
+  - contrast: dwi
+    acquired: [2, 2, 3.6]
+    source: tcia-prostatex
+    where: 'Image Acquisition Details'
 size_gb: 16.67
 access:
   type: open

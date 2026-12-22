@@ -25,6 +25,12 @@ countries: [US]
 vendors: [siemens]
 field_strengths: [1.5]
 # Two raw archives listed on the OASIS-2 page as 10 GB and 8 GB.
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1.25]
+    source: marcus2010
+    where: 'Table 1'
 size_gb: 18
 access:
   type: application

@@ -22,6 +22,7 @@ tasks: [regression]
 countries: [GB]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: on_request
   url: https://doi.org/10.1523/JNEUROSCI.4389-11.2012

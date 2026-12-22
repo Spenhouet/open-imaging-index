@@ -20,6 +20,7 @@ conditions: [periprosthetic_joint_infection]
 tasks: [classification]
 countries: [IT]
 field_strengths: [1.5]
+specimen: [in_vivo]
 access:
   type: not_shared
   url: https://zenodo.org/records/4270257

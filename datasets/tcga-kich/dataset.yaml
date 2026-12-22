@@ -21,6 +21,7 @@ anatomy: [kidney]
 conditions: [chromophobe_renal_cell_carcinoma]
 formats: [DICOM]
 countries: [US]
+specimen: [in_vivo]
 size_gb: 4.56
 access:
   type: open

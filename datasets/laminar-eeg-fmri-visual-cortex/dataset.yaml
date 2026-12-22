@@ -25,6 +25,16 @@ conditions: [healthy]
 countries: [NL]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [0.8, 0.8, 0.8]
+    source: rdr-dsc-3018037-01-020
+    where: 'Dataset description'
+  - contrast: bold
+    acquired: [0.9, 0.9, 0.9]
+    source: rdr-dsc-3018037-01-020
+    where: 'Dataset description'
 size_gb: 1619.4
 access:
   type: signed_agreement

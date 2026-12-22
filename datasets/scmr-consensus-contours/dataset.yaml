@@ -23,6 +23,7 @@ conditions: [healthy, myocardial_infarction, heart_failure, left_ventricular_hyp
 tasks: [segmentation]
 formats: [DICOM]
 vendors: [ge, siemens, philips]
+specimen: [in_vivo]
 access:
   type: application
   url: https://www.cardiacatlas.org/scmr-consensus-contours/request-scmr-consensus-data/

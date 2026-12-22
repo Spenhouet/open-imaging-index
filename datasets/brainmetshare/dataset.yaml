@@ -23,6 +23,20 @@ tasks: [segmentation, detection]
 countries: [US]
 vendors: [ge, siemens]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    file: [0.94, 0.94, 1]
+    source: aimi-brainmetshare
+    where: 'Dataset Details'
+  - contrast: T1w_ce
+    file: [0.94, 0.94, 1]
+    source: aimi-brainmetshare
+    where: 'Dataset Details'
+  - contrast: FLAIR
+    file: [0.94, 0.94, 1]
+    source: aimi-brainmetshare
+    where: 'Dataset Details'
 access:
   type: registration
   url: https://stanford.redivis.com/datasets/1emj-bjxt3p6s0

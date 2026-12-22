@@ -20,6 +20,7 @@ modalities: [MR]
 anatomy: [brain]
 tasks: [longitudinal]
 countries: [US]
+specimen: [in_vivo]
 access:
   type: application
   url: https://ida.loni.usc.edu/collaboration/access/appApply.jsp?project=BLSA_OPEN

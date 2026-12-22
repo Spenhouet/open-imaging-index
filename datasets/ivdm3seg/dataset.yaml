@@ -19,6 +19,12 @@ tasks: [segmentation, detection]
 formats: [NIfTI]
 vendors: [siemens]
 field_strengths: [1.5]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: dixon
+    file: [1.25, 1.25, 2]
+    source: zeng2019
+    where: '2.2 Description of Image Dataset'
 access:
   type: signed_agreement
   url: https://ivdm3seg.weebly.com/data.html

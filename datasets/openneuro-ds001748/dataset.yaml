@@ -24,6 +24,16 @@ formats: [BIDS, NIfTI]
 countries: [AU]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    file: [1, 1, 1]
+    source: openneuro-ds001748-v104
+    where: 'NIfTI headers of 40 of 62 T1w files'
+  - contrast: bold
+    file: [2.5, 2.5, 2.75]
+    source: openneuro-ds001748-v104
+    where: 'NIfTI headers of 40 of 186 bold files'
 size_gb: 10.1
 access:
   type: open

@@ -22,6 +22,16 @@ anatomy: [brain]
 countries: [US]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [0.94, 0.94, 0.94]
+    source: ellis2020
+    where: 'Data acquisition'
+  - contrast: bold
+    acquired: [3, 3, 3]
+    source: ellis2020
+    where: 'Data acquisition'
 size_gb: 17.6
 access:
   type: open

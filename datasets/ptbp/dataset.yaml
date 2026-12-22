@@ -25,6 +25,25 @@ formats: [NIfTI]
 countries: [US]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: avants2015
+    where: 'T1-weighted acquisition'
+  - contrast: asl
+    acquired: [3.125, 3.125, 6]
+    source: avants2015
+    where: 'Cerebral blood flow'
+    note: 'Includes the 1 mm slice gap'
+  - contrast: dwi
+    acquired: [2, 2, 2]
+    source: avants2015
+    where: 'Diffusion tensor acquisition'
+  - contrast: bold
+    acquired: [4, 4, 4]
+    source: avants2015
+    where: 'BOLD acquisition'
 size_gb: 26.3
 access:
   type: open

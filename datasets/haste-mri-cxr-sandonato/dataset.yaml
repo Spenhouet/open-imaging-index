@@ -20,6 +20,7 @@ modalities: [MR, DX]
 anatomy: [chest, lung, heart]
 conditions: [pulmonary_nodule, consolidation, pleural_effusion, cardiomegaly]
 countries: [IT]
+specimen: [in_vivo]
 access:
   type: on_request
   url: https://zenodo.org/records/4555169

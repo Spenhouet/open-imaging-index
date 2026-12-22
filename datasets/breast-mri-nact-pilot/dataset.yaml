@@ -29,6 +29,12 @@ formats: [DICOM]
 countries: [US]
 vendors: [ge]
 field_strengths: [1.5]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: dce
+    acquired: [0.7, 0.94, 2]
+    source: tcia-breast-mri-nact-pilot
+    where: 'MRI acquisition'
 size_gb: 19.51
 access:
   type: open

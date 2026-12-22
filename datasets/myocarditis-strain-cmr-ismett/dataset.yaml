@@ -21,6 +21,7 @@ contrasts: [lge]
 anatomy: [heart]
 conditions: [myocarditis]
 tasks: [classification]
+specimen: [in_vivo]
 access:
   type: on_request
   url: https://zenodo.org/records/6378783

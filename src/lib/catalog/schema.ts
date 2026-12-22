@@ -118,6 +118,23 @@ const source = z
   })
   .strict();
 
+const edges = z.array(z.number().positive().max(100)).length(3);
+const voxelSize = z
+  .object({
+    contrast: z.string().optional().describe('See vocab/contrast.yaml. Leave out for images without one, e.g. PET'),
+    modality: z.string().optional().describe('See vocab/modality.yaml. Only when there is no contrast'),
+    acquired: edges
+      .optional()
+      .describe('Voxel edges in mm as scanned, as a source states them: in-plane, in-plane, slice thickness'),
+    file: edges.optional().describe('Voxel edges in mm of the shared files, which may be interpolated or resampled'),
+    source: z.string().describe('Key under sources'),
+    where: z.string().min(1).describe('Table, section or files the size comes from'),
+    note: z.string().optional()
+  })
+  .strict()
+  .refine((v) => !!v.contrast !== !!v.modality, { message: 'give either contrast or modality' })
+  .refine((v) => v.acquired || v.file, { message: 'give acquired, file or both' });
+
 export const datasetSchema = z
   .object({
     id: slug.describe('Must equal the folder name'),
@@ -171,6 +188,8 @@ export const datasetSchema = z
     countries: z.array(z.string().regex(/^[A-Z]{2}$/, 'ISO 3166-1 alpha-2 code')).optional(),
     vendors: z.array(z.string()).optional(),
     field_strengths: z.array(z.number().positive()).optional(),
+    specimen: z.array(z.string()).min(1).optional().describe('Living people or tissue, see vocab/specimen.yaml'),
+    voxel_sizes: z.array(voxelSize).min(1).optional().describe('Voxel size per contrast, one entry per distinct size'),
     size_gb: z.number().positive().optional(),
     access: z
       .object({

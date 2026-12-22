@@ -22,6 +22,18 @@ conditions: [healthy]
 tasks: [normative, longitudinal]
 countries: [US]
 vendors: [siemens, ge]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: dwi
+    acquired: [3, 3, 3]
+    source: walker2016
+    where: '2. DTI Acquisition Protocol'
+    note: 'Standard protocol'
+  - contrast: dwi
+    acquired: [2.5, 2.5, 2.5]
+    source: walker2016
+    where: '2. DTI Acquisition Protocol'
+    note: 'Extended protocol'
 access:
   type: application
   url: https://nda.nih.gov/edit_collection.html?id=1151

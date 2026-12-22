@@ -38,6 +38,7 @@ tasks: [classification, longitudinal, regression]
 countries: [SE]
 vendors: [siemens, ge]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: on_request
   url: https://doi.org/10.15252/emmm.202114398

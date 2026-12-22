@@ -21,6 +21,18 @@ conditions: [brain_tumor, glioblastoma]
 tasks: [registration, segmentation]
 formats: [NIfTI, NRRD]
 countries: [US]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w_ce
+    file: [1, 1, 1]
+    source: zenodo-neuriphy
+    where: 'Contents'
+    note: 'Resampled'
+  - contrast: T2w
+    file: [1, 1, 1]
+    source: zenodo-neuriphy
+    where: 'Contents'
+    note: 'Resampled'
 access:
   type: on_request
   url: https://zenodo.org/records/15381866

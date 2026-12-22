@@ -20,6 +20,7 @@ conditions: [depression, healthy]
 countries: [US, CA, CN, DE]
 vendors: [ge]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: on_request
   url: https://doi.org/10.1038/nm.4246

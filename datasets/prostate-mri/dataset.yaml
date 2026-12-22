@@ -24,6 +24,7 @@ formats: [DICOM, JPEG]
 countries: [US]
 vendors: [philips]
 field_strengths: [3]
+specimen: [in_vivo, ex_vivo]
 size_gb: 3.6
 access:
   type: open

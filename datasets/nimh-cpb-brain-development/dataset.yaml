@@ -20,6 +20,7 @@ anatomy: [brain]
 conditions: [healthy, adhd, autism, schizophrenia]
 tasks: [longitudinal, normative]
 countries: [US]
+specimen: [in_vivo]
 access:
   type: not_shared
   url: https://doi.org/10.1038/npp.2014.236

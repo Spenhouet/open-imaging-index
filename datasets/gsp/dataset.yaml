@@ -26,6 +26,12 @@ countries: [US]
 vendors: [siemens]
 field_strengths: [3]
 # Sum of the file sizes listed for version 10.6 on Dataverse (imaging tar archives, CSV files and PDFs).
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1.2, 1.2, 1.2]
+    source: holmes2015
+    where: 'MRI data acquisition'
 size_gb: 117
 access:
   type: signed_agreement

@@ -196,6 +196,7 @@ function buildEntry(
   add('country', meta.countries);
   add('vendor', meta.vendors);
   add('field_strength', meta.field_strengths);
+  add('specimen', meta.specimen);
   add('task', meta.tasks);
   add('format', meta.formats);
   for (const r of rows) {

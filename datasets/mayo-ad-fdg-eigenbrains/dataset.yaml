@@ -21,6 +21,12 @@ conditions: [alzheimers]
 formats: [MAT]
 countries: [US]
 vendors: [ge]
+specimen: [in_vivo]
+voxel_sizes:
+  - modality: PT
+    file: [1, 1, 3.3]
+    source: dryad-msbcc2g0n
+    where: 'Methods'
 size_gb: 0.22
 access:
   type: open

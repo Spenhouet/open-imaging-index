@@ -22,6 +22,7 @@ conditions: [kidney_cancer]
 tasks: [classification]
 formats: [NIfTI]
 countries: [US]
+specimen: [in_vivo]
 access:
   type: open
   url: https://github.com/neheller/KNIGHT

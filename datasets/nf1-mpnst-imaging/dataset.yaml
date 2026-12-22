@@ -17,6 +17,7 @@ modalities: [MR]
 anatomy: [whole_body]
 conditions: [neurofibromatosis_type_1, mpnst, plexiform_neurofibroma]
 tasks: [classification]
+specimen: [in_vivo]
 access:
   type: on_request
   url: https://www.synapse.org/#!Synapse:syn17098100

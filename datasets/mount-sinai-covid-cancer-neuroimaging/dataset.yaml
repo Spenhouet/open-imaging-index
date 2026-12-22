@@ -23,6 +23,7 @@ anatomy: [brain]
 conditions: [covid19, cancer, ischemic_stroke, intracranial_hemorrhage, cerebral_microbleeds]
 countries: [US]
 field_strengths: [1.5]
+specimen: [in_vivo]
 access:
   type: not_shared
   url: https://doi.org/10.1371/journal.pone.0283614

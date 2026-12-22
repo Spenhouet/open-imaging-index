@@ -24,6 +24,12 @@ conditions: [prostate_cancer]
 countries: [US]
 vendors: [ge]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: dce
+    file: [1, 1, 6]
+    source: tcia-qin-prostate
+    where: 'Summary'
 access:
   type: not_shared
   url: https://www.cancerimagingarchive.net/collection/qin-prostate/

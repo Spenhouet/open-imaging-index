@@ -21,6 +21,18 @@ tasks: [segmentation, registration]
 formats: [MINC, NIfTI, PNG, TIFF, OME-Zarr]
 countries: [DE]
 field_strengths: [1.5]
+specimen: [ex_vivo]
+voxel_sizes:
+  - contrast: cell_body_stain
+    file: [0.02, 0.02, 0.02]
+    source: bigbrain-about
+    where: '1. What is the BigBrain'
+    note: 'Reconstructed 3D volume'
+  - contrast: T1w
+    acquired: [0.444, 0.444, 0.444]
+    source: bigbrain-about
+    where: 'Is there an MRI of the BigBrain?'
+    note: 'MRI of the fixed brain'
 access:
   type: open
   url: https://bigbrainproject.org/maps-and-models.html

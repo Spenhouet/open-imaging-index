@@ -16,6 +16,7 @@ contrasts: [T1w, T2w]
 anatomy: [skeleton]
 conditions: [chondrosarcoma]
 tasks: [classification]
+specimen: [in_vivo]
 access:
   type: not_shared
   url: https://zenodo.org/records/4269911

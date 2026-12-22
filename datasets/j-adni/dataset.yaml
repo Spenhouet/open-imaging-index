@@ -24,6 +24,16 @@ formats: [NIfTI, ANALYZE]
 countries: [JP]
 vendors: [ge, philips, siemens]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1.25, 1.25, 1.2]
+    source: fujishima2017
+    where: 'MRI acquisition and image correction'
+  - contrast: T1w
+    acquired: [0.94, 0.94, 1.2]
+    source: fujishima2017
+    where: 'MRI acquisition and image correction'
 size_gb: 310
 access:
   type: application

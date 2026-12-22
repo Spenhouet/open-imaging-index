@@ -25,6 +25,7 @@ tasks: [segmentation, classification]
 formats: [NIfTI]
 countries: [IQ]
 vendors: [siemens]
+specimen: [in_vivo]
 access:
   type: signed_agreement
   url: https://physionet.org/content/ct-ich/1.3.1/

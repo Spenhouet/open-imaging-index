@@ -22,6 +22,7 @@ anatomy: [breast]
 conditions: [breast_cancer]
 tasks: [detection, classification]
 formats: [DICOM]
+specimen: [in_vivo]
 size_gb: 199.59
 access:
   type: open

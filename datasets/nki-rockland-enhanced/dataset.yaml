@@ -23,6 +23,22 @@ tasks: [longitudinal]
 formats: [BIDS, NIfTI]
 countries: [US]
 vendors: [siemens]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: rocklandsample-mri-protocol
+    where: 'p. 5'
+  - contrast: bold
+    acquired: [3, 3, 3]
+    source: rocklandsample-mri-protocol
+    where: 'p. 3'
+    note: '0.645 s repetition time'
+  - contrast: bold
+    acquired: [2, 2, 2]
+    source: rocklandsample-mri-protocol
+    where: 'p. 7'
+    note: '1.4 s repetition time'
 access:
   type: open
   url: https://rocklandsample.org/accessing-the-neuroimaging-data-releases

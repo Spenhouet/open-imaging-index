@@ -22,6 +22,7 @@ modalities: [CT, MR, PT, CR, DX]
 anatomy: [bladder]
 conditions: [bladder_urothelial_carcinoma]
 formats: [DICOM]
+specimen: [in_vivo]
 size_gb: 58.03
 access:
   type: open

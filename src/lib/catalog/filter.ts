@@ -3,6 +3,7 @@ import { tone } from './rules';
 import { estimate, type Constraint, type DimensionInfo, type Estimate } from './stats';
 import type { DatasetSummary, VocabData } from './types';
 import { withDescendants } from './vocab';
+import { hasVoxelSize } from './voxel';
 
 // Catalog filtering. All state lives in the URL query so every view can be shared.
 
@@ -11,6 +12,7 @@ export const FACETS = [
   { id: 'modality', label: 'Modality' },
   { id: 'anatomy', label: 'Anatomy' },
   { id: 'condition', label: 'Condition' },
+  { id: 'specimen', label: 'In vivo or ex vivo' },
   { id: 'task', label: 'Task' },
   { id: 'access', label: 'Access' },
   { id: 'license', label: 'License' },
@@ -47,6 +49,8 @@ export interface FilterState {
   sex: string[];
   age: [number, number] | null;
   minSubjects: number;
+  /** Longest voxel edge in mm, from and to. */
+  voxel: [number, number] | null;
   sort: Sort;
 }
 
@@ -62,6 +66,7 @@ export function emptyFilters(): FilterState {
     sex: [],
     age: null,
     minSubjects: 0,
+    voxel: null,
     sort: 'relevance'
   };
 }
@@ -76,6 +81,7 @@ export function toQuery(f: FilterState): string {
   if (f.sex.length) p.set('sex', f.sex.join(','));
   if (f.age) p.set('age', `${f.age[0]}-${f.age[1]}`);
   if (f.minSubjects) p.set('min', String(f.minSubjects));
+  if (f.voxel) p.set('voxel', `${f.voxel[0]}-${Number.isFinite(f.voxel[1]) ? f.voxel[1] : ''}`);
   if (f.sort !== 'relevance') p.set('sort', f.sort);
   const s = p.toString().replace(/%2C/g, ',');
   return s ? `?${s}` : '';
@@ -97,6 +103,8 @@ export function fromQuery(search: string): FilterState {
   const age = /^(\d+)-(\d+)$/.exec(p.get('age') ?? '');
   if (age) f.age = [Number(age[1]), Number(age[2])];
   f.minSubjects = Math.max(0, Number(p.get('min')) || 0);
+  const voxel = /^(\d*\.?\d+)-(\d*\.?\d+)?$/.exec(p.get('voxel') ?? '');
+  if (voxel) f.voxel = [Number(voxel[1]), voxel[2] ? Number(voxel[2]) : Infinity];
   const sort = p.get('sort') as Sort | null;
   if (sort && ['relevance', 'subjects', 'newest', 'name', 'match'].includes(sort)) f.sort = sort;
   return f;
@@ -109,7 +117,8 @@ export function activeCount(f: FilterState): number {
     f.contrasts.length +
     f.sex.length +
     (f.age ? 1 : 0) +
-    (f.minSubjects ? 1 : 0)
+    (f.minSubjects ? 1 : 0) +
+    (f.voxel ? 1 : 0)
   );
 }
 
@@ -221,7 +230,12 @@ export function run(
   const constraints = cohortConstraints(f, vocab);
   const cohort = constraints.length > 0 || f.minSubjects > 0;
 
-  const base = datasets.filter((d) => (!scores || scores.has(d.id)) && passesRules(d, f, vocab));
+  const base = datasets.filter(
+    (d) =>
+      (!scores || scores.has(d.id)) &&
+      passesRules(d, f, vocab) &&
+      (!f.voxel || hasVoxelSize(d.meta.voxel_sizes, f.voxel, f.contrasts))
+  );
   const results: Result[] = [];
   for (const d of base) {
     if (!passesFacets(d, f, vocab)) continue;

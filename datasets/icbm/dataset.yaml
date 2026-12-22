@@ -21,6 +21,7 @@ contrasts: [bold, dwi, angio]
 anatomy: [brain]
 conditions: [healthy]
 tasks: [normative]
+specimen: [in_vivo]
 access:
   type: application
   url: https://ida.loni.usc.edu/collaboration/access/appApply.jsp?project=ICBM

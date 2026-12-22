@@ -21,6 +21,7 @@ anatomy: [chest]
 tasks: [classification]
 formats: [JPEG]
 countries: [US]
+specimen: [in_vivo]
 access:
   type: registration
   url: https://aimi.stanford.edu/datasets/chexpert-chest-x-rays

@@ -42,8 +42,8 @@ If you cannot run shell commands, fetch the same URL with your web tool. Structu
 
 - `datasets[]`: one object per dataset.
   - `id`: page at `https://spenhouet.com/open-imaging-index/datasets/<id>/`.
-  - `meta`: the dataset.yaml content: `name`, `full_name`, `summary`, `homepage`, `doi`, `year`, `modalities`, `contrasts`, `anatomy`, `conditions`, `tasks`, `formats`, `countries`, `access.type`, `access.url`, `citation`, `sources`, `verified.date`.
-  - `facets`: values per dimension (`modality`, `contrast`, `anatomy`, `condition`, `vendor`, `field_strength`, `country`, ...), merged from metadata and stats.
+  - `meta`: the dataset.yaml content: `name`, `full_name`, `summary`, `homepage`, `doi`, `year`, `modalities`, `contrasts`, `anatomy`, `conditions`, `tasks`, `formats`, `countries`, `specimen`, `voxel_sizes`, `access.type`, `access.url`, `citation`, `sources`, `verified.date`.
+  - `facets`: values per dimension (`modality`, `contrast`, `anatomy`, `condition`, `specimen` (`in_vivo`, `ex_vivo`), `vendor`, `field_strength`, `country`, ...), merged from metadata and stats.
   - `totals`: totals per measure (`subjects`, `studies`, `scans`, `images`, `slides`).
   - `stats[]`: every number, as `{measure, by, value, approx}`. `by` maps dimensions to values, e.g. `{"sex": "female", "age": "60-69"}`. An empty `by` is the total.
   - `rules`: the combined license answer per rule (`yes`, `no`, `conditional`, `unspecified`).
@@ -55,7 +55,7 @@ Vocabulary values are ids, not free text: modalities are DICOM codes (`MR`, `CT`
 
 ### 3. Filter and count
 
-Match on `facets`, `rules` and `meta.access.type`. For license needs, check `rules`:
+Match on `facets`, `rules` and `meta.access.type`. For resolution, use `meta.voxel_sizes`: one entry per contrast with `acquired` (mm edges as scanned) and/or `file` (mm edges in the shared files, possibly interpolated). Compare the longest edge, prefer `acquired`, and say so when only `file` is known. A dataset without `voxel_sizes` has no recorded size, which is not the same as low resolution. For license needs, check `rules`:
 
 | Need                                                                                             | Rule                    | Acceptable answer                                                     |
 | ------------------------------------------------------------------------------------------------ | ----------------------- | --------------------------------------------------------------------- |
@@ -85,7 +85,7 @@ The website does the same arithmetic. Give the person a link that reproduces the
 https://spenhouet.com/open-imaging-index/?contrasts=FLAIR,T1w&sex=female&age=60-80&min=200&rules=commercial_use
 ```
 
-Query parameters: `q` (search), `modality`, `anatomy`, `condition`, `task`, `access`, `license`, `format`, `vendor`, `field_strength`, `country` (comma-separated ids), `contrasts` (all required), `sex`, `age` (`from-to` in years, `100` means no upper limit), `min` (minimum matching subjects), `rules` (comma-separated rule ids that must be in the user's favor), `lenient=1` (count conditional answers as allowed).
+Query parameters: `q` (search), `modality`, `anatomy`, `condition`, `specimen`, `task`, `access`, `license`, `format`, `vendor`, `field_strength`, `country` (comma-separated ids), `contrasts` (all required), `sex`, `age` (`from-to` in years, `100` means no upper limit), `min` (minimum matching subjects), `voxel` (`from-to` in mm for the longest voxel edge, e.g. `0-0.7`, applied to every contrast in `contrasts`), `rules` (comma-separated rule ids that must be in the user's favor), `lenient=1` (count conditional answers as allowed).
 
 ### 4. Verify online
 

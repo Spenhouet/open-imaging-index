@@ -28,6 +28,7 @@ formats: [BIDS, NIfTI]
 countries: [BR]
 vendors: [ge]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
 access:
   type: application
   url: https://bhrc.com.br/

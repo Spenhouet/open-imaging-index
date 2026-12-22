@@ -20,6 +20,23 @@ conditions: [healthy, schizophrenia, ocd, autism]
 countries: [US]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: bold
+    acquired: [3.1, 3.1, 3.7]
+    source: agam2014
+    where: 'MRI acquisition'
+    note: '12-channel coil'
+  - contrast: bold
+    acquired: [3.1, 3.1, 3.1]
+    source: agam2014
+    where: 'MRI acquisition'
+    note: '32-channel coil'
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: agam2014
+    where: 'MRI acquisition'
+    note: '32-channel coil'
 access:
   type: on_request
   url: https://doi.org/10.1371/journal.pone.0101784

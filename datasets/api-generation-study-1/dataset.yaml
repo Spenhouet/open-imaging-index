@@ -24,6 +24,7 @@ anatomy: [brain]
 conditions: [alzheimers, aria]
 tasks: [longitudinal, classification, regression]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: application
   url: https://ida.loni.usc.edu/collaboration/access/appApply.jsp?project=GS1

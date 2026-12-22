@@ -29,6 +29,20 @@ tasks: [longitudinal, regression, classification]
 countries: [US]
 vendors: [siemens, ge, philips]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: harrison2025
+    where: '2.2.1 T1 MRI'
+  - contrast: FLAIR
+    acquired: [1, 1, 1.2]
+    source: harrison2025
+    where: '2.2.2 FLAIR'
+  - contrast: T2starw
+    acquired: [0.9, 0.9, 4]
+    source: harrison2025
+    where: '2.2.5 T2* gradient recalled echo (GRE) MRI'
 access:
   type: application
   url: https://ida.loni.usc.edu/collaboration/access/appApply.jsp?project=POINTER

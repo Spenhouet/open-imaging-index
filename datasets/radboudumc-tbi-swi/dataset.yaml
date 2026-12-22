@@ -21,6 +21,7 @@ tasks: [segmentation, detection]
 countries: [NL]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: on_request
   url: https://doi.org/10.1016/j.nicl.2022.103027

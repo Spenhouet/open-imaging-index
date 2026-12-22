@@ -23,6 +23,12 @@ tasks: [classification]
 countries: [IT]
 vendors: [siemens]
 field_strengths: [1.5]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: dce
+    file: [0.885, 0.885, 1.6]
+    source: fusco2021
+    where: 'Table 1'
 access:
   type: not_shared
   url: https://zenodo.org/records/5151715

@@ -21,6 +21,7 @@
         'tracer',
         'anatomy',
         'condition',
+        'specimen',
         'sex',
         'vendor',
         'task',
@@ -33,7 +34,12 @@
     })
   );
   const titles = $derived(Object.fromEntries(vocab.dimensions.map((d) => [d.id, d.label])));
-  const extraTitles: Record<string, string> = { task: 'Task', format: 'Format', access: 'Access type' };
+  const extraTitles: Record<string, string> = {
+    task: 'Task',
+    format: 'Format',
+    access: 'Access type',
+    specimen: 'In vivo or ex vivo'
+  };
 
   function mappingUrl(kind: string, code: string): string | undefined {
     if (['mondo', 'uberon', 'hp'].includes(kind))

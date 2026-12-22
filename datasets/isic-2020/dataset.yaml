@@ -22,6 +22,7 @@ conditions: [melanoma]
 tasks: [classification]
 formats: [DICOM, JPEG]
 countries: [US, ES, AT, AU, GR]
+specimen: [in_vivo]
 access:
   type: open
   url: https://challenge.isic-archive.com/data/#2020

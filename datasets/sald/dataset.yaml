@@ -25,6 +25,17 @@ formats: [NIfTI, BIDS]
 countries: [CN]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: wei2018
+    where: 'Image Acquisitions'
+  - contrast: bold
+    acquired: [3.4, 3.4, 4]
+    source: wei2018
+    where: 'Image Acquisitions'
+    note: 'Includes the 1 mm slice gap'
 size_gb: 23.5
 access:
   type: open

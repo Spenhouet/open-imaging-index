@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../schema/vocab.schema.json
+terms:
+  - id: in_vivo
+    label: In vivo
+    description: Images of living people
+    synonyms: [living subjects, in-vivo]
+  - id: ex_vivo
+    label: Ex vivo
+    description: Images of post-mortem bodies or organs, excised tissue or tissue sections
+    synonyms: [post mortem, postmortem, ex-vivo, specimen]

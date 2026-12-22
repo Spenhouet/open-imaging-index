@@ -24,6 +24,17 @@ tasks: [classification]
 countries: [NO]
 vendors: [siemens]
 field_strengths: [1.5]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1.33, 0.94, 1]
+    source: tesli2015
+    where: 'Image acquisition'
+  - contrast: bold
+    acquired: [3, 3, 4]
+    source: tesli2015
+    where: 'Image acquisition'
+    note: '1 mm gap between slices'
 access:
   type: on_request
   url: https://doi.org/10.1371/journal.pone.0134202

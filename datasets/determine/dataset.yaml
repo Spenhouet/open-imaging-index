@@ -23,6 +23,7 @@ tasks: [segmentation]
 formats: [DICOM]
 vendors: [siemens, ge, philips]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
 access:
   type: application
   url: https://www.cardiacatlas.org/determine/

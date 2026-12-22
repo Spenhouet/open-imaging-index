@@ -22,6 +22,7 @@ anatomy: [chest]
 tasks: [report_generation, classification]
 formats: [DICOM]
 countries: [US]
+specimen: [in_vivo]
 access:
   type: credentialed
   url: https://physionet.org/content/mimic-cxr/2.1.0/

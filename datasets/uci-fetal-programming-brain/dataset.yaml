@@ -22,6 +22,20 @@ conditions: [healthy]
 countries: [US]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: rasmussen2019
+    where: '2.5 Neuroimaging Data Acquisition'
+  - contrast: T2w
+    acquired: [1, 1, 1]
+    source: rasmussen2019
+    where: '2.5 Neuroimaging Data Acquisition'
+  - contrast: dwi
+    acquired: [2, 2, 2]
+    source: rasmussen2019
+    where: '2.5 Neuroimaging Data Acquisition'
 access:
   type: application
   url: https://nda.nih.gov/edit_collection.html?id=1890

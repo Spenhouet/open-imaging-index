@@ -26,6 +26,23 @@ countries: [CN]
 vendors: [ge]
 field_strengths: [3]
 # Science Data Bank record V2: 11897369213 bytes in 3 files.
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: jin2026
+    where: 'MRI data acquisition'
+    note: 'Two of three scanner protocols'
+  - contrast: T1w
+    acquired: [0.75, 0.75, 0.75]
+    source: jin2026
+    where: 'MRI data acquisition'
+    note: 'One scanner protocol'
+  - contrast: bold
+    acquired: [2, 2, 2]
+    source: jin2026
+    where: 'MRI data acquisition'
+    note: 'One scanner protocol'
 size_gb: 11.9
 access:
   type: open

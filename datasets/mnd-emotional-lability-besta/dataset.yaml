@@ -20,6 +20,7 @@ modalities: [MR]
 anatomy: [brain]
 conditions: [motor_neuron_disease]
 countries: [IT]
+specimen: [in_vivo]
 access:
   type: on_request
   url: https://zenodo.org/records/14510328

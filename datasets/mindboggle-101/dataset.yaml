@@ -22,6 +22,7 @@ anatomy: [brain]
 conditions: [healthy]
 tasks: [segmentation, registration, normative]
 formats: [NIfTI]
+specimen: [in_vivo]
 size_gb: 8.0
 access:
   type: open

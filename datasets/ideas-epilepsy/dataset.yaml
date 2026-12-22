@@ -30,6 +30,43 @@ countries: [GB]
 vendors: [ge]
 field_strengths: [3]
 # Snapshot size of ds007401 1.0.0 (20,459,260,204 bytes); ds005602 1.0.0 is 4.1 GB.
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: FLAIR
+    file: [0.938, 0.938, 5]
+    source: ds007401-file-tree
+    where: 'NIfTI headers of 40 of 492 FLAIR files'
+    note: '17 of 40 headers.'
+  - contrast: FLAIR
+    file: [1, 1, 1]
+    source: ds007401-file-tree
+    where: 'NIfTI headers of 40 of 492 FLAIR files'
+    note: '14 of 40 headers.'
+  - contrast: FLAIR
+    file: [0.938, 0.938, 3.5]
+    source: ds007401-file-tree
+    where: 'NIfTI headers of 40 of 492 FLAIR files'
+    note: '4 of 40 headers.'
+  - contrast: T1w
+    file: [0.938, 1.1, 0.938]
+    source: ds007401-file-tree
+    where: 'NIfTI headers of 40 of 541 T1w files'
+    note: '25 of 40 headers.'
+  - contrast: T1w
+    file: [1, 1, 1]
+    source: ds007401-file-tree
+    where: 'NIfTI headers of 40 of 541 T1w files'
+    note: '12 of 40 headers.'
+  - contrast: dwi
+    file: [2, 2, 2]
+    source: ds007401-file-tree
+    where: 'NIfTI headers of 40 of 314 dwi files'
+    note: '20 of 40 headers.'
+  - contrast: dwi
+    file: [1.875, 1.875, 2.4]
+    source: ds007401-file-tree
+    where: 'NIfTI headers of 40 of 314 dwi files'
+    note: '20 of 40 headers.'
 size_gb: 20.5
 access:
   type: open

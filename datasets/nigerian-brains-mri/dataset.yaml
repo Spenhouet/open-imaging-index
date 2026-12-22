@@ -27,6 +27,7 @@ formats: [BIDS]
 countries: [NG]
 vendors: [ge, canon, hitachi]
 field_strengths: [0.3, 1.5]
+specimen: [in_vivo]
 size_gb: 3.3
 access:
   type: signed_agreement

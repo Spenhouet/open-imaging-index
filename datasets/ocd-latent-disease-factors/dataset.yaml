@@ -25,6 +25,7 @@ anatomy: [brain]
 conditions: [ocd, healthy]
 formats: [NIfTI]
 countries: [CN]
+specimen: [in_vivo]
 size_gb: 8.2
 access:
   type: open

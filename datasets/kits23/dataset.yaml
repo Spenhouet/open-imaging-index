@@ -22,6 +22,7 @@ conditions: [kidney_cancer]
 tasks: [segmentation]
 formats: [NIfTI]
 countries: [US]
+specimen: [in_vivo]
 access:
   type: open
   url: https://github.com/neheller/kits23

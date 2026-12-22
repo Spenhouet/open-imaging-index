@@ -22,6 +22,7 @@
   import { formatBy, total } from '#lib/catalog/stats.js';
   import { ageNote, datasetCharts, type Breakdown, type Cross, type Variant } from '#lib/catalog/charts.js';
   import { countryName, formatNumber, label } from '#lib/catalog/vocab.js';
+  import { formatVoxel } from '#lib/catalog/voxel.js';
   import { REPO_URL, SITE_NAME, SITE_URL, editUrl, issueUrl, link } from '#lib/site.js';
 
   let { data } = $props();
@@ -125,6 +126,7 @@
   const sections = $derived(
     [
       { id: 'overview', label: 'Overview' },
+      meta.voxel_sizes && { id: 'resolution', label: 'Resolution' },
       hasCohortStats && { id: 'cohort', label: 'Cohort' },
       { id: 'license', label: 'License and access' },
       meta.citation && { id: 'citation', label: 'Citation' },
@@ -378,6 +380,47 @@
         <div class="prose-doc max-w-3xl">{@html d.readmeHtml}</div>
       </section>
 
+      {#if meta.voxel_sizes}
+        <section id="resolution" class="scroll-mt-28 pt-12">
+          <h2 class="text-xl font-semibold tracking-tight">Resolution</h2>
+          <p class="mt-1 text-sm text-muted-foreground">
+            Voxel size as scanned, and as stored in the shared files, which can be interpolated or resampled.
+          </p>
+          <div class="mt-4 overflow-x-auto surface">
+            <table class="w-full min-w-160 text-sm">
+              <thead class="border-b border-border text-left text-xs text-muted-foreground">
+                <tr>
+                  <th class="px-5 py-2.5 font-medium">Image</th>
+                  <th class="px-3 py-2.5 font-medium">Acquired</th>
+                  <th class="px-3 py-2.5 font-medium">In the files</th>
+                  <th class="px-5 py-2.5 font-medium">Source</th>
+                </tr>
+              </thead>
+              <tbody>
+                {#each meta.voxel_sizes as v, i (i)}
+                  {@const s = meta.sources[v.source]}
+                  <tr class="border-b border-border/60 align-top last:border-0">
+                    <td class="px-5 py-2">
+                      {v.contrast ? label(vocab, 'contrast', v.contrast) : label(vocab, 'modality', v.modality ?? '')}
+                      {#if v.note}<div class="text-xs text-muted-foreground">{v.note}</div>{/if}
+                    </td>
+                    <td class="px-3 py-2 whitespace-nowrap tabular">
+                      {#if v.acquired}{formatVoxel(v.acquired)}{:else}<span class="text-muted-foreground">Not stated</span>{/if}
+                    </td>
+                    <td class="px-3 py-2 whitespace-nowrap tabular">
+                      {#if v.file}{formatVoxel(v.file)}{:else}<span class="text-muted-foreground">Not checked</span>{/if}
+                    </td>
+                    <td class="px-5 py-2 text-xs text-muted-foreground"
+                      >{v.where} in <a href={s.url} class="text-primary hover:underline">{s.title}</a></td
+                    >
+                  </tr>
+                {/each}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      {/if}
+
       {#if hasCohortStats}
         <section id="cohort" class="scroll-mt-28 pt-12">
           <h2 class="text-xl font-semibold tracking-tight">Cohort</h2>
@@ -623,6 +666,12 @@
               <div class="flex justify-between gap-3">
                 <dt class="text-muted-foreground">Contrasts</dt>
                 <dd class="text-right font-mono text-xs leading-5">{(d.facets.contrast ?? []).join(', ')}</dd>
+              </div>
+            {/if}
+            {#if meta.specimen}
+              <div class="flex justify-between gap-3">
+                <dt class="text-muted-foreground">Specimen</dt>
+                <dd class="text-right">{meta.specimen.map((x) => label(vocab, 'specimen', x)).join(', ')}</dd>
               </div>
             {/if}
             {#if (d.facets.condition ?? []).length}

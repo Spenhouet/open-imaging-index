@@ -21,6 +21,13 @@ anatomy: [brain]
 conditions: [depression, healthy]
 countries: [GB]
 vendors: [ge, siemens]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: bold
+    acquired: [3.75, 3.75, 3.99]
+    source: kitzbichler2021
+    where: 'Structural MRI data acquisition and pre-processing'
+    note: 'One site differs slightly'
 access:
   type: on_request
   url: https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/biomarkers-in-depression-biodep/

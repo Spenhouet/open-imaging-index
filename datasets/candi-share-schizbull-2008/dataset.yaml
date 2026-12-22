@@ -25,6 +25,7 @@ formats: [NIfTI]
 countries: [US]
 vendors: [ge]
 field_strengths: [1.5]
+specimen: [in_vivo]
 access:
   type: open
   url: https://www.nitrc.org/ir/data/projects/cs_schizbull08

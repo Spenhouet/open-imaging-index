@@ -21,6 +21,12 @@ conditions: [liver_transplant_recipient, healthy]
 countries: [DE]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T2w
+    acquired: [1, 1, 3]
+    source: goede2019
+    where: 'MRI examination'
 access:
   type: not_shared
   url: https://plos.figshare.com/articles/dataset/Quantitative_magnetic_resonance_imaging_indicates_brain_tissue_alterations_in_patients_after_liver_transplantation/9903692

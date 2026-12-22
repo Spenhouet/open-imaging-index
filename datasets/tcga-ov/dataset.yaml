@@ -24,6 +24,7 @@ tasks: [classification, survival]
 formats: [DICOM]
 countries: [US]
 vendors: [ge, siemens, philips, canon, other]
+specimen: [in_vivo]
 size_gb: 28.3
 access:
   type: open

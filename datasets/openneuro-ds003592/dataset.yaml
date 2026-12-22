@@ -26,6 +26,32 @@ formats: [BIDS, NIfTI]
 countries: [US, CA]
 vendors: [ge, siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: FLAIR
+    file: [0.844, 0.844, 3]
+    source: openneuro-ds003592-v1-0-13
+    where: 'NIfTI headers of 40 of 251 FLAIR files'
+    note: '34 of 40 headers.'
+  - contrast: FLAIR
+    file: [0.422, 0.422, 3]
+    source: openneuro-ds003592-v1-0-13
+    where: 'NIfTI headers of 40 of 251 FLAIR files'
+    note: '6 of 40 headers.'
+  - contrast: T1w
+    file: [1, 1, 1]
+    source: openneuro-ds003592-v1-0-13
+    where: 'NIfTI headers of 40 of 301 T1w files'
+  - contrast: bold
+    file: [3, 3, 3]
+    source: openneuro-ds003592-v1-0-13
+    where: 'NIfTI headers of 40 of 1806 bold files'
+    note: '32 of 40 headers.'
+  - contrast: bold
+    file: [3.375, 3.375, 3]
+    source: openneuro-ds003592-v1-0-13
+    where: 'NIfTI headers of 40 of 1806 bold files'
+    note: '8 of 40 headers.'
 size_gb: 111.2
 access:
   type: open

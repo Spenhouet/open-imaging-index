@@ -67,6 +67,15 @@
     filters.age = v[0] === 0 && v[1] === AGE_MAX ? null : [v[0], v[1]];
   }
 
+  /** Reads both voxel fields. Two empty fields clear the filter. */
+  function commitVoxel(end: 0 | 1, text: string) {
+    const n = Number(text);
+    const value = text.trim() && n > 0 ? n : end ? Infinity : 0;
+    const next: [number, number] = [...(filters.voxel ?? [0, Infinity])];
+    next[end] = value;
+    filters.voxel = next[0] === 0 && next[1] === Infinity ? null : next;
+  }
+
   const sexes = ['female', 'male'];
   const active = $derived(activeCount(filters));
 </script>
@@ -173,6 +182,40 @@
         </span>
       </label>
     </div>
+  </section>
+
+  <section class="border-b border-border py-3">
+    <h3 class="flex items-center gap-1.5 py-1 text-sm font-semibold">
+      Voxel size
+      <span
+        class="text-muted-foreground"
+        title="Compares the longest voxel edge, as acquired where the source states it, else as stored in the files. Datasets without a recorded size are left out."
+      >
+        <Info class="size-3.5" />
+      </span>
+    </h3>
+    <div class="mt-1 flex items-center gap-1.5 text-xs text-muted-foreground">
+      {#each [0, 1] as const as end (end)}
+        {#if end}to{/if}
+        <input
+          type="number"
+          min="0"
+          step="any"
+          inputmode="decimal"
+          aria-label={end ? 'Largest voxel size in mm' : 'Smallest voxel size in mm'}
+          class="h-7 w-20 rounded-md border border-input bg-card px-2 text-right text-xs text-foreground tabular focus-visible:ring-2 focus-visible:ring-ring/40 focus-visible:outline-none"
+          value={filters.voxel?.[end] && Number.isFinite(filters.voxel[end]) ? filters.voxel[end] : ''}
+          placeholder={end ? 'any' : '0'}
+          onchange={(e) => commitVoxel(end, e.currentTarget.value)}
+        />
+      {/each}
+      mm
+    </div>
+    <p class="mt-1.5 text-xs text-muted-foreground">
+      {filters.contrasts.length
+        ? `For ${filters.contrasts.join(' and ')}`
+        : 'For any image. Pick contrasts above to narrow it'}
+    </p>
   </section>
 
   {#each FACETS as facet (facet.id)}

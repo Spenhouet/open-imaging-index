@@ -27,6 +27,12 @@ countries: [US]
 vendors: [siemens]
 field_strengths: [3]
 # Snapshot size of ds006533 2.1.0 (270,758,727 bytes).
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    file: [1, 1, 1]
+    source: ds006533-file-tree
+    where: 'NIfTI headers of 40 of 105 T1w files'
 size_gb: 0.27
 access:
   type: open

@@ -16,6 +16,7 @@ contrasts: [T1w, T2w, STIR]
 anatomy: [spine]
 tasks: [segmentation]
 formats: [DICOM]
+specimen: [in_vivo]
 access:
   type: open
   url: https://www.cg.informatik.uni-siegen.de/en/spine-segmentation-and-analysis

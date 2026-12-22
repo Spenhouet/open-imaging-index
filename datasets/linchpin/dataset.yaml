@@ -21,6 +21,7 @@ anatomy: [brain]
 conditions: [intracerebral_hemorrhage, cerebral_amyloid_angiopathy]
 tasks: [classification]
 countries: [GB]
+specimen: [in_vivo]
 access:
   type: on_request
   url: https://doi.org/10.7488/ds/2230

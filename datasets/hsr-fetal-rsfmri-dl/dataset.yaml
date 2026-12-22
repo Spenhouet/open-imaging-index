@@ -22,6 +22,7 @@ tasks: [segmentation]
 formats: [NIfTI]
 countries: [IT]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
 size_gb: 0.73
 access:
   type: open

@@ -23,6 +23,7 @@ tasks: [segmentation, regression]
 countries: [BR]
 vendors: [siemens]
 field_strengths: [1.5]
+specimen: [in_vivo]
 access:
   type: not_shared
   url: https://doi.org/10.1590/0100-3984.2018.0128

@@ -21,6 +21,7 @@ formats: [NIfTI]
 countries: [AU]
 vendors: [hyperfine]
 field_strengths: [0.064]
+specimen: [in_vivo]
 size_gb: 0.07
 access:
   type: not_shared

@@ -24,6 +24,7 @@ formats: [DICOM, NIfTI]
 countries: [NL, IT, GB, IE, DE]
 vendors: [ge, siemens, philips]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
 access:
   type: signed_agreement
   url: https://www.neugrid2.eu/index.php/form_datasets/

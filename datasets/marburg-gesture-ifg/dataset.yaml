@@ -18,6 +18,7 @@ modalities: [MR]
 contrasts: [bold]
 anatomy: [brain]
 formats: [NIfTI]
+specimen: [in_vivo]
 access:
   type: not_shared
   url: https://osf.io/2ukq7/

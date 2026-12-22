@@ -24,6 +24,7 @@ formats: [NIfTI]
 countries: [CN]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: registration
   url: https://www.nitrc.org/project/request.php?group_id=296

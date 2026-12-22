@@ -22,6 +22,7 @@ formats: [NIfTI]
 countries: [GB]
 vendors: [philips, ge]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
 access:
   type: open
   url: https://brain-development.org/ixi-dataset/

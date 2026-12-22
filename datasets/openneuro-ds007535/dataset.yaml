@@ -20,6 +20,12 @@ contrasts: [bold]
 anatomy: [brain]
 formats: [BIDS, NIfTI]
 countries: [DE]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: bold
+    file: [2, 2, 2]
+    source: openneuro-ds007535-v1-0-0
+    where: 'NIfTI headers of 40 of 56 bold files'
 size_gb: 25.2
 access:
   type: open

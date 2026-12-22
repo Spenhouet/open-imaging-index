@@ -23,6 +23,24 @@ formats: [BIDS]
 countries: [GB]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: holmes2019
+    where: 'T1-weighted structural image'
+  - contrast: T2w
+    acquired: [0.6875, 0.6875, 5.2]
+    source: holmes2019
+    where: 'T2-weighted structural image'
+  - contrast: dwi
+    acquired: [2, 2, 2]
+    source: holmes2019
+    where: 'Diffusion-weighted image'
+  - contrast: bold
+    acquired: [3, 3, 3]
+    source: holmes2019
+    where: 'Resting state'
 access:
   type: application
   url: https://portal.camide.cam.ac.uk/overview/1158

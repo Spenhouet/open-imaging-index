@@ -21,6 +21,17 @@ conditions: [heart_failure, coronary_artery_disease]
 countries: [DE]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: bold
+    acquired: [3, 3, 4.8]
+    source: mueller2023
+    where: 'Image acquisition'
+    note: 'Includes the 0.8 mm slice gap'
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: mueller2023
+    where: 'Image acquisition'
 size_gb: 0.83
 access:
   type: on_request

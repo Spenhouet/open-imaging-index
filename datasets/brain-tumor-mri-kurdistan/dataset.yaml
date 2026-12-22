@@ -25,6 +25,7 @@ conditions: [brain_tumor]
 tasks: [classification]
 formats: [JPEG]
 countries: [IQ]
+specimen: [in_vivo]
 size_gb: 0.09
 access:
   type: open

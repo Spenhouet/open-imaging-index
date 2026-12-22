@@ -22,6 +22,7 @@ conditions: [type_2_diabetes, healthy]
 countries: [US]
 vendors: [ge]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: not_shared
   url: https://physionet.org/content/cerebral-perfusion-diabetes/

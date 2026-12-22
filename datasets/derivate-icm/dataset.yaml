@@ -21,6 +21,7 @@ contrasts: [cine, lge]
 anatomy: [heart]
 conditions: [cardiomyopathy, heart_failure]
 tasks: [survival]
+specimen: [in_vivo]
 access:
   type: on_request
   url: https://zenodo.org/records/7978794

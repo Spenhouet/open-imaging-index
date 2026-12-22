@@ -21,6 +21,12 @@ tasks: [longitudinal, segmentation]
 countries: [NL]
 vendors: [philips]
 field_strengths: [3, 7]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: swi
+    acquired: [0.6, 0.6, 1]
+    source: vanharten2023
+    where: '2 Materials and methods'
 access:
   type: on_request
   url: https://doi.org/10.1212/WNL.0000000000213546

@@ -19,6 +19,7 @@ contrasts: [bold]
 anatomy: [brain]
 formats: [NIfTI]
 # DataCite metadata of the ScienceDB record: 112087788 bytes in 173 files, all derived results.
+specimen: [in_vivo]
 size_gb: 0.11
 access:
   type: not_shared

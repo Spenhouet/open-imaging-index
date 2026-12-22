@@ -25,6 +25,24 @@ formats: [BIDS, NIfTI]
 countries: [CA]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [0.8, 0.8, 0.8]
+    source: royer2022
+    where: 'MRI data acquisition'
+  - contrast: T1map
+    acquired: [0.8, 0.8, 0.8]
+    source: royer2022
+    where: 'MRI data acquisition'
+  - contrast: dwi
+    acquired: [1.6, 1.6, 1.6]
+    source: royer2022
+    where: 'MRI data acquisition'
+  - contrast: bold
+    acquired: [3, 3, 3]
+    source: royer2022
+    where: 'MRI data acquisition'
 size_gb: 70
 access:
   type: open

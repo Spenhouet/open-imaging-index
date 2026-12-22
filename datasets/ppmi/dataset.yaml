@@ -28,6 +28,7 @@ conditions: [parkinsons, healthy]
 tasks: [classification, regression, longitudinal]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: application
   url: https://ida.loni.usc.edu/collaboration/access/appApply.jsp?project=PPMI

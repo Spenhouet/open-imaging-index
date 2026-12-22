@@ -20,6 +20,7 @@ anatomy: [heart, brain]
 tasks: [longitudinal]
 formats: [DICOM]
 countries: [US]
+specimen: [in_vivo]
 access:
   type: application
   url: https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs003593

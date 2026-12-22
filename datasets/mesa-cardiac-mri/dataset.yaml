@@ -25,6 +25,7 @@ formats: [DICOM]
 countries: [US]
 vendors: [siemens, ge]
 field_strengths: [1.5]
+specimen: [in_vivo]
 access:
   type: application
   url: https://www.cardiacatlas.org/mesa/

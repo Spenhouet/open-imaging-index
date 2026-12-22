@@ -20,6 +20,7 @@ conditions: [cerebral_amyloid_angiopathy, superficial_siderosis, cerebral_microb
 tasks: [longitudinal, classification]
 countries: [US]
 field_strengths: [1.5]
+specimen: [in_vivo]
 access:
   type: on_request
   url: https://doi.org/10.1161/STROKEAHA.118.023368

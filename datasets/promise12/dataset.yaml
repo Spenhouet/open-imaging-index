@@ -24,6 +24,7 @@ formats: [MHA]
 countries: [NO, US, GB, NL]
 vendors: [siemens, ge]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
 size_gb: 0.64
 access:
   type: open

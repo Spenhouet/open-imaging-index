@@ -21,6 +21,13 @@ conditions: [healthy, alzheimers]
 tasks: [classification, regression, segmentation]
 formats: [ANALYZE]
 countries: [US]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    file: [1, 1, 1]
+    source: oasis1-fact-sheet
+    where: 'Directory structure and file names'
+    note: 'Averaged images. The raw scans are shared too'
 size_gb: 15.8
 access:
   type: open

@@ -26,6 +26,7 @@ countries: [CN]
 vendors: [siemens, ge, philips]
 field_strengths: [1.5, 3]
 # DataCite metadata of the ScienceDB record: 115514223968 bytes in 3 files.
+specimen: [in_vivo]
 size_gb: 115.5
 access:
   type: signed_agreement

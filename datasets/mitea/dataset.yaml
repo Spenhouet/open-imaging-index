@@ -29,6 +29,12 @@ conditions:
 tasks: [segmentation]
 countries: [NZ]
 vendors: [siemens]
+specimen: [in_vivo]
+voxel_sizes:
+  - modality: US
+    file: [1, 1, 1]
+    source: zhao2023
+    where: '2.1. Multimodal image acquisition'
 access:
   type: application
   url: https://www.cardiacatlas.org/mitea/

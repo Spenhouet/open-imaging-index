@@ -23,6 +23,12 @@ formats: [NIfTI]
 countries: [AU]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: dwi
+    acquired: [2, 2, 2]
+    source: yu2026
+    where: 'MRI Acquisition'
 size_gb: 1.1
 access:
   type: open

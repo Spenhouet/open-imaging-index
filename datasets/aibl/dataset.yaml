@@ -27,6 +27,22 @@ formats: [DICOM]
 countries: [AU]
 vendors: [siemens]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1.2]
+    source: fowler2021
+    where: 'Brain imaging'
+  - contrast: FLAIR
+    acquired: [0.98, 0.98, 0.9]
+    source: fowler2021
+    where: 'Brain imaging'
+    note: 'First of two parameter sets'
+  - contrast: FLAIR
+    file: [0.5, 0.5, 1]
+    source: fowler2021
+    where: 'Brain imaging'
+    note: 'Second parameter set, interpolated in-plane'
 access:
   type: application
   url: https://ida.loni.usc.edu/collaboration/access/appApply.jsp?project=AIBL

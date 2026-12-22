@@ -23,6 +23,12 @@ formats: [DICOM]
 countries: [US]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: bold
+    acquired: [3, 3, 3]
+    source: satterthwaite2014
+    where: 'Functional MRI'
 access:
   type: application
   url: https://dbgap.ncbi.nlm.nih.gov/aa/wga.cgi?page=login

@@ -23,6 +23,7 @@ anatomy: [brain]
 formats: [NIfTI, BIDS]
 countries: [US]
 field_strengths: [1.5, 3, 7]
+specimen: [in_vivo]
 access:
   type: credentialed
   url: https://bdsp.io/content/n1vba1x5qt62frfjem65/1.0/

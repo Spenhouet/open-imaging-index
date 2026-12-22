@@ -21,6 +21,20 @@ tasks: [classification, longitudinal, segmentation]
 countries: [NL]
 vendors: [philips]
 field_strengths: [3, 7]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T2w
+    acquired: [0.5, 0.6, 3]
+    source: vanderzwet2024
+    where: 'MR: image acquisition'
+  - contrast: FLAIR
+    acquired: [1, 1, 0.6]
+    source: vanderzwet2024
+    where: 'MR: image acquisition'
+  - contrast: swi
+    acquired: [0.6, 0.6, 1]
+    source: vanderzwet2024
+    where: 'MR: image acquisition'
 access:
   type: on_request
   url: https://doi.org/10.1177/17474930241239801

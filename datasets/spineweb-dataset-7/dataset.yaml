@@ -19,6 +19,7 @@ tasks: [segmentation, detection]
 formats: [NIfTI]
 vendors: [siemens]
 field_strengths: [1.5]
+specimen: [in_vivo]
 access:
   type: on_request
   url: http://spineweb.digitalimaginggroup.ca/Index.php?n=Main.Datasets

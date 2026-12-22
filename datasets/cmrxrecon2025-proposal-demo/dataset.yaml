@@ -18,6 +18,7 @@ contrasts: [cine, T1map, T2map]
 anatomy: [heart]
 tasks: [reconstruction]
 formats: [MAT]
+specimen: [in_vivo]
 size_gb: 16.4
 access:
   type: registration

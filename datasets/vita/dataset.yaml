@@ -20,6 +20,12 @@ tasks: [longitudinal]
 countries: [AT]
 vendors: [siemens]
 field_strengths: [1]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: kautzky2018
+    where: 'MRI'
 access:
   type: on_request
   url: https://doi.org/10.3389/fnagi.2018.00406

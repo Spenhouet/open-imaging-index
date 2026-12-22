@@ -24,6 +24,13 @@ tasks: [segmentation, reconstruction]
 formats: [NIfTI, HDF5]
 vendors: [ge, philips, siemens]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: cc-download-page
+    where: 'Raw MR Data'
+    note: 'Raw multi-coil scans'
 access:
   type: open
   url: https://github.com/conpdatasets/calgary-campinas

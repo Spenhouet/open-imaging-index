@@ -23,6 +23,16 @@ formats: [BIDS, NIfTI]
 countries: [NL]
 vendors: [philips]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    file: [1.042, 1.042, 1.1]
+    source: ds004553-file-tree
+    where: 'NIfTI headers of 40 of 50 T1w files'
+  - contrast: bold
+    file: [2.75, 2.75, 3.025]
+    source: ds004553-file-tree
+    where: 'NIfTI headers of 40 of 199 bold files'
 size_gb: 11.1
 access:
   type: open

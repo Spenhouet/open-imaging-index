@@ -23,6 +23,7 @@ tasks: [detection, classification, regression]
 countries: [US]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: application
   url: https://aric.cscc.unc.edu/aric9/researchers/Obtain_Submit_Data

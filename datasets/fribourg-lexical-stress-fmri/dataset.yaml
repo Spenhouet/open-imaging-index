@@ -21,6 +21,17 @@ formats: [BIDS, NIfTI]
 countries: [CH]
 vendors: [ge]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [0.86, 0.86, 1]
+    source: schwab2023
+    where: '2.3.2 fMRI data acquisition'
+  - contrast: bold
+    acquired: [2.3, 2.3, 3]
+    source: schwab2023
+    where: '2.3.2 fMRI data acquisition'
+    note: '0.5 mm gap between slices'
 size_gb: 20.28
 access:
   type: open

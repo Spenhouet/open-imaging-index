@@ -23,6 +23,12 @@ tasks: [longitudinal]
 countries: [CN]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: bold
+    acquired: [1.7, 1.7, 3]
+    source: hku-datahub-32953021
+    where: 'Dataset description'
 size_gb: 53.5
 access:
   type: on_request

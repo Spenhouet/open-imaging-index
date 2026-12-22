@@ -25,6 +25,7 @@ tasks: [classification]
 countries: [US]
 vendors: [ge]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
 access:
   type: registration
   url: https://stanford.redivis.com/datasets/4a2c-4cpkzrn2c

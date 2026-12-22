@@ -25,6 +25,7 @@ formats: [BIDS, NIfTI]
 countries: [US]
 vendors: [ge]
 field_strengths: [1.5]
+specimen: [in_vivo]
 access:
   type: application
   url: https://nda.nih.gov/study.html?id=1887

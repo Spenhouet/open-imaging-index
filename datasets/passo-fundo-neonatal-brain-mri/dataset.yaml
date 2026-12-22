@@ -20,6 +20,7 @@ conditions: [preterm_birth, germinal_matrix_hemorrhage, intracranial_hemorrhage,
 tasks: [classification]
 countries: [BR]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
 access:
   type: not_shared
   url: https://doi.org/10.1590/0100-3984.2021.0149-en

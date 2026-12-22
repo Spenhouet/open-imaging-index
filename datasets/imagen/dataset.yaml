@@ -22,6 +22,7 @@ tasks: [longitudinal, regression]
 formats: [NIfTI]
 countries: [GB, IE, FR, DE]
 vendors: [siemens, philips, ge, bruker]
+specimen: [in_vivo]
 access:
   type: application
   url: https://imagen-project.org/dataaccess

@@ -24,6 +24,7 @@ conditions: [motor_neuron_disease, healthy]
 countries: [IT]
 vendors: [philips, ge]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: on_request
   url: https://doi.org/10.1212/WNL.0000000000010731

@@ -18,6 +18,22 @@ conditions: [healthy, multiple_sclerosis]
 countries: [ES]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [0.86, 0.86, 0.9]
+    source: martinezheras2015
+    where: 'MRI data acquisition'
+  - contrast: dwi
+    acquired: [1.5, 1.5, 1.5]
+    source: martinezheras2015
+    where: 'MRI data acquisition'
+    note: 'b=1500 scan'
+  - contrast: dwi
+    acquired: [2.5, 2.5, 2.5]
+    source: martinezheras2015
+    where: 'MRI data acquisition'
+    note: 'b=1000 scan'
 access:
   type: not_shared
   url: https://plos.figshare.com/articles/dataset/_Improved_Framework_for_Tractography_Reconstruction_of_the_Optic_Radiation_/1545949

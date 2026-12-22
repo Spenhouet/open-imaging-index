@@ -20,6 +20,7 @@ anatomy: [brain, head]
 formats: [NIfTI, BIDS]
 vendors: [siemens, philips, ge]
 field_strengths: [1.5, 3, 7, 9.4]
+specimen: [in_vivo]
 access:
   type: open
   url: https://huggingface.co/datasets/MIC-DKFZ/OpenMind

@@ -20,6 +20,28 @@ conditions: [dementia, alzheimers]
 countries: [NL]
 vendors: [ge]
 field_strengths: [1.5]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [0.49, 0.49, 1.6]
+    source: boons2026
+    where: 'MRI acquisition and processing'
+  - contrast: FLAIR
+    acquired: [0.78, 1.12, 1.6]
+    source: boons2026
+    where: 'MRI acquisition and processing'
+  - contrast: PDw
+    acquired: [0.6, 0.98, 1.6]
+    source: boons2026
+    where: 'MRI acquisition and processing'
+  - contrast: dwi
+    acquired: [3.3, 2.2, 3.5]
+    source: boons2026
+    where: 'MRI acquisition and processing'
+  - contrast: bold
+    acquired: [3.3, 3.3, 3.3]
+    source: ikram2015
+    where: 'Text after the MRI sequence table'
 access:
   type: on_request
   url: https://doi.org/10.1007/s11357-025-01707-5

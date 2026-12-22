@@ -23,6 +23,22 @@ conditions: [healthy]
 countries: [US]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: lee2017
+    where: 'Data acquisition, preprocessing'
+  - contrast: bold
+    acquired: [2.5, 2.5, 3]
+    source: lee2017
+    where: 'Data acquisition, preprocessing'
+    note: '15 dyads'
+  - contrast: bold
+    acquired: [3.5, 3.5, 4]
+    source: lee2017
+    where: 'Data acquisition, preprocessing'
+    note: '16 dyads'
 access:
   type: not_shared
   url: https://neurovault.org/collections/2525/

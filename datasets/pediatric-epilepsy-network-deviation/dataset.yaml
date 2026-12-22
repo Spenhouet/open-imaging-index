@@ -18,6 +18,7 @@ modalities: [MR]
 anatomy: [brain]
 conditions: [epilepsy]
 # DataCite metadata of the ScienceDB record: 105709294919 bytes in 7 files.
+specimen: [in_vivo]
 size_gb: 105.7
 access:
   type: application

@@ -20,6 +20,12 @@ tasks: [longitudinal, classification]
 countries: [US, CA]
 vendors: [siemens, ge]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1.2]
+    source: cannon2015
+    where: 'MRI Scans'
 access:
   type: application
   url: https://ida.loni.usc.edu/collaboration/access/appApply.jsp?project=NAPLS

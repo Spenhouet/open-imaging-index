@@ -26,6 +26,7 @@ formats: [DICOM]
 countries: [US, NZ]
 vendors: [siemens, ge]
 field_strengths: [1.5]
+specimen: [in_vivo]
 access:
   type: signed_agreement
   url: https://capchd.ucsd.edu/

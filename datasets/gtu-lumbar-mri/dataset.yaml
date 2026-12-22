@@ -19,6 +19,16 @@ modalities: [MR]
 contrasts: [T1w, T2w]
 anatomy: [spine]
 tasks: [detection]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    file: [0.625, 0.625, 4]
+    source: oktay2013
+    where: 'p. 6'
+  - contrast: T2w
+    file: [0.625, 0.625, 4]
+    source: oktay2013
+    where: 'p. 6'
 size_gb: 0.044
 access:
   type: open

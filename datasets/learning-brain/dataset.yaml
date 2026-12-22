@@ -25,6 +25,7 @@ formats: [BIDS, NIfTI]
 countries: [PL]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: open
   url: https://openneuro.org/datasets/ds007022

@@ -13,6 +13,7 @@ creators:
 modalities: [CT, MR]
 anatomy: [spine]
 tasks: [detection]
+specimen: [in_vivo]
 access:
   type: application
   url: http://spineweb.digitalimaginggroup.ca/dataset.php

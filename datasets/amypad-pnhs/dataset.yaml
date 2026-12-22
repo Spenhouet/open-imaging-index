@@ -25,6 +25,7 @@ conditions: [healthy, mci]
 tasks: [classification, regression, longitudinal, segmentation]
 formats: [NIfTI, BIDS]
 countries: [BE, FR, DE, ES, SE, CH, NL, GB]
+specimen: [in_vivo]
 access:
   type: application
   url: https://fair.addi.ad-datainitiative.org/

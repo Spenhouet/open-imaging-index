@@ -20,6 +20,7 @@ conditions: [autism]
 countries: [NL]
 vendors: [ge]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: application
   url: https://generationr.nl/researchers/collaboration/

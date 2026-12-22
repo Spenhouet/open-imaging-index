@@ -26,6 +26,7 @@ formats: [HDF5, DICOM, NIfTI]
 countries: [US]
 vendors: [ge]
 field_strengths: [3]
+specimen: [in_vivo]
 size_gb: 900
 access:
   type: registration

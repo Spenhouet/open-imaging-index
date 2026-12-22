@@ -20,6 +20,16 @@ formats: [NIfTI, MAT]
 vendors: [siemens]
 countries: [CZ]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: tomecek2020
+    where: 'Data acquisition'
+  - contrast: bold
+    acquired: [3, 3, 3]
+    source: tomecek2020
+    where: 'Data acquisition'
 size_gb: 2.8
 access:
   type: not_shared

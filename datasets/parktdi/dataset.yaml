@@ -23,6 +23,12 @@ formats: [NIfTI]
 countries: [BE]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: dwi
+    acquired: [2.4, 2.4, 2.4]
+    source: ziegler2014
+    where: 'Imaging data acquisition'
 size_gb: 2
 access:
   type: open

@@ -25,6 +25,7 @@ formats: [DICOM, NRRD]
 countries: [US]
 vendors: [siemens, ge, hitachi, philips]
 field_strengths: [1.16, 1.5, 3, 7]
+specimen: [in_vivo]
 size_gb: 43.73
 access:
   type: open

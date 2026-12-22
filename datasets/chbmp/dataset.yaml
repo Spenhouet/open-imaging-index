@@ -24,6 +24,12 @@ formats: [BIDS]
 countries: [CU]
 vendors: [siemens]
 field_strengths: [1.5]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: valdessosa2021
+    where: 'Description'
 access:
   type: application
   url: https://doi.org/10.7303/syn22324937

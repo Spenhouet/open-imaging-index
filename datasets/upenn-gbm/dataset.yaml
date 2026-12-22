@@ -26,6 +26,28 @@ formats: [DICOM, NIfTI, NDPI]
 countries: [US]
 vendors: [siemens, ge]
 field_strengths: [1.5, 3]
+specimen: [in_vivo, ex_vivo]
+voxel_sizes:
+  - contrast: T1w
+    file: [1, 1, 1]
+    source: bakas2022
+    where: 'Methods'
+    note: 'Pre-processed files. The original scans are shared too'
+  - contrast: T1w_ce
+    file: [1, 1, 1]
+    source: bakas2022
+    where: 'Methods'
+    note: 'Pre-processed files. The original scans are shared too'
+  - contrast: T2w
+    file: [1, 1, 1]
+    source: bakas2022
+    where: 'Methods'
+    note: 'Pre-processed files. The original scans are shared too'
+  - contrast: FLAIR
+    file: [1, 1, 1]
+    source: bakas2022
+    where: 'Methods'
+    note: 'Pre-processed files. The original scans are shared too'
 size_gb: 357.42
 access:
   type: open

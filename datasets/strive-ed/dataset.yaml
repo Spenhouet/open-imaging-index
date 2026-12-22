@@ -23,6 +23,16 @@ conditions: [eating_disorder, healthy]
 countries: [GB]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: westwater2021
+    where: 'Image acquisition'
+  - contrast: bold
+    acquired: [3, 3, 3]
+    source: westwater2021
+    where: 'Image acquisition'
 access:
   type: not_shared
   url: https://doi.org/10.1523/JNEUROSCI.2853-20.2021

@@ -19,6 +19,7 @@ conditions: [cancer, lung_cancer, colorectal_cancer]
 tasks: [segmentation]
 formats: [TIFF]
 countries: [US]
+specimen: [ex_vivo]
 access:
   type: registration
   url: https://www.synapse.org/#!Synapse:syn22345748/wiki/609239

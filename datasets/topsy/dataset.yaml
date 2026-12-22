@@ -21,6 +21,16 @@ tasks: [classification, longitudinal]
 countries: [CA]
 vendors: [siemens]
 field_strengths: [7]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: MP2RAGE
+    acquired: [0.75, 0.75, 0.75]
+    source: vandyken2024
+    where: 'Data'
+  - contrast: dwi
+    acquired: [2, 2, 2]
+    source: vandyken2024
+    where: 'Data'
 access:
   type: on_request
   url: https://talkbank.org/psychosis/access/English/Palaniyappan/TOPSY.html

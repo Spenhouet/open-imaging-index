@@ -25,6 +25,25 @@ formats: [BIDS, NIfTI]
 countries: [GB]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: mrc-cbu-camcan
+    where: 'Phase 2 (Arm 1) Imaging Parameters'
+  - contrast: T2w
+    acquired: [1, 1, 1]
+    source: mrc-cbu-camcan
+    where: 'Phase 2 (Arm 1) Imaging Parameters'
+  - contrast: dwi
+    acquired: [2, 2, 2]
+    source: mrc-cbu-camcan
+    where: 'Phase 2 (Arm 1) Imaging Parameters'
+  - contrast: bold
+    acquired: [3, 3, 4.44]
+    source: mrc-cbu-camcan
+    where: 'Phase 2 (Arm 1) Imaging Parameters'
+    note: 'Includes the slice gap'
 access:
   type: application
   url: https://opendata.mrc-cbu.cam.ac.uk/projects/camcan/

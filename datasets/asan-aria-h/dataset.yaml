@@ -19,6 +19,7 @@ anatomy: [brain]
 conditions: [cerebral_microbleeds]
 tasks: [detection]
 countries: [KR]
+specimen: [in_vivo]
 access:
   type: on_request
   url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12739263/

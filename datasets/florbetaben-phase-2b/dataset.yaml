@@ -22,6 +22,7 @@ anatomy: [brain]
 conditions: [alzheimers, healthy]
 # Countries of the centres that returned questionnaires (Supplementary Table 2).
 countries: [AU, DE, JP, CH]
+specimen: [in_vivo]
 access:
   type: not_shared
   url: https://doi.org/10.1159/000339367

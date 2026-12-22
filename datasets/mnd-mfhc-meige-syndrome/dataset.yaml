@@ -24,6 +24,7 @@ countries: [CN]
 vendors: [ge]
 field_strengths: [3]
 # Science Data Bank record metadata (V2): 13213564476 bytes in 462 files.
+specimen: [in_vivo]
 size_gb: 13.2
 access:
   type: signed_agreement

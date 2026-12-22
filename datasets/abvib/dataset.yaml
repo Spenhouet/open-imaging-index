@@ -30,6 +30,18 @@ countries: [US]
 # Scanners of the PiB substudy in Marchant et al. 2013 (Siemens 3 T Trio, Siemens 4 T MedSpec, GE 1.5 T Signa).
 vendors: [siemens, ge]
 field_strengths: [1.5, 3, 4]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: FLAIR
+    acquired: [1, 1, 1]
+    source: marchant2013
+    where: 'Acquisition'
+    note: '3 T Siemens Trio, most participants of the PiB substudy'
+  - contrast: FLAIR
+    acquired: [1, 1, 2]
+    source: marchant2013
+    where: 'Acquisition'
+    note: '4 T Siemens MedSpec, seven participants of the PiB substudy'
 access:
   type: application
   url: https://ida.loni.usc.edu/collaboration/access/appApply.jsp?project=ABVIB

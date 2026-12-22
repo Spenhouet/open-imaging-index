@@ -20,6 +20,7 @@ modalities: [CT, MR, PT, CR, US]
 anatomy: [whole_body]
 formats: [DICOM]
 countries: [GB]
+specimen: [in_vivo]
 access:
   type: application
   url: https://publichealthscotland.scot/resources-and-tools/health-intelligence-and-data-management/scottish-medical-imaging-smi/submit-a-research-proposal/

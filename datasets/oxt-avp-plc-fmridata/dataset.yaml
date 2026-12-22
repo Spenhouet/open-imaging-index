@@ -22,6 +22,7 @@ conditions: [healthy]
 formats: [MAT]
 countries: [CN]
 # figshare API: one file, OTAVPPLC_end_dataset.mat, 686398654 bytes.
+specimen: [in_vivo]
 size_gb: 0.69
 access:
   type: not_shared

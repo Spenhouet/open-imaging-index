@@ -26,6 +26,7 @@ tasks: [segmentation, classification, survival, longitudinal]
 formats: [NIfTI]
 vendors: [ge, siemens, philips]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
 size_gb: 18.2
 access:
   type: open

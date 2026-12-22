@@ -20,6 +20,7 @@ conditions: [ptsd, healthy]
 countries: [PL]
 vendors: [philips]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: on_request
   url: https://doi.org/10.3389/fpsyt.2026.1717949

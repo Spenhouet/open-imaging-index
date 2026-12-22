@@ -24,6 +24,12 @@ formats: [NIfTI, JPEG]
 countries: [GB]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [ex_vivo]
+voxel_sizes:
+  - contrast: T2w
+    acquired: [0.4, 0.4, 0.4]
+    source: casamitjana2025
+    where: 'Fig. 1'
 size_gb: 107
 access:
   type: open

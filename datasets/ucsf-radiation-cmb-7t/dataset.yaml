@@ -20,6 +20,7 @@ conditions: [cerebral_microbleeds, glioma]
 tasks: [detection]
 vendors: [ge]
 field_strengths: [7]
+specimen: [in_vivo]
 access:
   type: on_request
   url: https://doi.org/10.1007/s10278-018-0146-z

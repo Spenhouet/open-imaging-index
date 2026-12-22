@@ -25,6 +25,7 @@ formats: [NIfTI]
 countries: [US]
 vendors: [siemens]
 field_strengths: [3, 7]
+specimen: [in_vivo]
 access:
   type: registration
   url: https://db.humanconnectome.org/

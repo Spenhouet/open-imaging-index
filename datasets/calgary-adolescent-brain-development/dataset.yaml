@@ -22,6 +22,24 @@ formats: [BIDS, NIfTI]
 countries: [CA]
 vendors: [ge]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [0.8, 0.8, 0.8]
+    source: geeraert2020
+    where: '2.2 Imaging'
+  - contrast: dwi
+    acquired: [2.2, 2.2, 2.2]
+    source: geeraert2020
+    where: '2.2 Imaging'
+  - contrast: ihMTw
+    acquired: [2.2, 2.2, 2.2]
+    source: geeraert2020
+    where: '2.2 Imaging'
+  - contrast: VFA
+    acquired: [1.7, 0.86, 1.7]
+    source: geeraert2020
+    where: '2.2 Imaging'
 size_gb: 55.7
 access:
   type: open

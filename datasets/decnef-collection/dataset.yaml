@@ -26,6 +26,16 @@ countries: [JP]
 vendors: [siemens]
 field_strengths: [3]
 # Sum of the five per-study archives listed on the DRMD download table (27.7 + 15.4 + 11.5 + 14.8 + 17.4 GB).
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: bold
+    acquired: [3, 3, 3.5]
+    source: cortese2021
+    where: 'MRI parameters, text after Table 3'
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: cortese2021
+    where: 'MRI parameters, text after Table 3'
 size_gb: 86.8
 access:
   type: signed_agreement

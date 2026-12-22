@@ -23,6 +23,18 @@ conditions: [healthy]
 countries: [US]
 vendors: [philips]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: dwi
+    acquired: [1.5, 1.5, 1.6]
+    file: [0.6563, 0.6563, 1.6]
+    source: brainmrimap-connectome-page
+    where: 'Details of the Data'
+  - contrast: bold
+    acquired: [2.4, 2.4, 3]
+    file: [1.3125, 1.3125, 3]
+    source: brainmrimap-connectome-page
+    where: 'Details of the Data'
 access:
   type: registration
   url: https://forms.gle/CH925CUGCHN9gQvJ7

@@ -19,6 +19,7 @@ conditions: [suicidal_behavior, depression, healthy]
 countries: [IR]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
 size_gb: 0.05
 access:
   type: not_shared

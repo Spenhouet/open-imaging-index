@@ -23,6 +23,7 @@ conditions: [kidney_cancer]
 tasks: [classification, survival]
 formats: [DICOM]
 countries: [US]
+specimen: [in_vivo]
 size_gb: 10.27
 access:
   type: open

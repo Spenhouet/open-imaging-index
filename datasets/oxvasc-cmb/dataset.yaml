@@ -21,6 +21,12 @@ tasks: [segmentation, detection]
 countries: [GB]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T2starw
+    acquired: [0.9, 0.8, 5]
+    source: sundaresan2023
+    where: '3. Datasets used'
 access:
   type: on_request
   url: https://doi.org/10.3389/fninf.2023.1204186

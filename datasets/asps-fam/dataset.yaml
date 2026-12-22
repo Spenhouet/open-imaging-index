@@ -20,6 +20,28 @@ tasks: [longitudinal]
 countries: [AT]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: leitner2025
+    where: '2.2 MRI Data Acquisition'
+  - contrast: T2w
+    acquired: [0.86, 0.86, 3]
+    source: hofer2022
+    where: 'Magnetic resonance imaging'
+  - contrast: FLAIR
+    acquired: [0.86, 0.86, 3]
+    source: leitner2025
+    where: '2.2 MRI Data Acquisition'
+  - contrast: MEGRE
+    acquired: [1, 1, 2]
+    source: hofer2022
+    where: 'Magnetic resonance imaging'
+  - contrast: dwi
+    acquired: [2, 2, 2.5]
+    source: leitner2025
+    where: '2.2 MRI Data Acquisition'
 access:
   type: on_request
   url: https://doi.org/10.1111/ene.70094

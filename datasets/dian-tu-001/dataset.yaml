@@ -22,6 +22,20 @@ anatomy: [brain]
 conditions: [alzheimers, aria]
 tasks: [classification, regression, longitudinal]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: josephmathurin2022
+    where: 'Image Acquisition and Processing for Biomarker Assessment'
+  - contrast: FLAIR
+    acquired: [1, 1, 5]
+    source: josephmathurin2022
+    where: 'Image Acquisition and Processing for Biomarker Assessment'
+  - contrast: T2starw
+    acquired: [1, 1, 4]
+    source: josephmathurin2022
+    where: 'Image Acquisition and Processing for Biomarker Assessment'
 access:
   type: application
   url: https://dian.wustl.edu/for-investigators/diantu-investigator-resources/dian-tu-biospecimen-request-form/

@@ -18,6 +18,16 @@ anatomy: [brain, abdomen]
 countries: [CA]
 vendors: [philips, siemens]
 field_strengths: [1, 1.5]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: dwi
+    acquired: [2.3, 2.3, 3]
+    source: paus2015
+    where: '4.4 The MRI session'
+  - contrast: bold
+    acquired: [3.5, 3.5, 4]
+    source: paus2015
+    where: '4.4 The MRI session'
 access:
   type: on_request
   url: https://doi.org/10.1093/ije/dyw023

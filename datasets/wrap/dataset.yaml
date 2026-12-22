@@ -24,6 +24,7 @@ conditions: [healthy, mci, cognitive_impairment, dementia]
 tasks: [classification, longitudinal, regression]
 formats: [NIfTI]
 countries: [US]
+specimen: [in_vivo]
 access:
   type: application
   url: https://wrap.wisc.edu/data-requests-2/

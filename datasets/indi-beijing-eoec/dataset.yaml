@@ -23,6 +23,7 @@ tasks: [normative]
 formats: [NIfTI]
 countries: [CN]
 vendors: [siemens]
+specimen: [in_vivo]
 access:
   type: registration
   url: https://www.nitrc.org/project/request.php?group_id=296

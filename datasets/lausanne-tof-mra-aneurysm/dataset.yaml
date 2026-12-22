@@ -25,6 +25,43 @@ formats: [BIDS, NIfTI]
 countries: [CH]
 vendors: [siemens, philips]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    file: [3.9, 0.558, 0.558]
+    source: openneuro-ds003949-v101
+    where: 'NIfTI headers of 40 of 296 T1w files'
+    note: '14 of 40 headers.'
+  - contrast: T1w
+    file: [6, 0.449, 0.449]
+    source: openneuro-ds003949-v101
+    where: 'NIfTI headers of 40 of 296 T1w files'
+    note: '7 of 40 headers.'
+  - contrast: T1w
+    file: [3.9, 0.781, 0.781]
+    source: openneuro-ds003949-v101
+    where: 'NIfTI headers of 40 of 296 T1w files'
+    note: '5 of 40 headers.'
+  - contrast: T1w
+    file: [4, 0.293, 0.293]
+    source: openneuro-ds003949-v101
+    where: 'NIfTI headers of 40 of 296 T1w files'
+    note: '4 of 40 headers.'
+  - contrast: angio
+    file: [0.469, 0.469, 0.7]
+    source: openneuro-ds003949-v101
+    where: 'NIfTI headers of 40 of 296 angio files'
+    note: '16 of 40 headers.'
+  - contrast: angio
+    file: [0.391, 0.391, 1]
+    source: openneuro-ds003949-v101
+    where: 'NIfTI headers of 40 of 296 angio files'
+    note: '6 of 40 headers.'
+  - contrast: angio
+    file: [0.41, 0.41, 0.55]
+    source: openneuro-ds003949-v101
+    where: 'NIfTI headers of 40 of 296 angio files'
+    note: '6 of 40 headers.'
 size_gb: 14.5
 access:
   type: open

@@ -27,6 +27,34 @@ formats: [NIfTI]
 countries: [NL]
 vendors: [philips]
 field_strengths: [7]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    file: [0.641, 0.641, 0.7]
+    source: figshare-10007840
+    where: 'NIfTI headers in part1.tar.gz (version 1), first subjects'
+  - contrast: T1map
+    file: [0.641, 0.641, 0.7]
+    source: figshare-10007840
+    where: 'NIfTI headers in part1.tar.gz (version 1), first subjects'
+  - contrast: T2starmap
+    file: [0.641, 0.641, 0.7]
+    source: figshare-10007840
+    where: 'NIfTI headers in part1.tar.gz (version 1), first subjects'
+  - contrast: Chimap
+    file: [0.641, 0.641, 0.7]
+    source: figshare-10007840
+    where: 'NIfTI headers in part1.tar.gz (version 1), first subjects'
+  - contrast: MP2RAGE
+    file: [0.641, 0.641, 0.7]
+    source: figshare-10007840
+    where: 'NIfTI headers in part1_v2.tar.gz (version 2), first subjects'
+    note: 'Source images of both inversions'
+  - contrast: MEGRE
+    file: [0.641, 0.641, 0.7]
+    source: figshare-10007840
+    where: 'NIfTI headers in part1_v2.tar.gz (version 2), first subjects'
+    note: 'Four echoes of the second inversion'
 size_gb: 24.8
 access:
   type: open

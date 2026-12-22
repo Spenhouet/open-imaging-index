@@ -23,6 +23,18 @@ tasks: [detection]
 countries: [KR]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: swi
+    acquired: [0.5, 0.5, 2]
+    source: almasni2020
+    where: '2.2.1 Original dataset'
+    note: 'High-resolution scans, 72 people'
+  - contrast: swi
+    acquired: [0.8, 0.8, 2]
+    source: almasni2020
+    where: '2.2.1 Original dataset'
+    note: 'Low-resolution scans, 107 people'
 access:
   type: not_shared
   url: https://github.com/Yonsei-MILab/Cerebral-Microbleeds-Detection

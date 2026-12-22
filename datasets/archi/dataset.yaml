@@ -20,6 +20,17 @@ conditions: [healthy]
 countries: [FR]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: schmitt2013
+    where: 'Materials and methods, p. 1'
+  - contrast: T1w
+    acquired: [0.75, 0.75, 0.75]
+    source: schmitt2013
+    where: 'Materials and methods, p. 1'
+    note: 'One scan per person'
 access:
   type: not_shared
   url: https://search.kg.ebrains.eu/instances/32d1fe08-0fc9-40f2-89fc-869d29e4e803

@@ -25,6 +25,18 @@ conditions: [traumatic_brain_injury, ptsd, mci]
 tasks: [classification, regression, longitudinal]
 countries: [US]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: dwi
+    acquired: [2.7, 2.7, 2.7]
+    source: dod-adni-grant
+    where: 'Methods, p. 17'
+    note: 'Planned in the grant'
+  - contrast: bold
+    acquired: [3.3, 3.3, 3.3]
+    source: dod-adni-grant
+    where: 'Methods, p. 17'
+    note: 'Planned in the grant'
 access:
   type: application
   url: https://ida.loni.usc.edu/collaboration/access/appApply.jsp?project=ADNIDOD

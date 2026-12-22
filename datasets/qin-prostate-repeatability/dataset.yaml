@@ -25,6 +25,7 @@ formats: [DICOM]
 countries: [US]
 vendors: [ge]
 field_strengths: [3]
+specimen: [in_vivo]
 size_gb: 14.86
 access:
   type: open

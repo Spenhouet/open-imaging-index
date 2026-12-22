@@ -29,6 +29,15 @@ formats: [NIfTI]
 countries: [DE]
 vendors: [siemens]
 field_strengths: [3]
+#! in_vivo for living people, ex_vivo for post-mortem or excised tissue and tissue sections.
+specimen: [in_vivo]
+#! One entry per contrast and size, edges in mm. "acquired" is the size a source says was scanned, "file" the voxel grid
+#! of the shared files. Give what you can verify. Use "modality" instead of "contrast" for images without one.
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: doe2024
+    where: Table 1
 size_gb: 12
 access:
   #! open | registration | signed_agreement | credentialed | application | paid

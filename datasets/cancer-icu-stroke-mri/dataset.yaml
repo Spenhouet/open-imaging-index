@@ -21,6 +21,7 @@ conditions: [cancer, ischemic_stroke, brain_metastasis]
 countries: [KR]
 vendors: [ge, philips]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
 access:
   type: not_shared
   url: https://doi.org/10.7910/DVN/SSIGRV

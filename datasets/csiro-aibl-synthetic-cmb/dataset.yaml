@@ -24,6 +24,7 @@ conditions: [cerebral_microbleeds]
 tasks: [detection, classification]
 formats: [NIfTI]
 countries: [AU]
+specimen: [in_vivo]
 size_gb: 17.7
 access:
   type: open

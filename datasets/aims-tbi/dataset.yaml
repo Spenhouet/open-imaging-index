@@ -23,6 +23,7 @@ conditions: [traumatic_brain_injury]
 tasks: [segmentation, detection]
 vendors: [ge, siemens, philips]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
 access:
   type: signed_agreement
   url: https://aims-tbi26.grand-challenge.org/

@@ -24,6 +24,7 @@ tasks: [segmentation, classification]
 formats: [DICOM, NRRD, MHA]
 vendors: [philips]
 field_strengths: [1.5]
+specimen: [in_vivo]
 size_gb: 5.67
 access:
   type: open

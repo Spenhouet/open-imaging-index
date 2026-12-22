@@ -25,6 +25,12 @@ formats: [OME-Zarr, NIfTI, BIDS]
 countries: [FR]
 vendors: [philips]
 field_strengths: [3]
+specimen: [ex_vivo]
+voxel_sizes:
+  - modality: XPCT
+    acquired: [0.00772, 0.00772, 0.00772]
+    source: chourrout2026
+    where: 'Results'
 size_gb: 2461
 access:
   type: open

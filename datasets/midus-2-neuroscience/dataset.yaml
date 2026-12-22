@@ -24,6 +24,13 @@ formats: [BIDS]
 countries: [US]
 vendors: [ge]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: bold
+    acquired: [3.75, 3.75, 4]
+    source: vanreekum2018
+    where: 'Image acquisition'
+    note: '1 mm gap between slices'
 access:
   type: application
   url: https://midus.wisc.edu/midus-neuroscience-repository/

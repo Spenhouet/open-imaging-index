@@ -21,6 +21,7 @@ anatomy: [chest]
 tasks: [classification, detection]
 formats: [PNG]
 countries: [US]
+specimen: [in_vivo]
 access:
   type: open
   url: https://nihcc.app.box.com/v/ChestXray-NIHCC

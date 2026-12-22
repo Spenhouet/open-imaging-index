@@ -26,6 +26,7 @@ formats: [NIfTI]
 countries: [FR]
 vendors: [siemens]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
 size_gb: 2.5
 access:
   type: open

@@ -19,6 +19,16 @@ conditions: [huntington_disease, healthy]
 countries: [IT]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: phillips2013
+    where: 'MRI Data Acquisition'
+  - contrast: dwi
+    acquired: [1.8, 1.8, 1.8]
+    source: phillips2013
+    where: 'MRI Data Acquisition'
 access:
   type: not_shared
   url: https://plos.figshare.com/articles/dataset/_Tractography_of_the_Corpus_Callosum_in_Huntington_8217_s_Disease_/787624

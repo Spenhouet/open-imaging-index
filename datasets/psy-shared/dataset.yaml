@@ -24,6 +24,7 @@ conditions:
 countries: [GB, IN, DE, US, JP, IT, MX, CH, SG, ES, NL, CN]
 vendors: [ge, siemens, philips]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
 access:
   type: application
   url: https://psyshared.com/Data.html?tab=access

@@ -23,6 +23,12 @@ tasks: [classification]
 countries: [US]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: bold
+    acquired: [3.75, 3.75, 4.55]
+    source: aine2017
+    where: 'MRI/fMRI data collection'
 access:
   type: registration
   url: https://www.nitrc.org/project/request.php?group_id=296

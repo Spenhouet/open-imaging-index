@@ -20,6 +20,13 @@ tasks: [segmentation]
 countries: [TW]
 vendors: [ge]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: swi
+    file: [0.47, 0.47, 1]
+    source: hsu2026
+    where: '2.1 Data Acquisition'
+    note: 'Median, in-plane 0.43 to 0.51 mm, slice spacing 0.8 to 1.4 mm'
 access:
   type: on_request
   url: https://github.com/Lukehsu1999/synthetic-to-real-cmb-detection

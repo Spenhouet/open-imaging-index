@@ -25,6 +25,7 @@ formats: [NIfTI]
 countries: [US]
 vendors: [siemens, ge, philips, canon, hitachi]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
 size_gb: 43
 access:
   type: open

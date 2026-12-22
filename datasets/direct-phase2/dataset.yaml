@@ -25,6 +25,7 @@ tasks: [classification]
 # All 53 creators in the DataCite record of the Science Data Bank deposit are affiliated with institutions in China.
 countries: [CN]
 # DataCite metadata of the Science Data Bank record: 1973398660679 bytes in 6 files.
+specimen: [in_vivo]
 size_gb: 1973.4
 access:
   type: signed_agreement

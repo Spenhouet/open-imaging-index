@@ -27,6 +27,42 @@ formats: [BIDS, NIfTI]
 countries: [AU]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: FLAIR
+    file: [1, 1, 1]
+    source: openneuro-ds004146-v104
+    where: 'NIfTI headers of 40 of 673 FLAIR files'
+  - contrast: T2w
+    file: [1, 1, 1]
+    source: openneuro-ds004146-v104
+    where: 'NIfTI headers of 40 of 655 T2w files'
+  - contrast: MP2RAGE
+    file: [0.8, 0.8, 0.8]
+    source: openneuro-ds004146-v104
+    where: 'NIfTI headers of 40 of 2161 MP2RAGE files'
+  - contrast: dwi
+    file: [2, 2, 2]
+    source: openneuro-ds004146-v104
+    where: 'NIfTI headers of 40 of 2871 dwi files'
+  - contrast: bold
+    file: [2, 2, 2]
+    source: openneuro-ds004146-v104
+    where: 'NIfTI headers of 40 of 2019 bold files'
+    note: '26 of 40 headers.'
+  - contrast: bold
+    file: [2.4, 2.4, 2.4]
+    source: openneuro-ds004146-v104
+    where: 'NIfTI headers of 40 of 2019 bold files'
+    note: '14 of 40 headers.'
+  - contrast: asl
+    file: [1.719, 1.719, 5]
+    source: openneuro-ds004146-v104
+    where: 'NIfTI headers of 40 of 703 asl files'
+  - contrast: swi
+    file: [1.146, 1.146, 2]
+    source: openneuro-ds004146-v104
+    where: 'NIfTI headers of 40 of 686 swi files'
 size_gb: 683.4
 access:
   type: open

@@ -22,6 +22,12 @@ conditions: [psychotic_disorder, healthy]
 countries: [NL]
 vendors: [siemens]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: frissen2017
+    where: 'MRI acquisition and processing'
 access:
   type: on_request
   url: https://doi.org/10.1371/journal.pone.0166651

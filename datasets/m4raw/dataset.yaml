@@ -27,6 +27,23 @@ formats: [HDF5]
 countries: [CN]
 vendors: [other]
 field_strengths: [0.3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [0.94, 1.23, 5]
+    source: lyu2023
+    where: 'Imaging protocol'
+    note: '1 mm gap between slices'
+  - contrast: T2w
+    acquired: [0.94, 1.23, 5]
+    source: lyu2023
+    where: 'Imaging protocol'
+    note: '1 mm gap between slices'
+  - contrast: FLAIR
+    acquired: [0.94, 1.23, 5]
+    source: lyu2023
+    where: 'Imaging protocol'
+    note: '1 mm gap between slices'
 size_gb: 27.9
 access:
   type: open

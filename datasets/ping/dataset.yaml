@@ -23,6 +23,7 @@ formats: [DICOM]
 countries: [US]
 vendors: [ge, siemens, philips]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: application
   url: https://nda.nih.gov/edit_collection.html?id=2607

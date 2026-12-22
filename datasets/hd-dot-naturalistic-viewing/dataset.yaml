@@ -22,6 +22,7 @@ conditions: [healthy]
 tasks: []
 formats: [BIDS, NIfTI, MAT, HDF5]
 countries: [US]
+specimen: [in_vivo]
 size_gb: 11.6
 access:
   type: open

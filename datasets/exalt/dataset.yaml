@@ -23,6 +23,7 @@ tasks: [longitudinal]
 countries: [DK]
 vendors: [siemens, philips]
 field_strengths: [3]
+specimen: [in_vivo]
 access:
   type: on_request
   url: https://data.mendeley.com/datasets/hck4tvrhbb

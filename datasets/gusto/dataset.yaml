@@ -22,6 +22,7 @@ tasks: [longitudinal, regression]
 countries: [SG]
 vendors: [ge, siemens]
 field_strengths: [1.5, 3]
+specimen: [in_vivo]
 access:
   type: application
   url: https://gusto.sg/request-to-collaborate/

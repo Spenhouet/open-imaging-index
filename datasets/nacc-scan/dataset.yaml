@@ -30,6 +30,7 @@ tasks: [classification, regression, longitudinal, segmentation]
 countries: [US]
 # The SCAN MRI manual ships protocol files for Philips, GE and Siemens scanners.
 vendors: [ge, philips, siemens]
+specimen: [in_vivo]
 access:
   type: signed_agreement
   url: https://www.naccdata.org/data-request-process/

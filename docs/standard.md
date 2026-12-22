@@ -33,6 +33,8 @@ Licenses live in `licenses/`, one file per license, so that many datasets can sh
 | `conditions`, `tasks`, `formats`, `vendors` |          | `vocab/condition.yaml`, `vocab/task.yaml`, `vocab/format.yaml`, `vocab/vendor.yaml`.                                                                                                                                            |
 | `countries`                                 |          | ISO 3166-1 alpha-2 codes.                                                                                                                                                                                                       |
 | `field_strengths`                           |          | Tesla, e.g. `[1.5, 3]`.                                                                                                                                                                                                         |
+| `specimen`                                  |          | `in_vivo` for living people, `ex_vivo` for post-mortem or excised tissue and tissue sections (`vocab/specimen.yaml`). Both if the dataset mixes them.                                                                           |
+| `voxel_sizes`                               |          | Voxel size per contrast. See [Voxel sizes](#voxel-sizes).                                                                                                                                                                       |
 | `size_gb`                                   |          | Download size.                                                                                                                                                                                                                  |
 | `access`                                    | yes      | `type` from `vocab/access.yaml` and the `url` where access starts.                                                                                                                                                              |
 | `licenses`                                  | yes      | One entry per license. With several licenses, `applies_to` says which part of the data each covers.                                                                                                                             |
@@ -43,6 +45,16 @@ Licenses live in `licenses/`, one file per license, so that many datasets can sh
 | `verified`                                  | yes      | The `date` someone last checked the entry against its sources, and their GitHub handle in `by`.                                                                                                                                 |
 
 Values in the vocabulary lists (`contrasts`, `conditions`, ...) are filled in automatically from `stats.csv`, so a value that appears there does not have to be repeated in `dataset.yaml`.
+
+### Voxel sizes
+
+Each entry under `voxel_sizes` names a `contrast` (or a `modality` for images without one, such as PET), up to two sizes, and where they come from.
+
+- `acquired`: the size that was scanned, only when a source states it. Three edges in mm: in-plane, in-plane, slice thickness.
+- `file`: the voxel grid of the shared files, from a source or read from openly downloadable files. Scanners and pipelines often interpolate, so this can be finer than what was scanned.
+- `source` and `where`: a key under `sources`, and the table, section or files. When only some files were read, `where` says how many.
+
+Add one entry per distinct size when a contrast has several, and leave out sizes that no source gives. The voxel size filter compares the longest edge, so 0.5 × 0.5 × 3 mm counts as 3 mm. It uses `acquired` where known and `file` otherwise.
 
 ### Announced datasets
 

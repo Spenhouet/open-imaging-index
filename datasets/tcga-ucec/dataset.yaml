@@ -25,6 +25,7 @@ tasks: [survival, longitudinal]
 formats: [DICOM]
 countries: [US]
 vendors: [siemens, ge, philips, canon]
+specimen: [in_vivo]
 size_gb: 37.85
 access:
   type: open

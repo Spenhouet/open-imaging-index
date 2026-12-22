@@ -26,6 +26,54 @@ formats: [BIDS, NIfTI]
 countries: [US]
 vendors: [ge]
 field_strengths: [3]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: FLAIR
+    file: [0.859, 0.859, 5]
+    source: ds005752-file-tree
+    where: 'NIfTI headers of 40 of 432 FLAIR files'
+    note: '24 of 40 headers.'
+  - contrast: FLAIR
+    file: [1, 1, 1]
+    source: ds005752-file-tree
+    where: 'NIfTI headers of 40 of 432 FLAIR files'
+    note: '16 of 40 headers.'
+  - contrast: T2w
+    file: [1, 1, 1]
+    source: ds005752-file-tree
+    where: 'NIfTI headers of 40 of 438 T2w files'
+  - contrast: T1w
+    file: [1, 1, 1]
+    source: ds005752-file-tree
+    where: 'NIfTI headers of 40 of 499 T1w files'
+    note: '34 of 40 headers.'
+  - contrast: T1w
+    file: [1.2, 1.055, 1.055]
+    source: ds005752-file-tree
+    where: 'NIfTI headers of 40 of 499 T1w files'
+    note: '6 of 40 headers.'
+  - contrast: T2starw
+    file: [0.859, 0.859, 4]
+    source: ds005752-file-tree
+    where: 'NIfTI headers of 40 of 244 T2starw files'
+  - contrast: dwi
+    file: [1.812, 1.812, 2]
+    source: ds005752-file-tree
+    where: 'NIfTI headers of 40 of 467 dwi files'
+  - contrast: bold
+    file: [3, 3, 3]
+    source: ds005752-file-tree
+    where: 'NIfTI headers of 40 of 985 bold files'
+    note: '30 of 40 headers.'
+  - contrast: bold
+    file: [3.438, 3.438, 3.4]
+    source: ds005752-file-tree
+    where: 'NIfTI headers of 40 of 985 bold files'
+    note: '10 of 40 headers.'
+  - contrast: asl
+    file: [1.875, 1.875, 4]
+    source: ds005752-file-tree
+    where: 'NIfTI headers of 40 of 142 asl files'
 size_gb: 711.5
 access:
   type: open

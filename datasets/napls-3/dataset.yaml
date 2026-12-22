@@ -20,6 +20,36 @@ anatomy: [brain]
 conditions: [clinical_high_risk_psychosis, healthy]
 countries: [US, CA]
 vendors: [siemens]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [1, 1, 1]
+    source: addington2022
+    where: '2.4 Assessments'
+  - contrast: T2w
+    acquired: [1, 1, 1]
+    source: addington2022
+    where: '2.4 Assessments'
+  - contrast: dwi
+    acquired: [2.5, 2.5, 2.5]
+    source: addington2022
+    where: '2.4 Assessments'
+    note: 'Single-shell scan'
+  - contrast: dwi
+    acquired: [2, 2, 2]
+    source: addington2022
+    where: '2.4 Assessments'
+    note: 'Multi-shell scan at Siemens Prisma sites'
+  - contrast: bold
+    acquired: [3.5, 3.5, 3.5]
+    source: addington2022
+    where: '2.4 Assessments'
+    note: 'Single-band scan'
+  - contrast: bold
+    acquired: [2, 2, 2]
+    source: addington2022
+    where: '2.4 Assessments'
+    note: 'Multiband scan at Siemens Prisma sites'
 access:
   type: application
   url: https://nda.nih.gov/edit_collection.html?id=2275
