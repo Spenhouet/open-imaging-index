@@ -4,6 +4,14 @@
 terms:
   - { id: MR, label: MRI, description: Magnetic resonance imaging, mappings: { dicom: MR } }
   - { id: CT, label: CT, description: Computed tomography, mappings: { dicom: CT } }
+  - {
+      id: XPCT,
+      label: X-ray phase-contrast tomography,
+      parent: CT,
+      description: 'Synchrotron X-ray phase-contrast tomography of ex vivo specimens, e.g. HiP-CT. No DICOM code. Filtering for CT also finds it.',
+      synonyms: [HiP-CT, hierarchical phase-contrast tomography, synchrotron tomography, phase-contrast CT],
+      mappings: { bids: XPCT }
+    }
   - { id: PT, label: PET, description: Positron emission tomography, mappings: { dicom: PT } }
   - { id: NM, label: SPECT / nuclear medicine, description: Nuclear medicine including SPECT, mappings: { dicom: NM } }
   - {

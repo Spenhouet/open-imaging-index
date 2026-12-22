@@ -1,0 +1,12 @@
+measure,by,value,source,where,note
+subjects,,1,chourrout2026,Results,one whole adult brain from a body donor
+subjects,sex=male,1,chourrout2026,Online Methods: Sample preparation,
+subjects,age=60-69,1,chourrout2026,Online Methods: Sample preparation,age 63 at death
+studies,,2,bia-s-biad1939,sub-01_sessions.tsv,one HiP-CT session (2022) and one ex vivo MRI session (2021)
+scans,,2,bia-s-biad1939,file-list-hipct.tsv,"one HiP-CT volume and one MRI volume, plus derived masks and segmentations"
+subjects,modality=XPCT,1,chourrout2026,Results,"18,709 × 18,709 × 21,517 voxels at 7.72 µm"
+subjects,modality=MR,1,chourrout2026,Online Methods: Data acquisition and reconstruction,"Philips Achieva 3.0T dStream, sagittal 3D TSE T2-weighted"
+subjects,contrast=T2w,1,chourrout2026,Online Methods: Data acquisition and reconstruction,
+subjects,vendor=philips,1,chourrout2026,Online Methods: Data acquisition and reconstruction,MRI scanner
+subjects,field_strength=3,1,chourrout2026,Online Methods: Data acquisition and reconstruction,MRI scanner
+subjects,country=FR,1,chourrout2026,Online Methods: Sample preparation,body donor program of LADAF under French legislation
