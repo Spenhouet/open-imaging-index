@@ -1,0 +1,69 @@
+# yaml-language-server: $schema=../../schema/dataset.schema.json
+id: luesebrink2017-250um-t1w
+name: Magdeburg 250 µm in vivo T1w brain MRI
+full_name: T1-weighted in vivo human whole brain MRI dataset with an ultrahigh isotropic resolution of 250 μm
+summary: >-
+  Whole-brain T1-weighted MRI of a living healthy person at 0.25 mm isotropic resolution, shared for building brain
+  atlases and for work on image reconstruction, restoration and segmentation at ultra-high field. Includes repeated
+  scans, their average and the raw k-space data.
+homepage: https://datadryad.org/dataset/doi:10.5061/dryad.38s74
+doi: 10.5061/dryad.38s74
+# Paper published 2017-03-14. It cites the Dryad package as 2016, while the Dryad page shows 2018-02-24.
+year: 2017
+status: active
+creators:
+  - name: Otto von Guericke University Magdeburg (Lüsebrink F, Sciarra A, Mattern H, Yakupov R, Speck O)
+species: human
+modalities: [MR]
+contrasts: [T1w, PDw]
+anatomy: [brain]
+conditions: [healthy]
+tasks: [reconstruction, segmentation]
+formats: [NIfTI, BIDS, HDF5, MAT]
+countries: [DE]
+vendors: [siemens]
+field_strengths: [7]
+# Image package (Dryad, Zenodo). The separate raw data package is about 1.4 TB, see access.note.
+size_gb: 20.7
+access:
+  type: open
+  url: https://zenodo.org/records/5035757
+  note: >-
+    The Zenodo copy of the Dryad image package (20.7 GB) downloads without an account. The Dryad page itself asks for a
+    login before download. The raw k-space data is a separate package at https://doi.org/10.24352/ub.ovgu-2017-001,
+    nine files of about 151 GB each, also without an account.
+licenses:
+  - license: CC0-1.0
+    url: https://zenodo.org/records/5035757
+    applies_to: Image package (Dryad and its Zenodo copy)
+    note: Both the Dryad page and the Zenodo record state CC0.
+  - license: CC0-1.0
+    url: https://open-science.ub.ovgu.de/items/5d8e3df2-f60f-44a9-b2c7-710fc1a142a0/full
+    applies_to: Raw k-space data
+    note: The dc.rights.uri field of the repository item links CC0 1.0.
+citation:
+  text: >-
+    Lüsebrink F, Sciarra A, Mattern H, Yakupov R, Speck O. T1-weighted in vivo human whole brain MRI dataset with an
+    ultrahigh isotropic resolution of 250 μm. Scientific Data 4, 170032 (2017). https://doi.org/10.1038/sdata.2017.32.
+    Image data: https://doi.org/10.5061/dryad.38s74. Raw data: https://doi.org/10.24352/ub.ovgu-2017-001
+sources:
+  luesebrink2017:
+    title: >-
+      Lüsebrink et al. 2017, T1-weighted in vivo human whole brain MRI dataset with an ultrahigh isotropic resolution of
+      250 μm, Scientific Data 4, 170032, doi:10.1038/sdata.2017.32
+    url: https://www.nature.com/articles/sdata201732
+    kind: paper
+  luesebrink2017-isa-tab:
+    title: ISA-Tab metadata published with Lüsebrink et al. 2017 (ZIP)
+    url: https://static-content.springer.com/esm/art%3A10.1038%2Fsdata.2017.32/MediaObjects/41597_2017_BFsdata201732_MOESM167_ESM.zip
+    kind: data
+  zenodo-5035757-file-tree:
+    title: File listing of sourcedata.tar in Zenodo record 5035757 (CC0), NIfTI files counted per session and contrast
+    url: https://zenodo.org/records/5035757
+    kind: computed
+related: []
+keywords:
+  [ultra-high field, 7T, MPRAGE, in vivo, ultrahigh resolution, 250 µm, prospective motion correction, motion tracking, k-space, ISMRMRD, single subject, FreeSurfer, Magdeburg]
+verified:
+  date: '2026-12-22'
+  by: Spenhouet-agent

@@ -1,0 +1,67 @@
+# yaml-language-server: $schema=../../schema/dataset.schema.json
+id: atag-7t
+name: ATAG 7T structural MRI
+full_name: >-
+  Multi-modal ultra-high resolution structural 7-Tesla MRI data repository (atlasing of the basal ganglia, ATAG)
+summary: >-
+  Structural brain MRI of healthy young, middle-aged and elderly adults, collected to map small subcortical nuclei for
+  basal ganglia atlases and to study how they change with age. MP2RAGE of the whole brain and of a subcortical slab plus
+  multi-echo T2*-weighted scans at 7 T, 53 people.
+homepage: https://doi.org/10.5061/dryad.fb41s
+doi: 10.5061/dryad.fb41s
+year: 2014
+updated: 2021
+version: '2'
+status: active
+creators:
+  - name: University of Amsterdam (Forstmann BU, Keuken MC, Alkemade A)
+    url: https://doi.org/10.5061/dryad.fb41s
+  - name: Max Planck Institute for Human Cognitive and Brain Sciences, Leipzig (Schafer A, Bazin PL, Turner R)
+    url: https://doi.org/10.5061/dryad.fb41s
+species: human
+modalities: [MR]
+contrasts: [T1w, T1map, T2starw, MP2RAGE, MEGRE]
+anatomy: [brain]
+conditions: [healthy]
+tasks: [normative]
+formats: [NIfTI]
+# The paper names no scan site. The ethics approval is from the University of Leipzig.
+countries: [DE]
+vendors: [siemens]
+field_strengths: [7]
+size_gb: 17.9
+access:
+  type: registration
+  url: https://datadryad.org/dataset/doi:10.5061/dryad.fb41s
+  note: >-
+    The Dryad page says "You must be logged in to download these files". The paper also names a NITRC project
+    (https://www.nitrc.org/projects/atag_mri_scans/). Its current state was not checked, because the site shows an
+    anti-bot page to automated clients.
+licenses:
+  - license: CC0-1.0
+    url: https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.fb41s
+    note: License field of the Dryad record. The data descriptor article itself is CC BY 4.0.
+citation:
+  text: >-
+    Forstmann BU, Keuken MC, Schafer A, Bazin PL, Alkemade A, Turner R. Multi-modal ultra-high resolution structural
+    7-Tesla MRI data repository. Scientific Data 1:140050 (2014). doi:10.1038/sdata.2014.50. Data: Forstmann BU, Keuken
+    MC, Schafer AS, et al. Dryad (2021). doi:10.5061/dryad.fb41s
+sources:
+  forstmann2014:
+    title: Forstmann et al. 2014, Multi-modal ultra-high resolution structural 7-Tesla MRI data repository, Scientific Data 1, 140050
+    url: https://doi.org/10.1038/sdata.2014.50
+    kind: paper
+  forstmann2014-isa-tab:
+    title: ISA-Tab metadata of the data descriptor (CC0), s_study_Forstmann.txt and a_assay_Forstmann.txt
+    url: https://static-content.springer.com/esm/art%3A10.1038%2Fsdata.2014.50/MediaObjects/41597_2014_BFsdata201450_MOESM76_ESM.zip
+    kind: computed
+  dryad-fb41s:
+    title: Dryad record 10.5061/dryad.fb41s, versions 1 and 2 (description, license, file list)
+    url: https://datadryad.org/dataset/doi:10.5061/dryad.fb41s
+    kind: website
+related: [ahead]
+keywords:
+  [ATAG, 7 Tesla, ultra-high field, MP2RAGE, multi-echo FLASH, T1 mapping, phase images, subcortex, basal ganglia, brainstem, aging]
+verified:
+  date: '2026-12-22'
+  by: Spenhouet-agent

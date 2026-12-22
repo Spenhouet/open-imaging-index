@@ -59,6 +59,7 @@ sources:
     title: ESRF data collection doi:10.15151/ESRF-DC-2268032801, overview at 7.72 µm of donor LADAF-2021-17
     url: https://doi.esrf.fr/10.15151/ESRF-DC-2268032801
     kind: website
+related: [bigbrain]
 keywords:
   [HiP-CT, synchrotron, phase-contrast tomography, post-mortem, ex vivo, virtual histology, microvasculature, hippocampus, white matter, BigBrain, Human Organ Atlas, ESRF, BM18, EBRAINS]
 verified:

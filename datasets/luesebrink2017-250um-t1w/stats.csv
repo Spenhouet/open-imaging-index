@@ -1,0 +1,15 @@
+measure,by,value,source,where,note
+subjects,,1,luesebrink2017,Methods: Participant,one person scanned repeatedly
+subjects,sex=male,1,luesebrink2017,Methods: Participant,
+subjects,age=30-39,1,luesebrink2017-isa-tab,s_study_Luesebrink.txt,age 33 at scan
+subjects,condition=healthy,1,luesebrink2017,Abstract,no known history of neurological disorders
+studies,,7,zenodo-5035757-file-tree,sourcedata.tar,"sessions 01 to 05 at 0.25 mm, session 06 at 0.5 mm, session 07 at 1 mm"
+scans,,11,zenodo-5035757-file-tree,sourcedata.tar,"unprocessed volumes, without averages and other derived images"
+scans,contrast=T1w,10,zenodo-5035757-file-tree,sourcedata.tar,"eight at 0.25 mm, one at 0.5 mm, one at 1 mm"
+scans,contrast=PDw,1,zenodo-5035757-file-tree,sourcedata.tar,0.25 mm gradient echo from session 01
+subjects,modality=MR,1,luesebrink2017,Methods,
+subjects,contrast=T1w,1,luesebrink2017,Data Records,
+subjects,contrast=PDw,1,luesebrink2017,Data Records,
+subjects,vendor=siemens,1,luesebrink2017,Methods,
+subjects,field_strength=7,1,luesebrink2017,Methods,
+subjects,country=DE,1,luesebrink2017,Methods,scanned in Magdeburg

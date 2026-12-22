@@ -1,0 +1,67 @@
+# yaml-language-server: $schema=../../schema/dataset.schema.json
+id: bigbrain
+name: BigBrain
+full_name: 'BigBrain: An Ultrahigh-Resolution 3D Human Brain Model'
+summary: >-
+  Post-mortem whole human brain histology, reconstructed in 3D from cell-body-stained sections as a reference model for
+  the microscopic anatomy of the cortex and subcortical nuclei. 20 µm isotropic, with an ex vivo MRI, volumes in MNI
+  space, cortical layers and surfaces.
+homepage: https://bigbrainproject.org/
+doi: 10.1126/science.1235381
+year: 2013
+status: active
+creators:
+  - name: Forschungszentrum Jülich (Amunts, Zilles et al.)
+  - name: Montreal Neurological Institute, McGill University (Evans, Lepage et al.)
+species: human
+modalities: [SM, MR]
+contrasts: [cell_body_stain, T1w]
+anatomy: [brain]
+tasks: [segmentation, registration]
+formats: [MINC, NIfTI, PNG, TIFF, OME-Zarr]
+countries: [DE]
+field_strengths: [1.5]
+access:
+  type: open
+  url: https://bigbrainproject.org/maps-and-models.html
+  note: >-
+    Download over HTTP or FTP without an account. The project states over 1 TB for everything. The 3D volumes at 100 to
+    1000 µm are far smaller single files. EBRAINS shows the brain in the browser in the siibra explorer.
+licenses:
+  - license: CC-BY-NC-SA-4.0
+    url: https://ftp.bigbrainproject.org/bigbrain-ftp/License.txt
+    note: >-
+      License.txt names CC BY-NC-SA 4.0. The FTP welcome text adds "For research purposes only, no commercial use without
+      written consent."
+citation:
+  text: >-
+    Amunts K, Lepage C, Borgeat L, Mohlberg H, Dickscheid T, Rousseau M-É, Bludau S, Bazin PL, Lewis LB, Oros-Peusquens
+    AM, Shah NJ, Lippert T, Zilles K, Evans AC. BigBrain: An ultrahigh-resolution 3D human brain model. Science. 2013;
+    340(6139):1472-1475. https://doi.org/10.1126/science.1235381
+sources:
+  bigbrain-about:
+    title: BigBrain Project website, About page with the FAQ
+    url: https://bigbrainproject.org/about.html
+    kind: website
+  bigbrain-release2015:
+    title: BigBrain 2015 data release, file listing and Read_Me files
+    url: https://ftp.bigbrainproject.org/bigbrain-ftp/BigBrainRelease.2015/
+    kind: data
+  brandstetter2026:
+    title: >-
+      Brandstetter et al. 2026, Organization, fine structure, and stereotaxic maps of the human Bed nucleus of the Stria
+      terminalis, Imaging Neuroscience, doi:10.1162/IMAG.a.1260 (lists BigBrain as brain B20)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13271151/
+    kind: paper
+  kiwitz2022:
+    title: >-
+      Kiwitz et al. 2022, Cytoarchitectonic Maps of the Human Metathalamus in 3D Space, Frontiers in Neuroanatomy,
+      doi:10.3389/fnana.2022.837485 (sample includes BigBrain)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8957853/
+    kind: paper
+related: [extremely-brilliant-brain]
+keywords:
+  [histology, cytoarchitecture, Merker stain, post-mortem, ex vivo, brain atlas, cortical layers, cortical surfaces, hippocampus, MNI space, EBRAINS, siibra, Jülich, MNI]
+verified:
+  date: '2026-12-22'
+  by: Spenhouet-agent

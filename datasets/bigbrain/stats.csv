@@ -1,0 +1,12 @@
+measure,by,value,source,where,note
+subjects,,1,bigbrain-about,FAQ: What is the BigBrain,one whole adult brain from a body donor
+subjects,sex=male,1,bigbrain-about,FAQ: What is the BigBrain,"the PubMed record of the 2013 paper carries the keyword Female, which the project and later papers contradict"
+subjects,age=60-69,1,bigbrain-about,FAQ: What is the BigBrain,age 65 at death
+subjects,modality=SM,1,bigbrain-about,FAQ: What is the BigBrain,
+subjects,modality=MR,1,bigbrain-about,FAQ: Is there an MRI of the BigBrain?,"fixed brain outside the skull, 0.444 mm isotropic"
+subjects,contrast=cell_body_stain,1,bigbrain-about,FAQ: What is the BigBrain,Merker silver stain
+subjects,contrast=T1w,1,kiwitz2022,Materials and Methods,"3D FLASH, stated for all brains in the sample, which includes BigBrain"
+subjects,field_strength=1.5,1,brandstetter2026,Materials and Methods and Table 1,"stated for all brains in the sample, which includes BigBrain as B20"
+subjects,country=DE,1,bigbrain-about,FAQ: What is the ethics statement for the source brain,ethics vote of Heinrich Heine University Düsseldorf
+slides,,7404,bigbrain-release2015,2D_Final_Sections/Coronal/Read_Me.txt,"coronal sections of 20 µm, the raw TIFF folder lists only 7,353 of them"
+scans,,1,bigbrain-release2015,3D_MRI,"one MRI volume, in MINC and NIfTI"
