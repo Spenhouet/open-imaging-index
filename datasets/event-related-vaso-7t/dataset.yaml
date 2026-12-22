@@ -1,0 +1,79 @@
+# yaml-language-server: $schema=../../schema/dataset.schema.json
+id: event-related-vaso-7t
+name: "Event-related VASO 7T (ds004539)"
+full_name: Event-related VASO
+summary: >-
+  Functional brain MRI of healthy adults given brief visual and touch stimuli, collected to test whether blood volume
+  imaging can pick up short events across cortical layers. Ten people with 67 VASO runs at 7 T and voxels below 0.9
+  mm.
+homepage: https://openneuro.org/datasets/ds004539
+doi: 10.18112/openneuro.ds004539.v1.1.1
+year: 2023
+version: 1.1.1
+status: active
+creators:
+  - name: >-
+      Maastricht University (Dresbach S, Huber R, Gulban OF, Goebel R)
+    url: https://openneuro.org/datasets/ds004539
+species: human
+modalities: [MR]
+contrasts: [cbv, MP2RAGE]
+anatomy: [brain]
+formats: [BIDS, NIfTI]
+countries: [NL]
+vendors: [siemens]
+field_strengths: [7]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: cbv
+    acquired: [0.875, 0.875, 0.88]
+    file: [0.875, 0.875, 0.88]
+    source: dresbach2023-preprint
+    where: "Methods (acquired); NIfTI headers of all 67 cbv files (file)"
+    note: >-
+      16 slices.
+  - contrast: MP2RAGE
+    file: [0.7, 0.7, 0.7]
+    source: ds004539-file-tree
+    where: "NIfTI headers of the UNIT1 and MP2RAGE files"
+size_gb: 19.0
+access:
+  type: open
+  url: https://openneuro.org/datasets/ds004539
+licenses:
+  - license: CC0-1.0
+    url: https://openneuro.org/datasets/ds004539/versions/1.1.1
+    note: >-
+      dataset_description.json of version 1.1.1 states "License": "CC0".
+citation:
+  text: >-
+    Dresbach S, Huber R, Gulban OF, Goebel R. Layer-fMRI VASO with short stimuli and event-related designs at 7 T.
+    NeuroImage 279:120293 (2023). doi:10.1016/j.neuroimage.2023.120293. Dataset:
+    doi:10.18112/openneuro.ds004539.v1.1.1
+sources:
+  dresbach2023-preprint:
+    title: >-
+      Dresbach et al. 2023, Fast layer-fMRI VASO with short stimuli and event-related designs at 7T, bioRxiv
+      2023.03.15.532735 (preprint of the NeuroImage paper)
+    url: https://www.biorxiv.org/content/10.1101/2023.03.15.532735v1.full
+    kind: paper
+  openneuro-ds004539:
+    title: >-
+      OpenNeuro ds004539, version 1.1.1 (README, dataset_description.json and JSON sidecars)
+    url: https://openneuro.org/datasets/ds004539/versions/1.1.1
+    kind: data
+  ds004539-participants:
+    title: >-
+      participants.tsv of ds004539 version 1.1.1 (CC0), counted per row
+    url: https://github.com/OpenNeuroDatasets/ds004539/blob/1.1.1/participants.tsv
+    kind: computed
+  ds004539-file-tree:
+    title: >-
+      File tree and NIfTI headers of ds004539 version 1.1.1 (CC0), files counted per subject and BIDS suffix
+    url: https://github.com/OpenNeuroDatasets/ds004539/tree/1.1.1
+    kind: computed
+related: []
+keywords: [7 Tesla, VASO, cerebral blood volume, layer fMRI, event-related design, visual cortex, touch]
+verified:
+  date: '2026-12-22'
+  by: Spenhouet-agent

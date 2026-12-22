@@ -1,0 +1,15 @@
+measure,by,value,source,where,note
+subjects,,10,ds004539-participants,participant_id,
+subjects,sex=female,3,ds004539-participants,sex,the preprint says 2 women
+subjects,sex=male,7,ds004539-participants,sex,
+subjects,age=20-29,6,ds004539-participants,age,
+subjects,age=30-39,4,ds004539-participants,age,
+subjects,contrast=cbv,10,ds004539-file-tree,*_cbv.nii.gz,
+subjects,contrast=MP2RAGE,4,ds004539-file-tree,"*_UNIT1.nii.gz, *_MP2RAGE.nii.gz","sub-06, sub-09, sub-12 and sub-14"
+subjects,vendor=siemens,10,dresbach2023-preprint,Methods,Siemens Magnetom 7T
+subjects,field_strength=7,10,dresbach2023-preprint,Methods,
+subjects,country=NL,10,dresbach2023-preprint,Methods,"Scannexus, Maastricht"
+studies,,13,ds004539-file-tree,sub-*/ses-*,"two sessions for sub-09, sub-11 and sub-12"
+scans,,73,ds004539-file-tree,sub-*/ses-*/*/*.nii.gz,
+scans,contrast=cbv,67,ds004539-file-tree,*_cbv.nii.gz,each file interleaves blood volume weighted and BOLD volumes
+scans,contrast=MP2RAGE,6,ds004539-file-tree,"*_UNIT1.nii.gz, *_MP2RAGE.nii.gz",4 combined UNIT1 images and 2 inversion images
