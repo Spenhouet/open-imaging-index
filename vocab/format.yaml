@@ -8,6 +8,7 @@ terms:
   - { id: PNG, label: PNG }
   - { id: JPEG, label: JPEG }
   - { id: TIFF, label: TIFF / OME-TIFF }
+  - { id: OME-Zarr, label: OME-Zarr, description: Chunked multiscale volumes in the OME-NGFF Zarr format, synonyms: [NGFF, Zarr] }
   - { id: SVS, label: SVS, description: Aperio whole-slide format }
   - { id: NDPI, label: NDPI, description: Hamamatsu NanoZoomer whole-slide format }
   - { id: HDF5, label: HDF5 }

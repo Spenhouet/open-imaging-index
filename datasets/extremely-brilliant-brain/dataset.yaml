@@ -1,0 +1,66 @@
+# yaml-language-server: $schema=../../schema/dataset.schema.json
+id: extremely-brilliant-brain
+name: Extremely Brilliant Brain (EBB)
+full_name: 'The Extremely Brilliant Brain: An Isotropic Microscale Human Brain Dataset'
+summary: >-
+  Post-mortem whole human brain imaged at near-cellular resolution with synchrotron X-ray phase-contrast tomography,
+  released as an open reference for microscale neuroanatomy and for checking clinical imaging. 7.72 µm isotropic
+  voxels, a paired ex vivo 3 T MRI and alignment to BigBrain.
+homepage: https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD1939
+doi: 10.15151/ESRF-DC-2268032801
+year: 2026
+status: active
+creators:
+  - name: University College London (Chourrout, Walsh, Lee et al.)
+  - name: European Synchrotron Radiation Facility (ESRF), beamline BM18
+  - name: Laboratoire d'Anatomie des Alpes Françaises (LADAF), Université Grenoble Alpes
+  - name: Human Organ Atlas
+    url: https://human-organ-atlas.esrf.fr/
+species: human
+modalities: [XPCT, MR]
+contrasts: [T2w]
+anatomy: [brain]
+tasks: [segmentation]
+formats: [OME-Zarr, NIfTI, BIDS]
+countries: [FR]
+vendors: [philips]
+field_strengths: [3]
+size_gb: 2461
+access:
+  type: open
+  url: https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD1939
+  note: >-
+    Download over HTTP, FTP or Globus from the BioImage Archive without an account. The full volume is a zipped
+    OME-Zarr split into nine parts. The Human Organ Atlas portal and EBRAINS also serve it, with browser viewing in
+    Neuroglancer.
+licenses:
+  - license: CC-BY-4.0
+    url: https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD1939
+citation:
+  text: >-
+    Chourrout M, Keenlyside A, Wanjau E, Balbastre Y, Yagis E, Brunet J, Stansby D, Engel K, Gui X, Thönnißen J,
+    Dickscheid T, Lamalle L, Bellier A, Vivekananda U, Tafforeau P, Lee PD, Walsh CL. The Extremely Brilliant Brain: An
+    Isotropic Microscale Human Brain Dataset. bioRxiv 2026. https://doi.org/10.64898/2026.01.27.702076. Data:
+    https://doi.org/10.15151/ESRF-DC-2268032801
+sources:
+  chourrout2026:
+    title: >-
+      Chourrout et al. 2026, The Extremely Brilliant Brain: An Isotropic Microscale Human Brain Dataset, bioRxiv
+      preprint doi:10.64898/2026.01.27.702076 (PMC12874060)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12874060/
+    kind: paper
+  bia-s-biad1939:
+    title: >-
+      BioImage Archive study S-BIAD1939 (released 2026-01-28): study page, participants.tsv, sub-01_sessions.tsv and
+      file-list-hipct.tsv of the BIDS dataset
+    url: https://ftp.ebi.ac.uk/biostudies/fire/S-BIAD/939/S-BIAD1939/Files/EBB/
+    kind: data
+  esrf-dc-2268032801:
+    title: ESRF data collection doi:10.15151/ESRF-DC-2268032801, overview at 7.72 µm of donor LADAF-2021-17
+    url: https://doi.esrf.fr/10.15151/ESRF-DC-2268032801
+    kind: website
+keywords:
+  [HiP-CT, synchrotron, phase-contrast tomography, post-mortem, ex vivo, virtual histology, microvasculature, hippocampus, white matter, BigBrain, Human Organ Atlas, ESRF, BM18, EBRAINS]
+verified:
+  date: '2026-12-22'
+  by: Spenhouet-agent
