@@ -1,0 +1,95 @@
+# yaml-language-server: $schema=../../schema/dataset.schema.json
+id: vaso-megre-laminar-7t
+name: "Laminar VASO and ME-GRE 7T (ds004943)"
+full_name: >-
+  Characterisation of laminar and vascular spatiotemporal dynamics of CBV and BOLD signals using VASO and ME-GRE at 7T
+  in humans
+summary: >-
+  Functional brain MRI of healthy adults watching flickering checkerboards, collected to compare how blood volume and
+  oxygenation signals evolve across cortical layers and vessels. Five people with five 7 T sessions each, plus 0.35 mm
+  multi-echo anatomy.
+homepage: https://openneuro.org/datasets/ds004943
+doi: 10.18112/openneuro.ds004943.v1.0.2
+year: 2024
+version: 1.0.2
+status: active
+creators:
+  - name: >-
+      Maastricht University and Max Planck Institute for Human Cognitive and Brain Sciences (Dresbach S, Huber R,
+      Gulban OF, Pizzuti A, Trampel R, Ivanov D, Weiskopf N, Goebel R)
+    url: https://openneuro.org/datasets/ds004943
+species: human
+modalities: [MR]
+contrasts: [MP2RAGE, MEGRE, bold, cbv]
+anatomy: [brain]
+formats: [BIDS, NIfTI]
+countries: [DE]
+vendors: [siemens]
+field_strengths: [7]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: MP2RAGE
+    acquired: [0.7, 0.7, 0.7]
+    file: [0.7, 0.7, 0.7]
+    source: dresbach2024
+    where: "Methods (acquired); NIfTI headers (file)"
+  - contrast: MEGRE
+    acquired: [0.35, 0.35, 0.35]
+    file: [0.349, 0.35, 0.35]
+    source: dresbach2024
+    where: "Methods (acquired); NIfTI headers of all 234 MEGRE files (file)"
+  - contrast: bold
+    acquired: [0.9, 0.9, 0.9]
+    file: [0.899, 0.899, 0.9]
+    source: dresbach2024
+    where: "Methods (acquired); NIfTI headers of all 116 bold files (file)"
+    note: >-
+      16 slices over the calcarine sulcus.
+  - contrast: cbv
+    acquired: [0.9, 0.9, 0.9]
+    file: [0.899, 0.899, 0.9]
+    source: dresbach2024
+    where: "Methods (acquired); NIfTI headers of all 116 cbv files (file)"
+    note: >-
+      16 slices over the calcarine sulcus.
+size_gb: 39.2
+access:
+  type: open
+  url: https://openneuro.org/datasets/ds004943
+licenses:
+  - license: CC0-1.0
+    url: https://openneuro.org/datasets/ds004943/versions/1.0.2
+    note: >-
+      dataset_description.json of version 1.0.2 states "License": "CC0".
+citation:
+  text: >-
+    Dresbach S, Huber R, Gulban OF, Pizzuti A, Trampel R, Ivanov D, Weiskopf N, Goebel R. Characterisation of
+    laminar and vascular spatiotemporal dynamics of CBV and BOLD signals using VASO and ME-GRE at 7T in humans.
+    Imaging Neuroscience 2 (2024). doi:10.1162/imag_a_00263. Dataset: doi:10.18112/openneuro.ds004943.v1.0.2
+sources:
+  dresbach2024:
+    title: >-
+      Dresbach et al. 2024, Characterisation of laminar and vascular spatiotemporal dynamics of CBV and BOLD
+      signals using VASO and ME-GRE at 7T in humans, Imaging Neuroscience 2
+    url: https://doi.org/10.1162/imag_a_00263
+    kind: paper
+  openneuro-ds004943:
+    title: >-
+      OpenNeuro ds004943, version 1.0.2 (README, dataset_description.json and JSON sidecars)
+    url: https://openneuro.org/datasets/ds004943/versions/1.0.2
+    kind: data
+  ds004943-participants:
+    title: >-
+      participants.tsv of ds004943 version 1.0.2 (CC0), counted per row
+    url: https://github.com/OpenNeuroDatasets/ds004943/blob/1.0.2/participants.tsv
+    kind: computed
+  ds004943-file-tree:
+    title: >-
+      File tree and NIfTI headers of ds004943 version 1.0.2 (CC0), files counted per subject and BIDS suffix
+    url: https://github.com/OpenNeuroDatasets/ds004943/tree/1.0.2
+    kind: computed
+related: []
+keywords: [7 Tesla, VASO, cerebral blood volume, layer fMRI, multi-echo GRE, vessels, visual cortex, hemodynamic response]
+verified:
+  date: '2026-12-22'
+  by: Spenhouet-agent
