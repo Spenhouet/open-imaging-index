@@ -1,0 +1,11 @@
+measure,by,value,source,where,note
+subjects,,76,ebrains-rf12-09n,Dataset description and specimen metadata,The paper does not state the number of subjects
+subjects,contrast=MP2RAGE,76,ebrains-rf12-09n,Dataset description,
+subjects,contrast=T1w,76,ebrains-rf12-09n,Dataset description,The T1-weighted image is the MP2RAGE uniform image (UNI)
+subjects,country=GB,76,ebrains-descriptor-cerebrum-7t,Methods,All volumes were collected in Glasgow
+subjects,vendor=siemens,76,svanera2021,Section 2.3.1,The paper names one Siemens scanner for all 142 volumes; the subject count is from the EBRAINS record
+subjects,field_strength=7,76,ebrains-descriptor-cerebrum-7t,Methods,
+scans,,142,ebrains-rf12-09n,Dataset description,"MP2RAGE acquisitions; each has INV1, INV2 and UNI images, counted here as one scan"
+scans,split=train,110,svanera2021,Table 1,Section 2.2 of the paper says 120
+scans,split=validation,6,svanera2021,Table 1,
+scans,split=test,26,svanera2021,Table 1,Section 3.1.1 of the paper reports results on 18 test volumes
