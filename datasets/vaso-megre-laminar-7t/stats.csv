@@ -1,0 +1,20 @@
+measure,by,value,source,where,note
+subjects,,5,ds004943-participants,participant_id,
+subjects,sex=female,3,ds004943-participants,sex,
+subjects,sex=male,2,ds004943-participants,sex,
+subjects,age=20-29,3,ds004943-participants,age,
+subjects,age=30-39,2,ds004943-participants,age,
+subjects,condition=healthy,5,dresbach2024,Methods: Participants,without any known neurological condition
+subjects,contrast=MP2RAGE,5,ds004943-file-tree,*_MP2RAGE.nii.gz,
+subjects,contrast=MEGRE,5,ds004943-file-tree,*_MEGRE.nii.gz,
+subjects,contrast=bold,5,ds004943-file-tree,*_bold.nii.gz,
+subjects,contrast=cbv,5,ds004943-file-tree,*_cbv.nii.gz,
+subjects,vendor=siemens,5,openneuro-ds004943,JSON sidecars: Manufacturer,
+subjects,field_strength=7,5,openneuro-ds004943,JSON sidecars: MagneticFieldStrength,
+subjects,country=DE,5,openneuro-ds004943,JSON sidecars: InstitutionAddress,"MPI CBS, Leipzig"
+studies,,25,ds004943-file-tree,sub-*/ses-*,five sessions per person
+scans,,484,ds004943-file-tree,sub-*/ses-*/*/*.nii.gz,image files; a multi-echo scan is stored as one file per echo
+scans,contrast=MP2RAGE,18,ds004943-file-tree,*_MP2RAGE.nii.gz,one file per inversion
+scans,contrast=MEGRE,234,ds004943-file-tree,*_MEGRE.nii.gz,one file per echo
+scans,contrast=bold,116,ds004943-file-tree,*_bold.nii.gz,not-nulled part of the VASO runs
+scans,contrast=cbv,116,ds004943-file-tree,*_cbv.nii.gz,nulled part of the VASO runs
