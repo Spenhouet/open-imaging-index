@@ -1,0 +1,16 @@
+measure,by,value,source,where,note
+subjects,,5,osf-ckh5t,folders 01 and 02,"sub-01 and sub-02 at 7 T, sub-03 to sub-05 at 3 T. The paper covers the first two."
+subjects,sex=male,3,osf-ckh5t,readme file of sub-05,sub-05 plus the two men described in Schira et al. 2023
+subjects,sex=female,2,osf-ckh5t,readme files of sub-03 and sub-04,
+subjects,age=20-29,2,osf-ckh5t,readme files of sub-03 and sub-04,ages 26 and 21
+subjects,age=30-39,2,osf-ckh5t,readme file of sub-05,"age 39, plus a 30-year-old from Schira et al. 2023"
+subjects,age=40-49,1,schira2023,Methods,age 45
+subjects,contrast=T1w,5,osf-ckh5t-files,*_T1w_ACPC.nii.gz,
+subjects,contrast=T2w,5,osf-ckh5t-files,*_T2w_ACPC.nii.gz,
+subjects,field_strength=7,2,schira2023,Methods,
+subjects,field_strength=3,5,osf-ckh5t,readme files of sub-03 to sub-05,plus the diffusion scans of sub-01 and sub-02 described in Schira et al. 2023
+subjects,vendor=siemens,2,schira2023,Methods,Siemens Magnetom 7T
+subjects,vendor=philips,5,osf-ckh5t,readme files of sub-03 to sub-05,plus the 3 T diffusion scans of sub-01 and sub-02 described in Schira et al. 2023
+scans,,32,osf-ckh5t-files,04 Raw,"raw 7 T scans, sub-01 only. The other scans are shared as averages."
+scans,contrast=T1w,21,osf-ckh5t-files,04 Raw/sub-01/T1w,"12 MP2RAGE, 6 Dutch and 3 FLAWS"
+scans,contrast=T2w,11,osf-ckh5t-files,04 Raw/sub-01/T2w,

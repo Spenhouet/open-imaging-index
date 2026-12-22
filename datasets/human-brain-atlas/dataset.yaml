@@ -1,0 +1,117 @@
+# yaml-language-server: $schema=../../schema/dataset.schema.json
+id: human-brain-atlas
+name: "Human Brain Atlas (HBA)"
+full_name: >-
+  HumanBrainAtlas: an in vivo MRI dataset for detailed segmentations
+summary: >-
+  Averaged brain MRI of five healthy adults scanned many times over, collected as a base for drawing a detailed atlas
+  of the living human brain. T1w and T2w averages at 0.25 mm from 7 T for two people and at 0.5 mm from 3 T for three.
+homepage: https://hba.neura.edu.au/
+year: 2023
+status: active
+creators:
+  - name: >-
+      Human Brain Atlas team, Neuroscience Research Australia and University of Wollongong (Schira MM, Isherwood
+      ZJ, Kassem MS, Barth M, Shaw TB, Roberts MM, Paxinos G)
+    url: https://hba.neura.edu.au/
+species: human
+modalities: [MR]
+contrasts: [T1w, T2w]
+anatomy: [brain]
+formats: [NIfTI]
+countries: [AU]
+vendors: [siemens, philips]
+field_strengths: [3, 7]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    file: [0.25, 0.25, 0.25]
+    source: osf-ckh5t-files
+    where: "NIfTI header of the averaged 7 T T1w image of sub-01"
+    note: >-
+      Average of several upsampled scans.
+  - contrast: T2w
+    acquired: [0.4, 0.4, 0.4]
+    file: [0.25, 0.25, 0.25]
+    source: schira2023
+    where: "Methods (acquired); NIfTI header of the averaged 7 T T2w image of sub-01 (file)"
+    note: >-
+      Average of several upsampled 7 T SPACE scans.
+  - contrast: T1w
+    acquired: [0.4, 0.4, 0.4]
+    file: [0.4, 0.402, 0.402]
+    source: schira2023
+    where: "Methods (acquired); NIfTI header of 1 of 12 raw files (file)"
+    note: >-
+      Raw MP2RAGE scans of sub-01.
+  - contrast: T1w
+    acquired: [0.5, 0.5, 0.5]
+    file: [0.5, 0.5, 0.5]
+    source: schira2023
+    where: "Methods (acquired); NIfTI header of 1 of 6 raw files (file)"
+    note: >-
+      Raw scans of sub-01 with the sequence called Dutch.
+  - contrast: T1w
+    acquired: [0.6, 0.6, 0.6]
+    file: [0.57, 0.572, 0.572]
+    source: schira2023
+    where: "Methods (acquired); NIfTI header of 1 of 3 raw files (file)"
+    note: >-
+      Raw FLAWS scans of sub-01.
+  - contrast: T1w
+    acquired: [0.65, 0.65, 0.65]
+    file: [0.499, 0.5, 0.5]
+    source: osf-ckh5t
+    where: "readme files of sub-03 to sub-05 (acquired); NIfTI headers of all 3 averages (file)"
+    note: >-
+      Averaged 3 T scans.
+  - contrast: T2w
+    acquired: [0.65, 0.65, 0.65]
+    file: [0.499, 0.5, 0.5]
+    source: osf-ckh5t
+    where: "readme files of sub-03 to sub-05 (acquired); NIfTI headers of all 3 averages (file)"
+    note: >-
+      Averaged 3 T scans.
+size_gb: 12.2
+access:
+  type: open
+  url: https://osf.io/ckh5t/
+licenses:
+  - license: CC-BY-NC-SA-4.0
+    url: https://osf.io/ckh5t/
+    note: >-
+      The sources disagree. license.txt starts with "This data is made available under the
+      Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)." and then holds the CC BY-NC-SA 4.0 text. The
+      paper and the 3 T readme files say CC BY-NC-SA 4.0. The website says use is free "if we are appropriately
+      referenced AND you have permission from Prof George Paxinos, Dr Mark Schira or Dr Steve Kassem".
+citation:
+  text: >-
+    Schira MM, Isherwood ZJ, Kassem MS, et al. HumanBrainAtlas: an in vivo MRI dataset for detailed segmentations.
+    Brain Structure and Function 228:1849-1863 (2023). doi:10.1007/s00429-023-02653-8
+sources:
+  schira2023:
+    title: >-
+      Schira et al. 2023, HumanBrainAtlas: an in vivo MRI dataset for detailed segmentations, Brain Structure and
+      Function 228, 1849-1863
+    url: https://doi.org/10.1007/s00429-023-02653-8
+    kind: paper
+  osf-ckh5t:
+    title: >-
+      OSF project Human Brain Atlas (file list, readme files and license.txt)
+    url: https://osf.io/ckh5t/
+    kind: data
+  hba-website:
+    title: >-
+      Human Brain Atlas website, Data Sets page
+    url: https://hba.neura.edu.au/data-sets/
+    kind: website
+  osf-ckh5t-files:
+    title: >-
+      Files of OSF project ckh5t, counted from the public listing, with NIfTI headers read
+    url: https://osf.io/ckh5t/files/osfstorage
+    kind: computed
+related: [bigbrain]
+keywords: [7 Tesla, atlas, in vivo, averaging, super-resolution, thalamus, FreeSurfer, ultra-high resolution]
+verified:
+  date: '2026-12-22'
+  by: Spenhouet-agent
