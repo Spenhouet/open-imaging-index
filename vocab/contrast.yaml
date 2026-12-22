@@ -112,6 +112,11 @@ terms:
   # Pathology stains
   - { id: he, label: H&E stain, group: SM, synonyms: [hematoxylin and eosin] }
   - { id: ihc, label: Immunohistochemistry, group: SM, synonyms: [IHC] }
+  - id: cell_body_stain
+    label: Cell-body stain
+    group: SM
+    synonyms: [Merker stain, silver stain, Nissl, cresyl violet, cytoarchitecture]
+    description: Stains that make neuronal and glial cell bodies visible in tissue sections, such as Merker silver or Nissl staining
   - id: multiplex_if
     label: Multiplexed immunofluorescence
     group: SM
