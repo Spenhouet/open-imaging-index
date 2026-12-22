@@ -1,0 +1,23 @@
+measure,by,value,source,where,note
+subjects,,5,casamitjana2025,Methods: Brain specimens,"one hemisphere per donor (three right, two left); the ADNI, Ageing HCP and OpenBHB scans in the paper are third-party evaluation data and not counted"
+subjects,sex=female,3,casamitjana2025,Supplementary Table 1,
+subjects,sex=male,2,casamitjana2025,Supplementary Table 1,
+subjects,age=70-79,2,casamitjana2025,Supplementary Table 1,ages 78 and 79
+subjects,age=80-89,2,casamitjana2025,Supplementary Table 1,ages 80 and 84
+subjects,age=90+,1,casamitjana2025,Supplementary Table 1,age 94
+age_min,,78,casamitjana2025,Supplementary Table 1,
+age_max,,94,casamitjana2025,Supplementary Table 1,
+subjects,modality=MR,5,ucl-rdr-24243835,MRI/readme.txt,
+subjects,modality=SM,5,casamitjana2025,Results,
+subjects,modality=XC,5,ucl-rdr-24243835,WholeHemispherePhotos.zip and BlockFacePhotoBlocks.zip,"photographs of the hemispheres, tissue slabs and block faces"
+subjects,contrast=T2w,5,ucl-rdr-24243835,MRI/readme.txt,
+subjects,contrast=he,5,casamitjana2025,Results,
+subjects,contrast=lfb,5,casamitjana2025,Results,
+subjects,contrast_set=he+lfb+T2w,5,casamitjana2025,Results,
+subjects,vendor=siemens,5,casamitjana2025,Methods: MRI scanning,MAGNETOM Prisma
+subjects,field_strength=3,5,casamitjana2025,Methods: MRI scanning,
+subjects,country=GB,5,casamitjana2025,Ethics statement,brain donation programme approved by a London research ethics committee and licensed by the UK Human Tissue Authority
+scans,,5,ucl-rdr-24243835,MRI/readme.txt,one ex vivo T2-weighted volume per case; blockface photo volumes and FreeSurfer files not counted
+slides,,11099,ucl-rdr-histology-zip,JPEG files in the LFB and HE folders,"sum of both stains; the paper says roughly 10,000 sections; one empty file, 180 pre-cropped originals and one rearranged copy left out"
+slides,contrast=lfb,5564,ucl-rdr-histology-zip,JPEG files in the LFB folders,180 pre-cropped originals and one rearranged copy left out
+slides,contrast=he,5535,ucl-rdr-histology-zip,JPEG files in the HE folders,one empty file left out

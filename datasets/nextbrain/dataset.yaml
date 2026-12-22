@@ -1,0 +1,65 @@
+# yaml-language-server: $schema=../../schema/dataset.schema.json
+id: nextbrain
+name: NextBrain
+full_name: >-
+  Registered histology, MRI, and manual annotations of over 300 brain regions in 5 human hemispheres (data from ERC
+  Starting Grant 677697 "BUNGEE-TOOLS")
+summary: >-
+  Post-mortem human brain hemispheres with serial histology and ex vivo MRI, collected to build a probabilistic atlas
+  for segmenting fine brain regions in MRI. H&E and Luxol fast blue sections from five donors aged 78 to 94, a 0.4 mm
+  T2-weighted scan of each hemisphere and labels for 333 regions.
+homepage: https://github-pages.ucl.ac.uk/NextBrain/
+doi: 10.5522/04/24243835
+year: 2023
+status: active
+creators:
+  - name: University College London (Casamitjana, Iglesias et al.)
+    url: https://github-pages.ucl.ac.uk/NextBrain/
+species: human
+modalities: [MR, SM, XC]
+contrasts: [T2w, he, lfb]
+anatomy: [brain]
+tasks: [segmentation, registration]
+formats: [NIfTI, JPEG]
+countries: [GB]
+vendors: [siemens]
+field_strengths: [3]
+size_gb: 107
+access:
+  type: open
+  url: https://doi.org/10.5522/04/24243835
+  note: >-
+    Direct download from the UCL Research Data Repository without an account, as eight zip files and a readme. The
+    histology zip alone is about 90 GB and the MRI zip about 1 GB. The images registered to each other are not in this
+    repository but in five UCL GitHub repositories, which state no license.
+licenses:
+  - license: CC0-1.0
+    url: https://doi.org/10.5522/04/24243835
+citation:
+  text: >-
+    Casamitjana A, Mancini M, Robinson E, et al. A probabilistic histological atlas of the human brain for MRI
+    segmentation. Nature 648, 678-685 (2025). https://doi.org/10.1038/s41586-025-09708-2. Data: Iglesias Gonzalez E,
+    Casamitjana A, Atzeni A, et al. Registered histology, MRI, and manual annotations of over 300 brain regions in 5
+    human hemispheres. University College London (2023). https://doi.org/10.5522/04/24243835.v1
+sources:
+  casamitjana2025:
+    title: >-
+      Casamitjana et al. 2025, A probabilistic histological atlas of the human brain for MRI segmentation, Nature 648,
+      678-685, with supplementary information
+    url: https://www.nature.com/articles/s41586-025-09708-2
+    kind: paper
+  ucl-rdr-24243835:
+    title: UCL Research Data Repository item 24243835 version 1 (published 2023-10-06), item page and readme files
+    url: https://doi.org/10.5522/04/24243835.v1
+    kind: data
+  ucl-rdr-histology-zip:
+    title: >-
+      Histology.zip of the same repository item (CC0), non-empty JPEG files counted per stain folder from the zip
+      directory
+    url: https://ndownloader.figshare.com/files/42561631
+    kind: computed
+keywords:
+  [post-mortem, ex vivo, brain atlas, probabilistic atlas, serial sections, Luxol fast blue, blockface photographs, cytoarchitecture, subcortical nuclei, thalamus, hippocampus, brainstem, cerebellum, FreeSurfer, BUNGEE-TOOLS]
+verified:
+  date: '2026-12-22'
+  by: Spenhouet-agent

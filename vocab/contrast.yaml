@@ -111,6 +111,7 @@ terms:
   - { id: ct_lowdose, label: Low-dose CT, group: CT, synonyms: [LDCT] }
   # Pathology stains
   - { id: he, label: H&E stain, group: SM, synonyms: [hematoxylin and eosin] }
+  - { id: lfb, label: Luxol fast blue stain, group: SM, description: Myelin stain for nervous tissue, synonyms: [LFB] }
   - { id: ihc, label: Immunohistochemistry, group: SM, synonyms: [IHC] }
   - id: cell_body_stain
     label: Cell-body stain
