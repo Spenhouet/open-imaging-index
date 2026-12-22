@@ -1,0 +1,26 @@
+measure,by,value,source,where,note
+subjects,,53,forstmann2014,Tables 1 and 5,"participants pp01 to pp53, also in the ISA-Tab metadata; the Methods text gives 30 + 14 + 10 = 54, with one more elderly person than the tables"
+subjects,sex=female,24,forstmann2014,Methods (Participants) and Table 1,14 young + 7 middle-aged + 3 elderly; text and table agree
+subjects,sex=male,29,forstmann2014-isa-tab,s_study_Forstmann.txt: Characteristics[sex],same as Table 1; the Methods text implies 30
+subjects,age=10-19,2,forstmann2014-isa-tab,s_study_Forstmann.txt: participant age,both are 19 years old
+subjects,age=20-29,28,forstmann2014-isa-tab,s_study_Forstmann.txt: participant age,
+subjects,age=40-49,5,forstmann2014-isa-tab,s_study_Forstmann.txt: participant age,
+subjects,age=50-59,7,forstmann2014-isa-tab,s_study_Forstmann.txt: participant age,
+subjects,age=60-69,7,forstmann2014-isa-tab,s_study_Forstmann.txt: participant age,
+subjects,age=70-79,4,forstmann2014-isa-tab,s_study_Forstmann.txt: participant age,
+subjects,sex=female;age=20-29,12,forstmann2014-isa-tab,s_study_Forstmann.txt: participant age and sex,cells below 10 left out
+subjects,sex=male;age=20-29,16,forstmann2014-isa-tab,s_study_Forstmann.txt: participant age and sex,cells below 10 left out
+subjects,condition=healthy,53,forstmann2014,Methods (Participants),"no neurological, psychiatric or somatic disease"
+subjects,field_strength=7,53,forstmann2014,Methods (Scan parameters),
+subjects,vendor=siemens,53,forstmann2014,Methods (Scan parameters),Siemens Magnetom 7T with a 24-channel head coil
+subjects,contrast=MP2RAGE,53,forstmann2014,Methods (Scan volumes) and Table 5,"whole brain and slab, two inversion images each"
+subjects,contrast=T1w,53,forstmann2014,Methods (Scan volumes) and Table 5,combined MP2RAGE image (UNI)
+subjects,contrast=T1map,53,forstmann2014,Methods (Scan volumes) and Table 5,T1 map derived from the MP2RAGE
+subjects,contrast=MEGRE,53,forstmann2014,Methods (Scan volumes) and Table 5,"3D FLASH slab, three echoes, magnitude and phase"
+subjects,contrast=T2starw,53,forstmann2014,Methods (Scan volumes) and Table 5,magnitude images of the FLASH slab
+subjects,contrast_set=MEGRE+MP2RAGE+T1map+T1w+T2starw,53,forstmann2014,Methods (Scan volumes) and Table 5,quality values are given for every sequence of every participant
+age_min,,19,forstmann2014,Table 1,
+age_max,,75,forstmann2014,Table 1,
+age_mean,,39.1,forstmann2014-isa-tab,s_study_Forstmann.txt: participant age,"the paper reports 23.8 (young), 52.5 (middle-aged) and 69.6 (elderly, for 10 people)"
+age_sd,,18.9,forstmann2014-isa-tab,s_study_Forstmann.txt: participant age,sample standard deviation
+age_median,,27,forstmann2014-isa-tab,s_study_Forstmann.txt: participant age,
