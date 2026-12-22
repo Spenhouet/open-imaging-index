@@ -1,0 +1,17 @@
+measure,by,value,source,where,note
+subjects,,6,zhu2025,Methods: Specimen preparation,one right hemisphere per donor
+subjects,sex=male,5,zhu2025,Table 1,
+subjects,sex=female,1,zhu2025,Table 1,
+subjects,age=40-49,1,zhu2025,Table 1,age 48
+subjects,age=50-59,2,zhu2025,Table 1,ages 54 and 58
+subjects,age=60-69,3,zhu2025,Table 1,"ages 63, 64 and 69"
+subjects,country=CN,6,zhu2025,Methods: Specimen preparation,
+subjects,vendor=siemens,6,zhu2025,Methods: Data acquisition,
+subjects,field_strength=7,6,zhu2025,Methods: Data acquisition,
+subjects,contrast=T2w,6,figshare-28211843-files,Subject*_T2w/T2w.nii.gz,
+subjects,contrast=dwi,6,figshare-28211843-files,Subject*_Raw_data/SSFP_DWI_*,
+subjects,contrast=T1map,6,figshare-28211843-files,Subject*_Mapping/T1_map.nii.gz,
+subjects,contrast=T2map,6,figshare-28211843-files,Subject*_Mapping/T2_map.nii.gz,
+subjects,contrast=MEGRE,6,figshare-28211843-files,Subject*_Raw_data/QSM_3D_12TE_*,
+subjects,contrast=T2starmap,6,figshare-28211843-files,Subject*_QSM/T2star_map.nii.gz,
+subjects,contrast=Chimap,6,figshare-28211843-files,Subject*_QSM/QSM.nii.gz,

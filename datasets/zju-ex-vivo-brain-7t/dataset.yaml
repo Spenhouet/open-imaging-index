@@ -1,0 +1,95 @@
+# yaml-language-server: $schema=../../schema/dataset.schema.json
+id: zju-ex-vivo-brain-7t
+name: "ZJU ex vivo human brain 7T"
+full_name: >-
+  7 Tesla multimodal MRI dataset of ex-vivo human brain
+summary: >-
+  Post-mortem MRI of six right brain hemispheres from Chinese donors without known neurological disease, collected as
+  an open reference for brain microstructure and as a template for aligning ex vivo scans. T2w, diffusion, T1, T2 and
+  susceptibility data at 7 T.
+homepage: https://doi.org/10.6084/m9.figshare.28211843
+doi: 10.6084/m9.figshare.28211843.v1
+year: 2025
+version: '1'
+status: active
+creators:
+  - name: >-
+      Zhejiang University (Zhu Q, Li S, Cao Z, Shen Y, Xu H, Xu G, Li H, Cui Z, Zhu K, Zhao Z, Zhang J, Wu D)
+    url: https://doi.org/10.1038/s41597-025-04932-x
+species: human
+modalities: [MR]
+contrasts: [T2w, dwi, T1map, T2map, MEGRE, T2starmap, Chimap]
+anatomy: [brain]
+tasks: [segmentation, registration]
+formats: [NIfTI]
+countries: [CN]
+vendors: [siemens]
+field_strengths: [7]
+specimen: [ex_vivo]
+voxel_sizes:
+  - contrast: T2w
+    acquired: [0.5, 0.5, 0.6]
+    source: zhu2025
+    where: "Table 2"
+    note: >-
+      NIfTI headers give 0.45 to 0.475 mm in plane, depending on the specimen, and 0.6 mm slices.
+  - contrast: dwi
+    acquired: [0.8, 0.8, 0.8]
+    source: zhu2025
+    where: "Table 2"
+    note: >-
+      NIfTI headers give 0.83 to 0.88 mm in plane, depending on the specimen, and 0.85 mm slices.
+  - contrast: T1map
+    acquired: [0.6, 0.6, 1.2]
+    source: zhu2025
+    where: "Table 2"
+    note: >-
+      NIfTI headers give 0.56 to 0.59 mm in plane and a slice spacing of 4.08 mm, or 6 mm for Subject1.
+  - contrast: T2map
+    acquired: [0.6, 0.6, 1.2]
+    source: zhu2025
+    where: "Table 2"
+    note: >-
+      NIfTI headers give 0.56 to 0.59 mm in plane and a slice spacing of 4.08 mm, or 6 mm for Subject1.
+  - contrast: MEGRE
+    acquired: [0.6, 0.6, 1.0]
+    source: zhu2025
+    where: "Table 2"
+    note: >-
+      NIfTI headers give 0.57 to 0.61 mm in plane, depending on the specimen, and 1.0 mm slices.
+size_gb: 41.7
+access:
+  type: open
+  url: https://doi.org/10.6084/m9.figshare.28211843
+licenses:
+  - license: CC-BY-4.0
+    url: https://doi.org/10.6084/m9.figshare.28211843
+    note: >-
+      The figshare record names CC BY 4.0, and LICENSE.txt in the download says the same. The paper itself is
+      under CC BY-NC-ND 4.0, which covers the article only.
+citation:
+  text: >-
+    Zhu Q, Li S, Cao Z, et al. 7 Tesla multimodal MRI dataset of ex-vivo human brain. Scientific Data 12:845 (2025).
+    doi:10.1038/s41597-025-04932-x. Dataset: doi:10.6084/m9.figshare.28211843.v1
+sources:
+  zhu2025:
+    title: >-
+      Zhu et al. 2025, 7 Tesla multimodal MRI dataset of ex-vivo human brain, Scientific Data 12, 845
+    url: https://doi.org/10.1038/s41597-025-04932-x
+    kind: paper
+  figshare-28211843:
+    title: >-
+      figshare record 28211843, version 1 (description, license, README.txt)
+    url: https://doi.org/10.6084/m9.figshare.28211843.v1
+    kind: data
+  figshare-28211843-files:
+    title: >-
+      File listing, bvals files and NIfTI headers of figshare record 28211843, version 1 (CC BY 4.0), counted per
+      specimen
+    url: https://springernature.figshare.com/articles/dataset/7_Tesla_multimodal_MRI_dataset_of_ex-vivo_human_brain/28211843
+    kind: computed
+related: [ex-vivo-brain-100um-7t, extremely-brilliant-brain, bigbrain]
+keywords: [7 Tesla, post-mortem, hemisphere, quantitative MRI, DBSI, QSM, hippocampal subfields, brain template, Chinese donors]
+verified:
+  date: '2026-12-22'
+  by: Spenhouet-agent
