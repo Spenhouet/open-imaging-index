@@ -1,0 +1,18 @@
+measure,by,value,source,where,note
+subjects,,32,ds004470-participants,participant_id,32 rows and 32 subject folders
+subjects,sex=female,12,ds004470-participants,sex,
+subjects,sex=male,20,ds004470-participants,sex,
+subjects,age=20-29,4,ds004470-participants,age,
+subjects,age=30-39,7,ds004470-participants,age,
+subjects,age=40-49,6,ds004470-participants,age,
+subjects,age=50-59,11,ds004470-participants,age,
+subjects,age=60-69,3,ds004470-participants,age,
+subjects,age=70-79,1,ds004470-participants,age,
+subjects,condition=healthy,32,lau2020,2.1,
+subjects,contrast=T1w,32,ds004470-file-tree,sub-*/anat/*_T1w.nii.gz,
+subjects,vendor=siemens,32,taha2023,Methods,"Siemens Magnetom, head-only"
+subjects,field_strength=7,32,taha2023,Methods,
+subjects,country=CA,32,taha2023,Methods,"Centre for Functional and Metabolic Mapping, Western University"
+studies,,32,ds004470-file-tree,sub-*,one session per person
+scans,,32,ds004470-file-tree,sub-*/anat/*_T1w.nii.gz,
+scans,contrast=T1w,32,ds004470-file-tree,sub-*/anat/*_T1w.nii.gz,
