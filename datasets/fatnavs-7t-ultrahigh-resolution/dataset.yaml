@@ -1,0 +1,79 @@
+# yaml-language-server: $schema=../../schema/dataset.schema.json
+id: fatnavs-7t-ultrahigh-resolution
+name: "Motion-corrected 7T brain (Federau and Gallichan)"
+full_name: >-
+  Motion-correction enabled ultra-high resolution in-vivo 7T-MRI of the brain
+summary: >-
+  Whole-brain anatomical MRI of one healthy man, collected to show how sharp in vivo 7 T images become when head
+  motion is tracked and corrected. T1-weighted, T2-weighted and T2*-weighted volumes with voxels between 0.35 and 0.38
+  mm.
+homepage: https://osf.io/63qjk/
+year: 2016
+status: active
+creators:
+  - name: >-
+      Federau C and Gallichan D
+    url: https://osf.io/63qjk/
+species: human
+modalities: [MR]
+contrasts: [MP2RAGE, T2w, T2starw]
+anatomy: [brain]
+formats: [NIfTI]
+countries: [CH]
+vendors: [siemens]
+field_strengths: [7]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: MP2RAGE
+    acquired: [0.35, 0.35, 0.35]
+    file: [0.35, 0.35, 0.35]
+    source: federau2016
+    where: "Methods: MP2RAGE data (acquired); NIfTI header of MP2RAGE350.nii.gz (file)"
+  - contrast: T2w
+    acquired: [0.38, 0.38, 0.38]
+    file: [0.38, 0.38, 0.38]
+    source: federau2016
+    where: "Methods: TSE data (acquired); NIfTI header of TSE380.nii.gz (file)"
+    note: >-
+      Turbo spin echo.
+  - contrast: T2starw
+    file: [0.38, 0.38, 0.38]
+    source: osf-63qjk-files
+    where: "NIfTI header of GRE380.nii.gz"
+    note: >-
+      The abstract gives 0.38 mm, the methods give 0.35 mm.
+size_gb: 0.39
+access:
+  type: open
+  url: https://osf.io/63qjk/
+licenses:
+  - license: CC-BY-4.0
+    url: https://osf.io/63qjk/
+    note: >-
+      The OSF project states its license as CC-By Attribution 4.0 International.
+citation:
+  text: >-
+    Federau C, Gallichan D. Motion-Correction Enabled Ultra-High Resolution In-Vivo 7T-MRI of the Brain. PLOS ONE
+    11(5):e0154974 (2016). doi:10.1371/journal.pone.0154974
+sources:
+  federau2016:
+    title: >-
+      Federau and Gallichan 2016, Motion-Correction Enabled Ultra-High Resolution In-Vivo 7T-MRI of the Brain,
+      PLOS ONE 11(5), e0154974
+    url: https://doi.org/10.1371/journal.pone.0154974
+    kind: paper
+  osf-63qjk:
+    title: >-
+      OSF project Motion-correction enabled ultra-high resolution in-vivo 7T-MRI of the brain
+    url: https://osf.io/63qjk/
+    kind: data
+  osf-63qjk-files:
+    title: >-
+      Files of OSF project 63qjk, counted from the public listing, with NIfTI headers read
+    url: https://osf.io/63qjk/files/osfstorage
+    kind: computed
+related: []
+keywords: [7 Tesla, motion correction, fat navigators, FatNavs, MP2RAGE, turbo spin echo, hippocampus, ultra-high resolution]
+verified:
+  date: '2026-12-22'
+  by: Spenhouet-agent

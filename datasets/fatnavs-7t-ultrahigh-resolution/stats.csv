@@ -1,0 +1,15 @@
+measure,by,value,source,where,note
+subjects,,1,federau2016,Materials and Methods,one healthy volunteer
+subjects,sex=male,1,federau2016,Materials and Methods,
+subjects,age=30-39,1,federau2016,Materials and Methods,34 years
+subjects,condition=healthy,1,federau2016,Materials and Methods,
+subjects,contrast=MP2RAGE,1,osf-63qjk-files,MP2RAGE350.nii.gz,
+subjects,contrast=T2w,1,osf-63qjk-files,TSE380.nii.gz,turbo spin echo
+subjects,contrast=T2starw,1,osf-63qjk-files,GRE380.nii.gz,
+subjects,vendor=siemens,1,federau2016,Materials and Methods,
+subjects,field_strength=7,1,federau2016,Materials and Methods,
+subjects,country=CH,1,federau2016,Materials and Methods,ethics approval by the canton of Vaud
+scans,,3,osf-63qjk-files,osfstorage,one combined volume per sequence
+scans,contrast=MP2RAGE,1,osf-63qjk-files,MP2RAGE350.nii.gz,average of four scans over two sessions
+scans,contrast=T2w,1,osf-63qjk-files,TSE380.nii.gz,average of two scans
+scans,contrast=T2starw,1,osf-63qjk-files,GRE380.nii.gz,
