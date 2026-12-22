@@ -1,0 +1,14 @@
+measure,by,value,source,where,note
+subjects,,5,ds002672-file-tree,sub-*,5 subject folders. The paper reports ten volunteers in the whole study.
+subjects,condition=healthy,5,qian2020,Methods: Participants,all volunteers of the study were healthy
+subjects,contrast=T1w,5,ds002672-file-tree,*_T1w.nii.gz,
+subjects,contrast=PDw,3,ds002672-file-tree,*_PD.nii.gz,"sub-01, sub-03 and sub-04"
+subjects,contrast=bold,5,ds002672-file-tree,*_bold.nii.gz,
+subjects,vendor=siemens,5,openneuro-ds002672,JSON sidecars: Manufacturer,
+subjects,field_strength=7,5,openneuro-ds002672,JSON sidecars: MagneticFieldStrength,6.98 T
+subjects,country=CN,5,openneuro-ds002672,JSON sidecars: InstitutionName,Beijing MRI Center for Brain Research
+studies,,10,ds002672-file-tree,sub-*/ses-*,two sessions per person
+scans,,85,ds002672-file-tree,sub-*/ses-*/*/*.nii.gz,
+scans,contrast=T1w,10,ds002672-file-tree,*_T1w.nii.gz,
+scans,contrast=PDw,3,ds002672-file-tree,*_PD.nii.gz,
+scans,contrast=bold,72,ds002672-file-tree,*_bold.nii.gz,32 in session 1 and 40 in session 2

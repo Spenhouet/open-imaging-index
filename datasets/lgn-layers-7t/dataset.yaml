@@ -1,0 +1,90 @@
+# yaml-language-server: $schema=../../schema/dataset.schema.json
+id: lgn-layers-7t
+name: "LGN layer 7T fMRI (ds002672)"
+full_name: >-
+  Robust functional mapping of layer-selective responses in human lateral geniculate nucleus with high-resolution 7T
+  fMRI
+summary: >-
+  Functional brain MRI of healthy adults viewing flickering patterns with one eye at a time, collected to test whether
+  7 T can separate the layers of the lateral geniculate nucleus. Five people with 72 runs at 1.0 and 1.2 mm.
+homepage: https://openneuro.org/datasets/ds002672
+doi: 10.18112/openneuro.ds002672.v1.0.0
+year: 2020
+version: 1.0.0
+status: active
+creators:
+  - name: >-
+      Institute of Biophysics, Chinese Academy of Sciences (Qian Y, Zou J, Zhang Z, Zuo Z, Zhuo Y, Wang DJJ, Zhang
+      P)
+    url: https://openneuro.org/datasets/ds002672
+species: human
+modalities: [MR]
+contrasts: [T1w, PDw, bold]
+anatomy: [brain]
+formats: [BIDS, NIfTI]
+countries: [CN]
+vendors: [siemens]
+field_strengths: [7]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [0.7, 0.7, 0.7]
+    file: [0.7, 0.7, 0.7]
+    source: qian2020
+    where: "Methods (acquired); NIfTI headers of all 10 T1w files (file)"
+    note: >-
+      One of the ten files has 0.7 x 0.709 x 0.709 mm.
+  - contrast: PDw
+    file: [0.7, 0.7, 0.7]
+    source: ds002672-file-tree
+    where: "NIfTI headers of all 3 PD files"
+  - contrast: bold
+    acquired: [1.2, 1.2, 1.2]
+    file: [1.2, 1.2, 1.2]
+    source: qian2020
+    where: "Methods (acquired); NIfTI headers of all 32 files in ses-01 (file)"
+    note: >-
+      2D echo planar imaging, session 1. The 8 files of sub-03 have 1.194 mm in-plane.
+  - contrast: bold
+    acquired: [1, 1, 1]
+    file: [1, 1, 1]
+    source: qian2020
+    where: "Methods (acquired); NIfTI headers of all 40 files in ses-02 (file)"
+    note: >-
+      3D steady-state free precession, session 2.
+size_gb: 4.4
+access:
+  type: open
+  url: https://openneuro.org/datasets/ds002672
+licenses:
+  - license: CC0-1.0
+    url: https://openneuro.org/datasets/ds002672/versions/1.0.0
+    note: >-
+      dataset_description.json of version 1.0.0 states "License": "CC0".
+citation:
+  text: >-
+    Qian Y, Zou J, Zhang Z, et al. Robust functional mapping of layer-selective responses in human lateral
+    geniculate nucleus with high-resolution 7T fMRI. Proceedings of the Royal Society B 287 (2020).
+    doi:10.1098/rspb.2020.0245. Dataset: doi:10.18112/openneuro.ds002672.v1.0.0
+sources:
+  qian2020:
+    title: >-
+      Qian et al. 2020, Robust functional mapping of layer-selective responses in human lateral geniculate nucleus
+      with high-resolution 7T fMRI, Proceedings of the Royal Society B 287
+    url: https://doi.org/10.1098/rspb.2020.0245
+    kind: paper
+  openneuro-ds002672:
+    title: >-
+      OpenNeuro ds002672, version 1.0.0 (README, dataset_description.json and JSON sidecars)
+    url: https://openneuro.org/datasets/ds002672/versions/1.0.0
+    kind: data
+  ds002672-file-tree:
+    title: >-
+      File tree and NIfTI headers of ds002672 version 1.0.0 (CC0), files counted per subject and BIDS suffix
+    url: https://github.com/OpenNeuroDatasets/ds002672/tree/1.0.0
+    kind: computed
+related: []
+keywords: [7 Tesla, lateral geniculate nucleus, thalamus, ocular dominance, layer fMRI, bSSFP, vision]
+verified:
+  date: '2026-12-22'
+  by: Spenhouet-agent
