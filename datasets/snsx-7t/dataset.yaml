@@ -1,0 +1,85 @@
+# yaml-language-server: $schema=../../schema/dataset.schema.json
+id: snsx-7t
+name: "SNSX (ds004470)"
+full_name: >-
+  Stereotactic Neurosurgery Dataset (SNSX)
+summary: >-
+  Brain MRI of healthy adults with expert-placed anatomical landmarks, collected to map small deep brain structures
+  for stereotactic neurosurgery and reused to check image registration. 32 people with one T1-weighted 7 T scan and 32
+  landmarks each.
+homepage: https://openneuro.org/datasets/ds004470
+doi: 10.18112/openneuro.ds004470.v1.0.1
+year: 2023
+version: 1.0.1
+status: active
+creators:
+  - name: >-
+      Western University (Lau JC, Xiao Y, Haast RAM, Gilmore G, Uludağ K, MacDougall KW, Menon RS, Parrent AG,
+      Peters TM, Khan AR)
+    url: https://openneuro.org/datasets/ds004470
+species: human
+modalities: [MR]
+contrasts: [T1w]
+anatomy: [brain]
+tasks: [registration]
+formats: [BIDS, NIfTI]
+countries: [CA]
+vendors: [siemens]
+field_strengths: [7]
+specimen: [in_vivo]
+voxel_sizes:
+  - contrast: T1w
+    acquired: [0.7, 0.7, 0.7]
+    file: [0.7, 0.702, 0.702]
+    source: lau2020
+    where: "Table 1 (acquired); NIfTI headers of all 32 T1w files (file)"
+    note: >-
+      MP2RAGE sequence, shared as T1w files.
+size_gb: 1.07
+access:
+  type: open
+  url: https://openneuro.org/datasets/ds004470
+licenses:
+  - license: CC0-1.0
+    url: https://openneuro.org/datasets/ds004470/versions/1.0.1
+    note: >-
+      dataset_description.json of version 1.0.1 states "License": "CC0".
+citation:
+  text: >-
+    Lau JC, Xiao Y, Haast RAM, et al. Direct visualization and characterization of the human zona incerta and
+    surrounding structures. Human Brain Mapping 41:4500-4517 (2020). doi:10.1002/hbm.25137. Taha A, Gilmore G,
+    Abbass M, et al. Magnetic resonance imaging datasets with anatomical fiducials for quality control and
+    registration. Scientific Data 10:449 (2023). doi:10.1038/s41597-023-02330-9
+sources:
+  lau2020:
+    title: >-
+      Lau et al. 2020, Direct visualization and characterization of the human zona incerta and surrounding
+      structures, Human Brain Mapping 41(16)
+    url: https://doi.org/10.1002/hbm.25137
+    kind: paper
+  taha2023:
+    title: >-
+      Taha et al. 2023, Magnetic resonance imaging datasets with anatomical fiducials for quality control and
+      registration, Scientific Data 10
+    url: https://doi.org/10.1038/s41597-023-02330-9
+    kind: paper
+  openneuro-ds004470:
+    title: >-
+      OpenNeuro ds004470, version 1.0.1 (README, dataset_description.json and JSON sidecars)
+    url: https://openneuro.org/datasets/ds004470/versions/1.0.1
+    kind: data
+  ds004470-participants:
+    title: >-
+      participants.tsv of ds004470 version 1.0.1 (CC0), counted per row
+    url: https://github.com/OpenNeuroDatasets/ds004470/blob/1.0.1/participants.tsv
+    kind: computed
+  ds004470-file-tree:
+    title: >-
+      File tree and NIfTI headers of ds004470 version 1.0.1 (CC0), files counted per subject and BIDS suffix
+    url: https://github.com/OpenNeuroDatasets/ds004470/tree/1.0.1
+    kind: computed
+related: []
+keywords: [7 Tesla, ultra-high field, MP2RAGE, anatomical fiducials, AFIDs, zona incerta, deep brain stimulation, registration]
+verified:
+  date: '2026-12-22'
+  by: Spenhouet-agent
